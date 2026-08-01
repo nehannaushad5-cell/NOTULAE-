@@ -1,0 +1,233 @@
+{
+  "meeting_id": "ed2790b5",
+  "title": "Meeting ed2790b5",
+  "created_at": 1775805588.6598191,
+  "status": "ended",
+  "speakers": {
+    "p2": {
+      "person_id": "p2",
+      "display_name": "nehann",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775805643/meeting_intelligence/ed2790b5/p2.jpg",
+      "joined_at": 1775805591.3966038,
+      "transcripts": [
+        {
+          "person_id": "p2",
+          "text": "hello global warming is",
+          "timestamp": "00:00:14",
+          "raw_timestamp": 14.093383073806763,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775805608/meeting_intelligence/ed2790b5/p2.jpg",
+          "created_at": 1775805609.671954
+        },
+        {
+          "person_id": "p2",
+          "text": "serious issue we have to control it",
+          "timestamp": "00:00:17",
+          "raw_timestamp": 17.59382700920105,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775805616/meeting_intelligence/ed2790b5/p2.jpg",
+          "created_at": 1775805616.794462
+        },
+        {
+          "person_id": "p2",
+          "text": "global warming",
+          "timestamp": "00:00:28",
+          "raw_timestamp": 28.09409189224243,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775805622/meeting_intelligence/ed2790b5/p2.jpg",
+          "created_at": 1775805623.6748438
+        },
+        {
+          "person_id": "p2",
+          "text": "can cause destruction to earth and its",
+          "timestamp": "00:00:31",
+          "raw_timestamp": 31.594333171844482,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775805626/meeting_intelligence/ed2790b5/p2.jpg",
+          "created_at": 1775805627.233213
+        }
+      ]
+    },
+    "p1": {
+      "person_id": "p1",
+      "display_name": "alenn",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775805602/meeting_intelligence/ed2790b5/p1.jpg",
+      "joined_at": 1775805591.5017889,
+      "transcripts": [
+        {
+          "person_id": "p1",
+          "text": "hello my name is silent and I am from",
+          "timestamp": "00:00:03",
+          "raw_timestamp": 3.59395694732666,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775805599/meeting_intelligence/ed2790b5/p1.jpg",
+          "created_at": 1775805599.648152
+        },
+        {
+          "person_id": "p1",
+          "text": "from India",
+          "timestamp": "00:00:07",
+          "raw_timestamp": 7.093941926956177,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775805601/meeting_intelligence/ed2790b5/p1.jpg",
+          "created_at": 1775805602.6081338
+        }
+      ]
+    },
+    "p3": {
+      "person_id": "p3",
+      "display_name": "alenn",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775805680/meeting_intelligence/ed2790b5/p3.jpg",
+      "joined_at": 1775805603.076875,
+      "transcripts": [
+        {
+          "person_id": "p3",
+          "text": "environment so we have to be careful about it",
+          "timestamp": "00:00:35",
+          "raw_timestamp": 35.09369206428528,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775805629/meeting_intelligence/ed2790b5/p3.jpg",
+          "created_at": 1775805630.735589
+        }
+      ]
+    },
+    "p4": {
+      "person_id": "p4",
+      "display_name": "alenn",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775805650/meeting_intelligence/ed2790b5/p4.jpg",
+      "joined_at": 1775805637.701041,
+      "transcripts": []
+    },
+    "p5": {
+      "person_id": "p5",
+      "display_name": "p5",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775805642/meeting_intelligence/ed2790b5/p5.jpg",
+      "joined_at": 1775805642.142894,
+      "transcripts": []
+    },
+    "p6": {
+      "person_id": "p6",
+      "display_name": "nehann",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775805659/meeting_intelligence/ed2790b5/p6.jpg",
+      "joined_at": 1775805644.576011,
+      "transcripts": []
+    },
+    "p7": {
+      "person_id": "p7",
+      "display_name": "p7",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775805647/meeting_intelligence/ed2790b5/p7.jpg",
+      "joined_at": 1775805647.2048872,
+      "transcripts": []
+    },
+    "p8": {
+      "person_id": "p8",
+      "display_name": "nehann",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775805680/meeting_intelligence/ed2790b5/p8.jpg",
+      "joined_at": 1775805661.584975,
+      "transcripts": [
+        {
+          "person_id": "p8",
+          "text": "long term increase in average temperature during human",
+          "timestamp": "00:01:17",
+          "raw_timestamp": 77.0935001373291,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775805675/meeting_intelligence/ed2790b5/p8.jpg",
+          "created_at": 1775805676.31866
+        },
+        {
+          "person_id": "p8",
+          "text": "activities especially the release of greenhouse gases into the at",
+          "timestamp": "00:01:20",
+          "raw_timestamp": 80.5935389995575,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775805676/meeting_intelligence/ed2790b5/p8.jpg",
+          "created_at": 1775805677.331491
+        }
+      ]
+    }
+  },
+  "transcripts": [
+    {
+      "person_id": "p1",
+      "text": "hello my name is silent and I am from",
+      "timestamp": "00:00:03",
+      "raw_timestamp": 3.59395694732666,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775805599/meeting_intelligence/ed2790b5/p1.jpg",
+      "created_at": 1775805599.648152
+    },
+    {
+      "person_id": "p1",
+      "text": "from India",
+      "timestamp": "00:00:07",
+      "raw_timestamp": 7.093941926956177,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775805601/meeting_intelligence/ed2790b5/p1.jpg",
+      "created_at": 1775805602.6081338
+    },
+    {
+      "person_id": "p2",
+      "text": "hello global warming is",
+      "timestamp": "00:00:14",
+      "raw_timestamp": 14.093383073806763,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775805608/meeting_intelligence/ed2790b5/p2.jpg",
+      "created_at": 1775805609.671954
+    },
+    {
+      "person_id": "p2",
+      "text": "serious issue we have to control it",
+      "timestamp": "00:00:17",
+      "raw_timestamp": 17.59382700920105,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775805616/meeting_intelligence/ed2790b5/p2.jpg",
+      "created_at": 1775805616.794462
+    },
+    {
+      "person_id": "p2",
+      "text": "global warming",
+      "timestamp": "00:00:28",
+      "raw_timestamp": 28.09409189224243,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775805622/meeting_intelligence/ed2790b5/p2.jpg",
+      "created_at": 1775805623.6748438
+    },
+    {
+      "person_id": "p2",
+      "text": "can cause destruction to earth and its",
+      "timestamp": "00:00:31",
+      "raw_timestamp": 31.594333171844482,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775805626/meeting_intelligence/ed2790b5/p2.jpg",
+      "created_at": 1775805627.233213
+    },
+    {
+      "person_id": "p3",
+      "text": "environment so we have to be careful about it",
+      "timestamp": "00:00:35",
+      "raw_timestamp": 35.09369206428528,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775805629/meeting_intelligence/ed2790b5/p3.jpg",
+      "created_at": 1775805630.735589
+    },
+    {
+      "person_id": "p8",
+      "text": "long term increase in average temperature during human",
+      "timestamp": "00:01:17",
+      "raw_timestamp": 77.0935001373291,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775805675/meeting_intelligence/ed2790b5/p8.jpg",
+      "created_at": 1775805676.31866
+    },
+    {
+      "person_id": "p8",
+      "text": "activities especially the release of greenhouse gases into the at",
+      "timestamp": "00:01:20",
+      "raw_timestamp": 80.5935389995575,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775805676/meeting_intelligence/ed2790b5/p8.jpg",
+      "created_at": 1775805677.331491
+    }
+  ],
+  "ended_at": 1775805683.318955
+}

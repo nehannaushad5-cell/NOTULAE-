@@ -1,0 +1,188 @@
+{
+  "meeting_id": "1fdc3f08",
+  "title": "Meeting 1fdc3f08",
+  "created_at": 1775811477.1001348,
+  "status": "ended",
+  "speakers": {
+    "p1": {
+      "person_id": "p1",
+      "display_name": "alenn",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811502/meeting_intelligence/1fdc3f08/p1.jpg",
+      "joined_at": 1775811479.223739,
+      "transcripts": [
+        {
+          "person_id": "p1",
+          "text": "gradual increase in Earth's average temperature due to",
+          "timestamp": "00:00:07",
+          "raw_timestamp": 7.104194164276123,
+          "confidence": 0.79,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811491/meeting_intelligence/1fdc3f08/p1.jpg",
+          "created_at": 1775811492.71981
+        },
+        {
+          "person_id": "p1",
+          "text": "due to the buildup of greenhouse gases like carbon di",
+          "timestamp": "00:00:10",
+          "raw_timestamp": 10.604219913482666,
+          "confidence": 0.2,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811493/meeting_intelligence/1fdc3f08/p1.jpg",
+          "created_at": 1775811494.477248
+        }
+      ]
+    },
+    "p2": {
+      "person_id": "p2",
+      "display_name": "ladoo",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811486/meeting_intelligence/1fdc3f08/p2.jpg",
+      "joined_at": 1775811479.29932,
+      "transcripts": [
+        {
+          "person_id": "p2",
+          "text": "let's start with the Global Warming",
+          "timestamp": "00:00:00",
+          "raw_timestamp": 0.10439395904541016,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811481/meeting_intelligence/1fdc3f08/p2.jpg",
+          "created_at": 1775811483.555626
+        },
+        {
+          "person_id": "p2",
+          "text": "actually means it refers to the",
+          "timestamp": "00:00:03",
+          "raw_timestamp": 3.6043269634246826,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811486/meeting_intelligence/1fdc3f08/p2.jpg",
+          "created_at": 1775811491.738299
+        }
+      ]
+    },
+    "p4": {
+      "person_id": "p4",
+      "display_name": "p4",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811491/meeting_intelligence/1fdc3f08/p4.jpg",
+      "joined_at": 1775811489.789242,
+      "transcripts": []
+    },
+    "p5": {
+      "person_id": "p5",
+      "display_name": "p5",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811492/meeting_intelligence/1fdc3f08/p5.jpg",
+      "joined_at": 1775811491.716247,
+      "transcripts": []
+    },
+    "p7": {
+      "person_id": "p7",
+      "display_name": "p7",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811499/meeting_intelligence/1fdc3f08/p7.jpg",
+      "joined_at": 1775811497.759846,
+      "transcripts": [
+        {
+          "person_id": "p7",
+          "text": "dioxide and methane in the atmosphere",
+          "timestamp": "00:00:14",
+          "raw_timestamp": 14.104321002960205,
+          "confidence": 0.31,
+          "face_url": "/api/meeting/1fdc3f08/faces/p7.jpg",
+          "created_at": 1775811497.800755
+        }
+      ]
+    },
+    "p9": {
+      "person_id": "p9",
+      "display_name": "ladoo",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811499/meeting_intelligence/1fdc3f08/p9.jpg",
+      "joined_at": 1775811498.923879,
+      "transcripts": []
+    },
+    "p10": {
+      "person_id": "p10",
+      "display_name": "ladoo",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811502/meeting_intelligence/1fdc3f08/p10.jpg",
+      "joined_at": 1775811500.247134,
+      "transcripts": []
+    },
+    "p11": {
+      "person_id": "p11",
+      "display_name": "ladoo",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811511/meeting_intelligence/1fdc3f08/p11.jpg",
+      "joined_at": 1775811504.0852091,
+      "transcripts": []
+    },
+    "p13": {
+      "person_id": "p13",
+      "display_name": "p13",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811505/meeting_intelligence/1fdc3f08/p13.jpg",
+      "joined_at": 1775811505.330558,
+      "transcripts": []
+    },
+    "p14": {
+      "person_id": "p14",
+      "display_name": "nehann",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811506/meeting_intelligence/1fdc3f08/p14.jpg",
+      "joined_at": 1775811505.40046,
+      "transcripts": []
+    },
+    "p15": {
+      "person_id": "p15",
+      "display_name": "p15",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811506/meeting_intelligence/1fdc3f08/p15.jpg",
+      "joined_at": 1775811506.9172869,
+      "transcripts": []
+    },
+    "p21": {
+      "person_id": "p21",
+      "display_name": "p21",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811512/meeting_intelligence/1fdc3f08/p21.jpg",
+      "joined_at": 1775811513.280517,
+      "transcripts": []
+    }
+  },
+  "transcripts": [
+    {
+      "person_id": "p2",
+      "text": "let's start with the Global Warming",
+      "timestamp": "00:00:00",
+      "raw_timestamp": 0.10439395904541016,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811481/meeting_intelligence/1fdc3f08/p2.jpg",
+      "created_at": 1775811483.555626
+    },
+    {
+      "person_id": "p2",
+      "text": "actually means it refers to the",
+      "timestamp": "00:00:03",
+      "raw_timestamp": 3.6043269634246826,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811486/meeting_intelligence/1fdc3f08/p2.jpg",
+      "created_at": 1775811491.738299
+    },
+    {
+      "person_id": "p1",
+      "text": "gradual increase in Earth's average temperature due to",
+      "timestamp": "00:00:07",
+      "raw_timestamp": 7.104194164276123,
+      "confidence": 0.79,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811491/meeting_intelligence/1fdc3f08/p1.jpg",
+      "created_at": 1775811492.71981
+    },
+    {
+      "person_id": "p1",
+      "text": "due to the buildup of greenhouse gases like carbon di",
+      "timestamp": "00:00:10",
+      "raw_timestamp": 10.604219913482666,
+      "confidence": 0.2,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811493/meeting_intelligence/1fdc3f08/p1.jpg",
+      "created_at": 1775811494.477248
+    },
+    {
+      "person_id": "p7",
+      "text": "dioxide and methane in the atmosphere",
+      "timestamp": "00:00:14",
+      "raw_timestamp": 14.104321002960205,
+      "confidence": 0.31,
+      "face_url": "/api/meeting/1fdc3f08/faces/p7.jpg",
+      "created_at": 1775811497.800755
+    }
+  ],
+  "ended_at": 1775811515.722657
+}

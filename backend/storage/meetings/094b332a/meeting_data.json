@@ -1,0 +1,768 @@
+{
+  "meeting_id": "094b332a",
+  "title": "Meeting 094b332a",
+  "created_at": 1777010102.183637,
+  "status": "ended",
+  "speakers": {
+    "p1": {
+      "person_id": "p1",
+      "display_name": "Naveen",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010121/meeting_intelligence/094b332a/p1.jpg",
+      "joined_at": 1777010104.599783,
+      "transcripts": [
+        {
+          "person_id": "p1",
+          "text": "തിന്മയുടെ വിഭാഗത്തിന്",
+          "timestamp": "00:00:00",
+          "raw_timestamp": 0.11210894584655762,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010107/meeting_intelligence/094b332a/p1.jpg",
+          "created_at": 1777010108.926024
+        },
+        {
+          "person_id": "p1",
+          "text": "നന്മയുടെ പ്രചാരണത്തിനും വേണ്ടി",
+          "timestamp": "00:00:03",
+          "raw_timestamp": 3.6120450496673584,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010111/meeting_intelligence/094b332a/p1.jpg",
+          "created_at": 1777010112.626383
+        },
+        {
+          "person_id": "p1",
+          "text": "നിയോഗിക്കപ്പെട്ട വിഭാഗത്തിന്",
+          "timestamp": "00:00:07",
+          "raw_timestamp": 7.111788034439087,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010115/meeting_intelligence/094b332a/p1.jpg",
+          "created_at": 1777010115.976237
+        },
+        {
+          "person_id": "p1",
+          "text": "അശ്ലീലം പറയണ്ട",
+          "timestamp": "00:00:14",
+          "raw_timestamp": 14.112035989761353,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010121/meeting_intelligence/094b332a/p1.jpg",
+          "created_at": 1777010123.215032
+        }
+      ]
+    },
+    "p3": {
+      "person_id": "p3",
+      "display_name": "Naveen",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010140/meeting_intelligence/094b332a/p3.jpg",
+      "joined_at": 1777010120.28736,
+      "transcripts": [
+        {
+          "person_id": "p3",
+          "text": "നന്മയും തിന്മയും എന്തെന്ന",
+          "timestamp": "00:00:17",
+          "raw_timestamp": 17.61202597618103,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010125/meeting_intelligence/094b332a/p3.jpg",
+          "created_at": 1777010126.404309
+        },
+        {
+          "person_id": "p3",
+          "text": "അറിയാത്ത ആറാം നൂറ്റാണ്ടിലെ അറബികളെ",
+          "timestamp": "00:00:21",
+          "raw_timestamp": 21.11205506324768,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010129/meeting_intelligence/094b332a/p3.jpg",
+          "created_at": 1777010130.252741
+        },
+        {
+          "person_id": "p3",
+          "text": "നിവിൻ അറ്റൻഡ് വന്നാ എന്താ",
+          "timestamp": "00:00:28",
+          "raw_timestamp": 28.111552953720093,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010136/meeting_intelligence/094b332a/p3.jpg",
+          "created_at": 1777010137.100532
+        },
+        {
+          "person_id": "p3",
+          "text": "ആന പിന്നെ ആരാണ് എന്നെ",
+          "timestamp": "00:00:31",
+          "raw_timestamp": 31.61203098297119,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010140/meeting_intelligence/094b332a/p3.jpg",
+          "created_at": 1777010141.2269282
+        }
+      ]
+    },
+    "p6": {
+      "person_id": "p6",
+      "display_name": "p6",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010141/meeting_intelligence/094b332a/p6.jpg",
+      "joined_at": 1777010140.913311,
+      "transcripts": []
+    },
+    "p7": {
+      "person_id": "p7",
+      "display_name": "nehann",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010157/meeting_intelligence/094b332a/p7.jpg",
+      "joined_at": 1777010141.0025432,
+      "transcripts": [
+        {
+          "person_id": "p7",
+          "text": "ഇന്ത്യയിലേക്ക് പറഞ്ഞേ",
+          "timestamp": "00:00:38",
+          "raw_timestamp": 38.612202882766724,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010145/meeting_intelligence/094b332a/p7.jpg",
+          "created_at": 1777010147.739328
+        },
+        {
+          "person_id": "p7",
+          "text": "നിഹാല്",
+          "timestamp": "00:00:42",
+          "raw_timestamp": 42.11165690422058,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010154/meeting_intelligence/094b332a/p7.jpg",
+          "created_at": 1777010155.4371479
+        },
+        {
+          "person_id": "p7",
+          "text": "പിന്നെ നബി പെട്ടെന്ന്",
+          "timestamp": "00:00:49",
+          "raw_timestamp": 49.193450927734375,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010156/meeting_intelligence/094b332a/p7.jpg",
+          "created_at": 1777010158.374968
+        },
+        {
+          "person_id": "p7",
+          "text": "പിന്നെ കാണാം ഇത് ഇങ്ങനെ അടിക്കുന്നത്",
+          "timestamp": "00:00:56",
+          "raw_timestamp": 56.19335389137268,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010157/meeting_intelligence/094b332a/p7.jpg",
+          "created_at": 1777010165.297601
+        }
+      ]
+    },
+    "p8": {
+      "person_id": "p8",
+      "display_name": "p8",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010151/meeting_intelligence/094b332a/p8.jpg",
+      "joined_at": 1777010150.5149,
+      "transcripts": []
+    },
+    "p9": {
+      "person_id": "p9",
+      "display_name": "Senin",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010173/meeting_intelligence/094b332a/p9.jpg",
+      "joined_at": 1777010158.771269,
+      "transcripts": [
+        {
+          "person_id": "p9",
+          "text": "കാലടിക്ക് പോകേണ്ട",
+          "timestamp": "00:00:59",
+          "raw_timestamp": 59.69326210021973,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010167/meeting_intelligence/094b332a/p9.jpg",
+          "created_at": 1777010168.813698
+        }
+      ]
+    },
+    "p10": {
+      "person_id": "p10",
+      "display_name": "p10",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010175/meeting_intelligence/094b332a/p10.jpg",
+      "joined_at": 1777010175.55374,
+      "transcripts": []
+    },
+    "p11": {
+      "person_id": "p11",
+      "display_name": "Naveen",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010224/meeting_intelligence/094b332a/p11.jpg",
+      "joined_at": 1777010176.953975,
+      "transcripts": [
+        {
+          "person_id": "p11",
+          "text": "അപ്പൊ നമ്മൾ",
+          "timestamp": "00:01:13",
+          "raw_timestamp": 73.6931300163269,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010179/meeting_intelligence/094b332a/p11.jpg",
+          "created_at": 1777010182.283106
+        },
+        {
+          "person_id": "p11",
+          "text": "പറഞ്ഞുവരുന്ന കാര്യം എന്താന്ന് വെച്ചാൽ ഈ പൂച്ചയെ നയം തമ്മി",
+          "timestamp": "00:01:17",
+          "raw_timestamp": 77.19334387779236,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010185/meeting_intelligence/094b332a/p11.jpg",
+          "created_at": 1777010186.551418
+        },
+        {
+          "person_id": "p11",
+          "text": "തമ്മിലുള്ള മെയിൻ ഡിഫറൻസ് എന്ന് പറഞ്ഞാൽ പൂച്ചക്ക് മി",
+          "timestamp": "00:01:20",
+          "raw_timestamp": 80.69325423240662,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010189/meeting_intelligence/094b332a/p11.jpg",
+          "created_at": 1777010190.163085
+        },
+        {
+          "person_id": "p11",
+          "text": "ഏഷ്യാനെറ്റ് നായക്ക് ചെറിയ മീശയാണ്",
+          "timestamp": "00:01:24",
+          "raw_timestamp": 84.19287610054016,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010190/meeting_intelligence/094b332a/p11.jpg",
+          "created_at": 1777010193.509582
+        },
+        {
+          "person_id": "p11",
+          "text": "നീ ഭക്ഷണം കഴിച്ചിട്ട് പറയ",
+          "timestamp": "00:01:34",
+          "raw_timestamp": 94.69309687614441,
+          "confidence": 0.58,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010200/meeting_intelligence/094b332a/p11.jpg",
+          "created_at": 1777010204.006807
+        },
+        {
+          "person_id": "p11",
+          "text": "പറയേണ്ടത്",
+          "timestamp": "00:01:38",
+          "raw_timestamp": 98.19335389137268,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010200/meeting_intelligence/094b332a/p11.jpg",
+          "created_at": 1777010210.798562
+        },
+        {
+          "person_id": "p11",
+          "text": "വീടിൻറെ ഫുള്ളാണ് ഇല്ല",
+          "timestamp": "00:01:41",
+          "raw_timestamp": 101.69322896003723,
+          "confidence": 0.03,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010200/meeting_intelligence/094b332a/p11.jpg",
+          "created_at": 1777010211.802783
+        },
+        {
+          "person_id": "p11",
+          "text": "ആണെന്ന് പറഞ്ഞാൽ പൂച്ചയ്ക്ക് നീ അവിടെ നിന്നിട്ട്",
+          "timestamp": "00:01:52",
+          "raw_timestamp": 112.19311308860779,
+          "confidence": 0.03,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010220/meeting_intelligence/094b332a/p11.jpg",
+          "created_at": 1777010221.527293
+        },
+        {
+          "person_id": "p11",
+          "text": "ചുരിദാർ",
+          "timestamp": "00:01:55",
+          "raw_timestamp": 115.69312000274658,
+          "confidence": 0.02,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010223/meeting_intelligence/094b332a/p11.jpg",
+          "created_at": 1777010224.506804
+        },
+        {
+          "person_id": "p11",
+          "text": "മലയാളം",
+          "timestamp": "00:01:59",
+          "raw_timestamp": 119.19267296791077,
+          "confidence": 0.07,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010224/meeting_intelligence/094b332a/p11.jpg",
+          "created_at": 1777010228.014511
+        }
+      ]
+    },
+    "p12": {
+      "person_id": "p12",
+      "display_name": "Naveen",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010256/meeting_intelligence/094b332a/p12.jpg",
+      "joined_at": 1777010203.4777448,
+      "transcripts": [
+        {
+          "person_id": "p12",
+          "text": "നീയെന്ന നമുക്ക് കുറച്ചുനേരം",
+          "timestamp": "00:02:02",
+          "raw_timestamp": 122.6930890083313,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010229/meeting_intelligence/094b332a/p12.jpg",
+          "created_at": 1777010231.749295
+        },
+        {
+          "person_id": "p12",
+          "text": "ഇംഗ്ലീഷിലേക്ക് മാറ്റി മലയാളത്തിൽ",
+          "timestamp": "00:02:09",
+          "raw_timestamp": 129.69303107261658,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010237/meeting_intelligence/094b332a/p12.jpg",
+          "created_at": 1777010238.796652
+        },
+        {
+          "person_id": "p12",
+          "text": "ആംഗലേയം",
+          "timestamp": "00:02:13",
+          "raw_timestamp": 133.19313883781433,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010240/meeting_intelligence/094b332a/p12.jpg",
+          "created_at": 1777010242.235956
+        },
+        {
+          "person_id": "p12",
+          "text": "ആംഗ്യഭാഷയിൽ നമുക്ക് സംസാരിക്കാൻ",
+          "timestamp": "00:02:16",
+          "raw_timestamp": 136.69319605827332,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010244/meeting_intelligence/094b332a/p12.jpg",
+          "created_at": 1777010246.005453
+        },
+        {
+          "person_id": "p12",
+          "text": "ലോകകപ്പ് വീഡിയോ കിട്ടണില്ല പിന്നെ വീഡിയോ",
+          "timestamp": "00:02:20",
+          "raw_timestamp": 140.19352912902832,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010247/meeting_intelligence/094b332a/p12.jpg",
+          "created_at": 1777010249.365994
+        },
+        {
+          "person_id": "p12",
+          "text": "വീഡിയോ വേണ്ടേ എന്നെ കാണാനില്ല വീഡിയോ",
+          "timestamp": "00:02:23",
+          "raw_timestamp": 143.76100611686707,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010251/meeting_intelligence/094b332a/p12.jpg",
+          "created_at": 1777010252.986051
+        },
+        {
+          "person_id": "p12",
+          "text": "ആരു പറഞ്ഞു മോഡല് ഡിറ്റക്റ്റ് ചെയ്തിട്ട് അയാളുടെ പേര്",
+          "timestamp": "00:02:27",
+          "raw_timestamp": 147.26088690757751,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010253/meeting_intelligence/094b332a/p12.jpg",
+          "created_at": 1777010256.920518
+        },
+        {
+          "person_id": "p12",
+          "text": "അപ്പോൾ ഞാൻ എവിടാണ്",
+          "timestamp": "00:02:30",
+          "raw_timestamp": 150.76119804382324,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010256/meeting_intelligence/094b332a/p12.jpg",
+          "created_at": 1777010259.7134778
+        }
+      ]
+    },
+    "p13": {
+      "person_id": "p13",
+      "display_name": "p13",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010260/meeting_intelligence/094b332a/p13.jpg",
+      "joined_at": 1777010255.337353,
+      "transcripts": []
+    },
+    "p14": {
+      "person_id": "p14",
+      "display_name": "nehann",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010282/meeting_intelligence/094b332a/p14.jpg",
+      "joined_at": 1777010260.1750011,
+      "transcripts": [
+        {
+          "person_id": "p14",
+          "text": "ഞാൻ നിന്നെ കാണാൻ",
+          "timestamp": "00:02:34",
+          "raw_timestamp": 154.26091408729553,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010262/meeting_intelligence/094b332a/p14.jpg",
+          "created_at": 1777010263.154997
+        },
+        {
+          "person_id": "p14",
+          "text": "ഞാൻ സംസാരിക്കുമ്പോൾ",
+          "timestamp": "00:02:37",
+          "raw_timestamp": 157.76101183891296,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010265/meeting_intelligence/094b332a/p14.jpg",
+          "created_at": 1777010267.215945
+        },
+        {
+          "person_id": "p14",
+          "text": "എന്നെ വീണില്ലല്ലോ",
+          "timestamp": "00:02:44",
+          "raw_timestamp": 164.7612268924713,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010272/meeting_intelligence/094b332a/p14.jpg",
+          "created_at": 1777010274.20085
+        },
+        {
+          "person_id": "p14",
+          "text": "അർജൻറീന പിന്നെ പിന്നെ",
+          "timestamp": "00:02:48",
+          "raw_timestamp": 168.26103496551514,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010276/meeting_intelligence/094b332a/p14.jpg",
+          "created_at": 1777010277.372375
+        },
+        {
+          "person_id": "p14",
+          "text": "2 3 3",
+          "timestamp": "00:02:51",
+          "raw_timestamp": 171.76058316230774,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010278/meeting_intelligence/094b332a/p14.jpg",
+          "created_at": 1777010280.816609
+        }
+      ]
+    },
+    "p15": {
+      "person_id": "p15",
+      "display_name": "p15",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010280/meeting_intelligence/094b332a/p15.jpg",
+      "joined_at": 1777010281.006125,
+      "transcripts": []
+    }
+  },
+  "transcripts": [
+    {
+      "person_id": "p1",
+      "text": "തിന്മയുടെ വിഭാഗത്തിന്",
+      "timestamp": "00:00:00",
+      "raw_timestamp": 0.11210894584655762,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010107/meeting_intelligence/094b332a/p1.jpg",
+      "created_at": 1777010108.926024
+    },
+    {
+      "person_id": "p1",
+      "text": "നന്മയുടെ പ്രചാരണത്തിനും വേണ്ടി",
+      "timestamp": "00:00:03",
+      "raw_timestamp": 3.6120450496673584,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010111/meeting_intelligence/094b332a/p1.jpg",
+      "created_at": 1777010112.626383
+    },
+    {
+      "person_id": "p1",
+      "text": "നിയോഗിക്കപ്പെട്ട വിഭാഗത്തിന്",
+      "timestamp": "00:00:07",
+      "raw_timestamp": 7.111788034439087,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010115/meeting_intelligence/094b332a/p1.jpg",
+      "created_at": 1777010115.976237
+    },
+    {
+      "person_id": "p1",
+      "text": "അശ്ലീലം പറയണ്ട",
+      "timestamp": "00:00:14",
+      "raw_timestamp": 14.112035989761353,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010121/meeting_intelligence/094b332a/p1.jpg",
+      "created_at": 1777010123.215032
+    },
+    {
+      "person_id": "p3",
+      "text": "നന്മയും തിന്മയും എന്തെന്ന",
+      "timestamp": "00:00:17",
+      "raw_timestamp": 17.61202597618103,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010125/meeting_intelligence/094b332a/p3.jpg",
+      "created_at": 1777010126.404309
+    },
+    {
+      "person_id": "p3",
+      "text": "അറിയാത്ത ആറാം നൂറ്റാണ്ടിലെ അറബികളെ",
+      "timestamp": "00:00:21",
+      "raw_timestamp": 21.11205506324768,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010129/meeting_intelligence/094b332a/p3.jpg",
+      "created_at": 1777010130.252741
+    },
+    {
+      "person_id": "p3",
+      "text": "നിവിൻ അറ്റൻഡ് വന്നാ എന്താ",
+      "timestamp": "00:00:28",
+      "raw_timestamp": 28.111552953720093,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010136/meeting_intelligence/094b332a/p3.jpg",
+      "created_at": 1777010137.100532
+    },
+    {
+      "person_id": "p3",
+      "text": "ആന പിന്നെ ആരാണ് എന്നെ",
+      "timestamp": "00:00:31",
+      "raw_timestamp": 31.61203098297119,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010140/meeting_intelligence/094b332a/p3.jpg",
+      "created_at": 1777010141.2269282
+    },
+    {
+      "person_id": "p7",
+      "text": "ഇന്ത്യയിലേക്ക് പറഞ്ഞേ",
+      "timestamp": "00:00:38",
+      "raw_timestamp": 38.612202882766724,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010145/meeting_intelligence/094b332a/p7.jpg",
+      "created_at": 1777010147.739328
+    },
+    {
+      "person_id": "p7",
+      "text": "നിഹാല്",
+      "timestamp": "00:00:42",
+      "raw_timestamp": 42.11165690422058,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010154/meeting_intelligence/094b332a/p7.jpg",
+      "created_at": 1777010155.4371479
+    },
+    {
+      "person_id": "p7",
+      "text": "പിന്നെ നബി പെട്ടെന്ന്",
+      "timestamp": "00:00:49",
+      "raw_timestamp": 49.193450927734375,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010156/meeting_intelligence/094b332a/p7.jpg",
+      "created_at": 1777010158.374968
+    },
+    {
+      "person_id": "p7",
+      "text": "പിന്നെ കാണാം ഇത് ഇങ്ങനെ അടിക്കുന്നത്",
+      "timestamp": "00:00:56",
+      "raw_timestamp": 56.19335389137268,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010157/meeting_intelligence/094b332a/p7.jpg",
+      "created_at": 1777010165.297601
+    },
+    {
+      "person_id": "p9",
+      "text": "കാലടിക്ക് പോകേണ്ട",
+      "timestamp": "00:00:59",
+      "raw_timestamp": 59.69326210021973,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010167/meeting_intelligence/094b332a/p9.jpg",
+      "created_at": 1777010168.813698
+    },
+    {
+      "person_id": "p11",
+      "text": "അപ്പൊ നമ്മൾ",
+      "timestamp": "00:01:13",
+      "raw_timestamp": 73.6931300163269,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010179/meeting_intelligence/094b332a/p11.jpg",
+      "created_at": 1777010182.283106
+    },
+    {
+      "person_id": "p11",
+      "text": "പറഞ്ഞുവരുന്ന കാര്യം എന്താന്ന് വെച്ചാൽ ഈ പൂച്ചയെ നയം തമ്മി",
+      "timestamp": "00:01:17",
+      "raw_timestamp": 77.19334387779236,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010185/meeting_intelligence/094b332a/p11.jpg",
+      "created_at": 1777010186.551418
+    },
+    {
+      "person_id": "p11",
+      "text": "തമ്മിലുള്ള മെയിൻ ഡിഫറൻസ് എന്ന് പറഞ്ഞാൽ പൂച്ചക്ക് മി",
+      "timestamp": "00:01:20",
+      "raw_timestamp": 80.69325423240662,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010189/meeting_intelligence/094b332a/p11.jpg",
+      "created_at": 1777010190.163085
+    },
+    {
+      "person_id": "p11",
+      "text": "ഏഷ്യാനെറ്റ് നായക്ക് ചെറിയ മീശയാണ്",
+      "timestamp": "00:01:24",
+      "raw_timestamp": 84.19287610054016,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010190/meeting_intelligence/094b332a/p11.jpg",
+      "created_at": 1777010193.509582
+    },
+    {
+      "person_id": "p11",
+      "text": "നീ ഭക്ഷണം കഴിച്ചിട്ട് പറയ",
+      "timestamp": "00:01:34",
+      "raw_timestamp": 94.69309687614441,
+      "confidence": 0.58,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010200/meeting_intelligence/094b332a/p11.jpg",
+      "created_at": 1777010204.006807
+    },
+    {
+      "person_id": "p11",
+      "text": "പറയേണ്ടത്",
+      "timestamp": "00:01:38",
+      "raw_timestamp": 98.19335389137268,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010200/meeting_intelligence/094b332a/p11.jpg",
+      "created_at": 1777010210.798562
+    },
+    {
+      "person_id": "p11",
+      "text": "വീടിൻറെ ഫുള്ളാണ് ഇല്ല",
+      "timestamp": "00:01:41",
+      "raw_timestamp": 101.69322896003723,
+      "confidence": 0.03,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010200/meeting_intelligence/094b332a/p11.jpg",
+      "created_at": 1777010211.802783
+    },
+    {
+      "person_id": "unknown",
+      "text": "നീ ഇവിടെ 2",
+      "timestamp": "00:01:45",
+      "raw_timestamp": 105.19371318817139,
+      "confidence": 0,
+      "face_url": "",
+      "created_at": 1777010214.3238301
+    },
+    {
+      "person_id": "unknown",
+      "text": "എന്തൊക്കെയോ ഡിഫറൻസ് എന്താണെന്ന്",
+      "timestamp": "00:01:48",
+      "raw_timestamp": 108.69315600395203,
+      "confidence": 0,
+      "face_url": "",
+      "created_at": 1777010217.917075
+    },
+    {
+      "person_id": "p11",
+      "text": "ആണെന്ന് പറഞ്ഞാൽ പൂച്ചയ്ക്ക് നീ അവിടെ നിന്നിട്ട്",
+      "timestamp": "00:01:52",
+      "raw_timestamp": 112.19311308860779,
+      "confidence": 0.03,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010220/meeting_intelligence/094b332a/p11.jpg",
+      "created_at": 1777010221.527293
+    },
+    {
+      "person_id": "p11",
+      "text": "ചുരിദാർ",
+      "timestamp": "00:01:55",
+      "raw_timestamp": 115.69312000274658,
+      "confidence": 0.02,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010223/meeting_intelligence/094b332a/p11.jpg",
+      "created_at": 1777010224.506804
+    },
+    {
+      "person_id": "p11",
+      "text": "മലയാളം",
+      "timestamp": "00:01:59",
+      "raw_timestamp": 119.19267296791077,
+      "confidence": 0.07,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010224/meeting_intelligence/094b332a/p11.jpg",
+      "created_at": 1777010228.014511
+    },
+    {
+      "person_id": "p12",
+      "text": "നീയെന്ന നമുക്ക് കുറച്ചുനേരം",
+      "timestamp": "00:02:02",
+      "raw_timestamp": 122.6930890083313,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010229/meeting_intelligence/094b332a/p12.jpg",
+      "created_at": 1777010231.749295
+    },
+    {
+      "person_id": "p12",
+      "text": "ഇംഗ്ലീഷിലേക്ക് മാറ്റി മലയാളത്തിൽ",
+      "timestamp": "00:02:09",
+      "raw_timestamp": 129.69303107261658,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010237/meeting_intelligence/094b332a/p12.jpg",
+      "created_at": 1777010238.796652
+    },
+    {
+      "person_id": "p12",
+      "text": "ആംഗലേയം",
+      "timestamp": "00:02:13",
+      "raw_timestamp": 133.19313883781433,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010240/meeting_intelligence/094b332a/p12.jpg",
+      "created_at": 1777010242.235956
+    },
+    {
+      "person_id": "p12",
+      "text": "ആംഗ്യഭാഷയിൽ നമുക്ക് സംസാരിക്കാൻ",
+      "timestamp": "00:02:16",
+      "raw_timestamp": 136.69319605827332,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010244/meeting_intelligence/094b332a/p12.jpg",
+      "created_at": 1777010246.005453
+    },
+    {
+      "person_id": "p12",
+      "text": "ലോകകപ്പ് വീഡിയോ കിട്ടണില്ല പിന്നെ വീഡിയോ",
+      "timestamp": "00:02:20",
+      "raw_timestamp": 140.19352912902832,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010247/meeting_intelligence/094b332a/p12.jpg",
+      "created_at": 1777010249.365994
+    },
+    {
+      "person_id": "p12",
+      "text": "വീഡിയോ വേണ്ടേ എന്നെ കാണാനില്ല വീഡിയോ",
+      "timestamp": "00:02:23",
+      "raw_timestamp": 143.76100611686707,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010251/meeting_intelligence/094b332a/p12.jpg",
+      "created_at": 1777010252.986051
+    },
+    {
+      "person_id": "p12",
+      "text": "ആരു പറഞ്ഞു മോഡല് ഡിറ്റക്റ്റ് ചെയ്തിട്ട് അയാളുടെ പേര്",
+      "timestamp": "00:02:27",
+      "raw_timestamp": 147.26088690757751,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010253/meeting_intelligence/094b332a/p12.jpg",
+      "created_at": 1777010256.920518
+    },
+    {
+      "person_id": "p12",
+      "text": "അപ്പോൾ ഞാൻ എവിടാണ്",
+      "timestamp": "00:02:30",
+      "raw_timestamp": 150.76119804382324,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010256/meeting_intelligence/094b332a/p12.jpg",
+      "created_at": 1777010259.7134778
+    },
+    {
+      "person_id": "p14",
+      "text": "ഞാൻ നിന്നെ കാണാൻ",
+      "timestamp": "00:02:34",
+      "raw_timestamp": 154.26091408729553,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010262/meeting_intelligence/094b332a/p14.jpg",
+      "created_at": 1777010263.154997
+    },
+    {
+      "person_id": "p14",
+      "text": "ഞാൻ സംസാരിക്കുമ്പോൾ",
+      "timestamp": "00:02:37",
+      "raw_timestamp": 157.76101183891296,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010265/meeting_intelligence/094b332a/p14.jpg",
+      "created_at": 1777010267.215945
+    },
+    {
+      "person_id": "p14",
+      "text": "എന്നെ വീണില്ലല്ലോ",
+      "timestamp": "00:02:44",
+      "raw_timestamp": 164.7612268924713,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010272/meeting_intelligence/094b332a/p14.jpg",
+      "created_at": 1777010274.20085
+    },
+    {
+      "person_id": "p14",
+      "text": "അർജൻറീന പിന്നെ പിന്നെ",
+      "timestamp": "00:02:48",
+      "raw_timestamp": 168.26103496551514,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010276/meeting_intelligence/094b332a/p14.jpg",
+      "created_at": 1777010277.372375
+    },
+    {
+      "person_id": "p14",
+      "text": "2 3 3",
+      "timestamp": "00:02:51",
+      "raw_timestamp": 171.76058316230774,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010278/meeting_intelligence/094b332a/p14.jpg",
+      "created_at": 1777010280.816609
+    }
+  ],
+  "ended_at": 1777010284.2733262
+}

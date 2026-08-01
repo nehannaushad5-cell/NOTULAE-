@@ -1,0 +1,195 @@
+{
+  "meeting_id": "f6bdb3be",
+  "title": "Meeting f6bdb3be",
+  "created_at": 1775744986.6698549,
+  "status": "ended",
+  "speakers": {
+    "p1": {
+      "person_id": "p1",
+      "display_name": "p1",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775744990/meeting_intelligence/f6bdb3be/p1.jpg",
+      "joined_at": 1775744988.912972,
+      "transcripts": []
+    },
+    "p2": {
+      "person_id": "p2",
+      "display_name": "Alena",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775744993/meeting_intelligence/f6bdb3be/p2.jpg",
+      "joined_at": 1775744989.816514,
+      "transcripts": []
+    },
+    "p7": {
+      "person_id": "p7",
+      "display_name": "Alena",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745007/meeting_intelligence/f6bdb3be/p7.jpg",
+      "joined_at": 1775744994.00448,
+      "transcripts": [
+        {
+          "person_id": "p7",
+          "text": "global",
+          "timestamp": "00:00:17",
+          "raw_timestamp": 17.991259813308716,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745007/meeting_intelligence/f6bdb3be/p7.jpg",
+          "created_at": 1775745011.085493
+        }
+      ]
+    },
+    "p8": {
+      "person_id": "p8",
+      "display_name": "alenn",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775744997/meeting_intelligence/f6bdb3be/p8.jpg",
+      "joined_at": 1775744996.5881732,
+      "transcripts": []
+    },
+    "p12": {
+      "person_id": "p12",
+      "display_name": "p12",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745019/meeting_intelligence/f6bdb3be/p12.jpg",
+      "joined_at": 1775745020.3911831,
+      "transcripts": []
+    },
+    "p13": {
+      "person_id": "p13",
+      "display_name": "amall",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745045/meeting_intelligence/f6bdb3be/p13.jpg",
+      "joined_at": 1775745021.694954,
+      "transcripts": []
+    },
+    "p14": {
+      "person_id": "p14",
+      "display_name": "alenn",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745045/meeting_intelligence/f6bdb3be/p14.jpg",
+      "joined_at": 1775745023.2350159,
+      "transcripts": []
+    },
+    "p16": {
+      "person_id": "p16",
+      "display_name": "Alena",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745035/meeting_intelligence/f6bdb3be/p16.jpg",
+      "joined_at": 1775745034.2954721,
+      "transcripts": [
+        {
+          "person_id": "p16",
+          "text": "at present",
+          "timestamp": "00:00:45",
+          "raw_timestamp": 45.98705577850342,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745035/meeting_intelligence/f6bdb3be/p16.jpg",
+          "created_at": 1775745039.273099
+        }
+      ]
+    },
+    "p17": {
+      "person_id": "p17",
+      "display_name": "Alena",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745075/meeting_intelligence/f6bdb3be/p17.jpg",
+      "joined_at": 1775745038.5906932,
+      "transcripts": [
+        {
+          "person_id": "p17",
+          "text": "Ganpati Baba",
+          "timestamp": "00:01:03",
+          "raw_timestamp": 63.48608469963074,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745054/meeting_intelligence/f6bdb3be/p17.jpg",
+          "created_at": 1775745056.8641212
+        },
+        {
+          "person_id": "p17",
+          "text": "Jay Shri Ram Jay",
+          "timestamp": "00:01:10",
+          "raw_timestamp": 70.48609375953674,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745062/meeting_intelligence/f6bdb3be/p17.jpg",
+          "created_at": 1775745064.034694
+        },
+        {
+          "person_id": "p17",
+          "text": "3",
+          "timestamp": "00:01:20",
+          "raw_timestamp": 80.98647093772888,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745073/meeting_intelligence/f6bdb3be/p17.jpg",
+          "created_at": 1775745074.155034
+        }
+      ]
+    },
+    "p18": {
+      "person_id": "p18",
+      "display_name": "p18",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745040/meeting_intelligence/f6bdb3be/p18.jpg",
+      "joined_at": 1775745040.7977622,
+      "transcripts": []
+    },
+    "p20": {
+      "person_id": "p20",
+      "display_name": "amall",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745058/meeting_intelligence/f6bdb3be/p20.jpg",
+      "joined_at": 1775745048.852544,
+      "transcripts": []
+    },
+    "p19": {
+      "person_id": "p19",
+      "display_name": "alenn",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745086/meeting_intelligence/f6bdb3be/p19.jpg",
+      "joined_at": 1775745048.966754,
+      "transcripts": []
+    },
+    "p21": {
+      "person_id": "p21",
+      "display_name": "amall",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745086/meeting_intelligence/f6bdb3be/p21.jpg",
+      "joined_at": 1775745062.822418,
+      "transcripts": []
+    }
+  },
+  "transcripts": [
+    {
+      "person_id": "p7",
+      "text": "global",
+      "timestamp": "00:00:17",
+      "raw_timestamp": 17.991259813308716,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745007/meeting_intelligence/f6bdb3be/p7.jpg",
+      "created_at": 1775745011.085493
+    },
+    {
+      "person_id": "p16",
+      "text": "at present",
+      "timestamp": "00:00:45",
+      "raw_timestamp": 45.98705577850342,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745035/meeting_intelligence/f6bdb3be/p16.jpg",
+      "created_at": 1775745039.273099
+    },
+    {
+      "person_id": "p17",
+      "text": "Ganpati Baba",
+      "timestamp": "00:01:03",
+      "raw_timestamp": 63.48608469963074,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745054/meeting_intelligence/f6bdb3be/p17.jpg",
+      "created_at": 1775745056.8641212
+    },
+    {
+      "person_id": "p17",
+      "text": "Jay Shri Ram Jay",
+      "timestamp": "00:01:10",
+      "raw_timestamp": 70.48609375953674,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745062/meeting_intelligence/f6bdb3be/p17.jpg",
+      "created_at": 1775745064.034694
+    },
+    {
+      "person_id": "p17",
+      "text": "3",
+      "timestamp": "00:01:20",
+      "raw_timestamp": 80.98647093772888,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745073/meeting_intelligence/f6bdb3be/p17.jpg",
+      "created_at": 1775745074.155034
+    }
+  ],
+  "ended_at": 1775745088.318408
+}

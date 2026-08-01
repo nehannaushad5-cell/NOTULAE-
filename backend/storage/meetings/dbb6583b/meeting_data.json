@@ -1,0 +1,51 @@
+{
+  "meeting_id": "dbb6583b",
+  "title": "Meeting dbb6583b",
+  "created_at": 1775811809.5856261,
+  "status": "ended",
+  "speakers": {
+    "p2": {
+      "person_id": "p2",
+      "display_name": "nabhaaa",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811813/meeting_intelligence/dbb6583b/p2.jpg",
+      "joined_at": 1775811811.6956558,
+      "transcripts": []
+    },
+    "p1": {
+      "person_id": "p1",
+      "display_name": "alenn",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811820/meeting_intelligence/dbb6583b/p1.jpg",
+      "joined_at": 1775811811.77817,
+      "transcripts": [
+        {
+          "person_id": "p1",
+          "text": "നമസ്കാരം എൻറെ പേര് അലൻ",
+          "timestamp": "00:00:00",
+          "raw_timestamp": 0.0919649600982666,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811814/meeting_intelligence/dbb6583b/p1.jpg",
+          "created_at": 1775811816.005885
+        }
+      ]
+    },
+    "p3": {
+      "person_id": "p3",
+      "display_name": "nabhaaa",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811820/meeting_intelligence/dbb6583b/p3.jpg",
+      "joined_at": 1775811813.88582,
+      "transcripts": []
+    }
+  },
+  "transcripts": [
+    {
+      "person_id": "p1",
+      "text": "നമസ്കാരം എൻറെ പേര് അലൻ",
+      "timestamp": "00:00:00",
+      "raw_timestamp": 0.0919649600982666,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811814/meeting_intelligence/dbb6583b/p1.jpg",
+      "created_at": 1775811816.005885
+    }
+  ],
+  "ended_at": 1775811822.424886
+}

@@ -1,0 +1,167 @@
+{
+  "meeting_id": "00fdfff3",
+  "title": "Meeting 00fdfff3",
+  "created_at": 1778054008.541537,
+  "status": "ended",
+  "speakers": {
+    "p1": {
+      "person_id": "p1",
+      "display_name": "Naveen",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778054030/meeting_intelligence/00fdfff3/p1.jpg",
+      "joined_at": 1778054013.514944,
+      "transcripts": [
+        {
+          "person_id": "p1",
+          "text": "hello guys",
+          "timestamp": "00:00:00",
+          "raw_timestamp": 0.33153510093688965,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778054019/meeting_intelligence/00fdfff3/p1.jpg",
+          "created_at": 1778054018.941526
+        },
+        {
+          "person_id": "p1",
+          "text": "Arabic",
+          "timestamp": "00:00:07",
+          "raw_timestamp": 7.33245325088501,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778054025/meeting_intelligence/00fdfff3/p1.jpg",
+          "created_at": 1778054025.051038
+        }
+      ]
+    },
+    "p2": {
+      "person_id": "p2",
+      "display_name": "p2",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778054031/meeting_intelligence/00fdfff3/p2.jpg",
+      "joined_at": 1778054028.610433,
+      "transcripts": []
+    },
+    "p3": {
+      "person_id": "p3",
+      "display_name": "nabhaaa",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778054031/meeting_intelligence/00fdfff3/p3.jpg",
+      "joined_at": 1778054028.788971,
+      "transcripts": []
+    },
+    "p4": {
+      "person_id": "p4",
+      "display_name": "nehann",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778054036/meeting_intelligence/00fdfff3/p4.jpg",
+      "joined_at": 1778054028.873991,
+      "transcripts": []
+    },
+    "p5": {
+      "person_id": "p5",
+      "display_name": "nabhaaa",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778054035/meeting_intelligence/00fdfff3/p5.jpg",
+      "joined_at": 1778054030.219158,
+      "transcripts": []
+    },
+    "p7": {
+      "person_id": "p7",
+      "display_name": "p7",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778054038/meeting_intelligence/00fdfff3/p7.jpg",
+      "joined_at": 1778054035.660844,
+      "transcripts": []
+    },
+    "p8": {
+      "person_id": "p8",
+      "display_name": "p8",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778054038/meeting_intelligence/00fdfff3/p8.jpg",
+      "joined_at": 1778054035.772144,
+      "transcripts": []
+    },
+    "p9": {
+      "person_id": "p9",
+      "display_name": "ladoo",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778054039/meeting_intelligence/00fdfff3/p9.jpg",
+      "joined_at": 1778054037.356406,
+      "transcripts": []
+    },
+    "p11": {
+      "person_id": "p11",
+      "display_name": "ladoo",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778054046/meeting_intelligence/00fdfff3/p11.jpg",
+      "joined_at": 1778054038.927285,
+      "transcripts": []
+    },
+    "p13": {
+      "person_id": "p13",
+      "display_name": "nabhaaa",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778054053/meeting_intelligence/00fdfff3/p13.jpg",
+      "joined_at": 1778054040.645365,
+      "transcripts": [
+        {
+          "person_id": "p13",
+          "text": "back to speak",
+          "timestamp": "00:00:28",
+          "raw_timestamp": 28.33161497116089,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778054045/meeting_intelligence/00fdfff3/p13.jpg",
+          "created_at": 1778054045.796851
+        }
+      ]
+    },
+    "p14": {
+      "person_id": "p14",
+      "display_name": "p14",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778054052/meeting_intelligence/00fdfff3/p14.jpg",
+      "joined_at": 1778054045.920494,
+      "transcripts": []
+    },
+    "p16": {
+      "person_id": "p16",
+      "display_name": "nabhaaa",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778054053/meeting_intelligence/00fdfff3/p16.jpg",
+      "joined_at": 1778054052.662069,
+      "transcripts": []
+    },
+    "p15": {
+      "person_id": "p15",
+      "display_name": "ladoo",
+      "face_url": "/api/meeting/00fdfff3/faces/p15.jpg",
+      "joined_at": 1778054052.75957,
+      "transcripts": []
+    }
+  },
+  "transcripts": [
+    {
+      "person_id": "unknown",
+      "text": "bad luck",
+      "timestamp": "00:00:07",
+      "raw_timestamp": 7.351894998550415,
+      "confidence": 0,
+      "face_url": "",
+      "created_at": 1778054012.811197
+    },
+    {
+      "person_id": "p1",
+      "text": "hello guys",
+      "timestamp": "00:00:00",
+      "raw_timestamp": 0.33153510093688965,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778054019/meeting_intelligence/00fdfff3/p1.jpg",
+      "created_at": 1778054018.941526
+    },
+    {
+      "person_id": "p1",
+      "text": "Arabic",
+      "timestamp": "00:00:07",
+      "raw_timestamp": 7.33245325088501,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778054025/meeting_intelligence/00fdfff3/p1.jpg",
+      "created_at": 1778054025.051038
+    },
+    {
+      "person_id": "p13",
+      "text": "back to speak",
+      "timestamp": "00:00:28",
+      "raw_timestamp": 28.33161497116089,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778054045/meeting_intelligence/00fdfff3/p13.jpg",
+      "created_at": 1778054045.796851
+    }
+  ],
+  "ended_at": 1778054058.147142
+}

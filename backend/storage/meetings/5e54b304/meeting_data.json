@@ -1,0 +1,136 @@
+{
+  "meeting_id": "5e54b304",
+  "title": "Meeting 5e54b304",
+  "created_at": 1775743377.6941922,
+  "status": "ended",
+  "speakers": {
+    "p1": {
+      "person_id": "p1",
+      "display_name": "p1",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775743413/meeting_intelligence/5e54b304/p1.jpg",
+      "joined_at": 1775743379.841512,
+      "transcripts": [
+        {
+          "person_id": "p1",
+          "text": "English",
+          "timestamp": "00:00:00",
+          "raw_timestamp": 0.10397076606750488,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775743382/meeting_intelligence/5e54b304/p1.jpg",
+          "created_at": 1775743384.118755
+        },
+        {
+          "person_id": "p1",
+          "text": "hello",
+          "timestamp": "00:00:07",
+          "raw_timestamp": 7.1038758754730225,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775743389/meeting_intelligence/5e54b304/p1.jpg",
+          "created_at": 1775743390.972806
+        },
+        {
+          "person_id": "p1",
+          "text": "my name is silent and I am from",
+          "timestamp": "00:00:10",
+          "raw_timestamp": 10.60371470451355,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775743393/meeting_intelligence/5e54b304/p1.jpg",
+          "created_at": 1775743394.742922
+        },
+        {
+          "person_id": "p1",
+          "text": "Kodungallur",
+          "timestamp": "00:00:14",
+          "raw_timestamp": 14.103932857513428,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775743397/meeting_intelligence/5e54b304/p1.jpg",
+          "created_at": 1775743398.077795
+        },
+        {
+          "person_id": "p1",
+          "text": "Adas Island",
+          "timestamp": "00:00:17",
+          "raw_timestamp": 17.60439705848694,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775743400/meeting_intelligence/5e54b304/p1.jpg",
+          "created_at": 1775743401.832924
+        },
+        {
+          "person_id": "p1",
+          "text": "order",
+          "timestamp": "00:00:21",
+          "raw_timestamp": 21.105309009552002,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775743404/meeting_intelligence/5e54b304/p1.jpg",
+          "created_at": 1775743405.258595
+        }
+      ]
+    }
+  },
+  "transcripts": [
+    {
+      "person_id": "unknown",
+      "text": "Aage theek hai Assalam Walekum",
+      "timestamp": "00:00:12",
+      "raw_timestamp": 12.54885482788086,
+      "confidence": 0,
+      "face_url": "",
+      "created_at": 1775743379.2481852
+    },
+    {
+      "person_id": "p1",
+      "text": "English",
+      "timestamp": "00:00:00",
+      "raw_timestamp": 0.10397076606750488,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775743382/meeting_intelligence/5e54b304/p1.jpg",
+      "created_at": 1775743384.118755
+    },
+    {
+      "person_id": "p1",
+      "text": "hello",
+      "timestamp": "00:00:07",
+      "raw_timestamp": 7.1038758754730225,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775743389/meeting_intelligence/5e54b304/p1.jpg",
+      "created_at": 1775743390.972806
+    },
+    {
+      "person_id": "p1",
+      "text": "my name is silent and I am from",
+      "timestamp": "00:00:10",
+      "raw_timestamp": 10.60371470451355,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775743393/meeting_intelligence/5e54b304/p1.jpg",
+      "created_at": 1775743394.742922
+    },
+    {
+      "person_id": "p1",
+      "text": "Kodungallur",
+      "timestamp": "00:00:14",
+      "raw_timestamp": 14.103932857513428,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775743397/meeting_intelligence/5e54b304/p1.jpg",
+      "created_at": 1775743398.077795
+    },
+    {
+      "person_id": "p1",
+      "text": "Adas Island",
+      "timestamp": "00:00:17",
+      "raw_timestamp": 17.60439705848694,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775743400/meeting_intelligence/5e54b304/p1.jpg",
+      "created_at": 1775743401.832924
+    },
+    {
+      "person_id": "p1",
+      "text": "order",
+      "timestamp": "00:00:21",
+      "raw_timestamp": 21.105309009552002,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775743404/meeting_intelligence/5e54b304/p1.jpg",
+      "created_at": 1775743405.258595
+    }
+  ],
+  "ended_at": 1775743415.941568
+}

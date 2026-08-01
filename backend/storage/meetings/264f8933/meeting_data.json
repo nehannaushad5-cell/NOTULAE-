@@ -1,0 +1,95 @@
+{
+  "meeting_id": "264f8933",
+  "title": "Meeting 264f8933",
+  "created_at": 1775806099.240972,
+  "status": "ended",
+  "speakers": {
+    "p2": {
+      "person_id": "p2",
+      "display_name": "ladoo",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775806105/meeting_intelligence/264f8933/p2.jpg",
+      "joined_at": 1775806101.697964,
+      "transcripts": [
+        {
+          "person_id": "p2",
+          "text": "Pakad Le",
+          "timestamp": "00:00:00",
+          "raw_timestamp": 0.14850306510925293,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775806105/meeting_intelligence/264f8933/p2.jpg",
+          "created_at": 1775806105.9104772
+        }
+      ]
+    },
+    "p1": {
+      "person_id": "p1",
+      "display_name": "alenn",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775806126/meeting_intelligence/264f8933/p1.jpg",
+      "joined_at": 1775806101.7881548,
+      "transcripts": [
+        {
+          "person_id": "p1",
+          "text": "നമസ്കാരം",
+          "timestamp": "00:00:07",
+          "raw_timestamp": 7.323808908462524,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775806112/meeting_intelligence/264f8933/p1.jpg",
+          "created_at": 1775806113.345301
+        },
+        {
+          "person_id": "p1",
+          "text": "മരം എൻറെ പേര് അലൻ എൻറെ വീട് കൊടുങ്ങല്ലൂർ",
+          "timestamp": "00:00:10",
+          "raw_timestamp": 10.82365107536316,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775806122/meeting_intelligence/264f8933/p1.jpg",
+          "created_at": 1775806124.231502
+        }
+      ]
+    },
+    "p3": {
+      "person_id": "p3",
+      "display_name": "ladoo",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775806126/meeting_intelligence/264f8933/p3.jpg",
+      "joined_at": 1775806105.959487,
+      "transcripts": []
+    },
+    "p4": {
+      "person_id": "p4",
+      "display_name": "alenn",
+      "face_url": "/api/meeting/264f8933/faces/p4.jpg",
+      "joined_at": 1775806127.736772,
+      "transcripts": []
+    }
+  },
+  "transcripts": [
+    {
+      "person_id": "p2",
+      "text": "Pakad Le",
+      "timestamp": "00:00:00",
+      "raw_timestamp": 0.14850306510925293,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775806105/meeting_intelligence/264f8933/p2.jpg",
+      "created_at": 1775806105.9104772
+    },
+    {
+      "person_id": "p1",
+      "text": "നമസ്കാരം",
+      "timestamp": "00:00:07",
+      "raw_timestamp": 7.323808908462524,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775806112/meeting_intelligence/264f8933/p1.jpg",
+      "created_at": 1775806113.345301
+    },
+    {
+      "person_id": "p1",
+      "text": "മരം എൻറെ പേര് അലൻ എൻറെ വീട് കൊടുങ്ങല്ലൂർ",
+      "timestamp": "00:00:10",
+      "raw_timestamp": 10.82365107536316,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775806122/meeting_intelligence/264f8933/p1.jpg",
+      "created_at": 1775806124.231502
+    }
+  ],
+  "ended_at": 1775806129.6862469
+}

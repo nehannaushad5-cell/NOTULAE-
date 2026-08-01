@@ -1,0 +1,134 @@
+{
+  "meeting_id": "e8e0cd42",
+  "title": "Meeting e8e0cd42",
+  "created_at": 1775811375.0421891,
+  "status": "ended",
+  "speakers": {
+    "p2": {
+      "person_id": "p2",
+      "display_name": "p2",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811378/meeting_intelligence/e8e0cd42/p2.jpg",
+      "joined_at": 1775811377.152496,
+      "transcripts": []
+    },
+    "p1": {
+      "person_id": "p1",
+      "display_name": "ladoo",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811390/meeting_intelligence/e8e0cd42/p1.jpg",
+      "joined_at": 1775811377.230602,
+      "transcripts": [
+        {
+          "person_id": "p1",
+          "text": "open the Facebook",
+          "timestamp": "00:00:03",
+          "raw_timestamp": 3.5834810733795166,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811383/meeting_intelligence/e8e0cd42/p1.jpg",
+          "created_at": 1775811384.869635
+        },
+        {
+          "person_id": "p1",
+          "text": "pin",
+          "timestamp": "00:00:07",
+          "raw_timestamp": 7.083485126495361,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811386/meeting_intelligence/e8e0cd42/p1.jpg",
+          "created_at": 1775811388.54052
+        },
+        {
+          "person_id": "p1",
+          "text": "Kannada 24",
+          "timestamp": "00:00:10",
+          "raw_timestamp": 10.583890199661255,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811390/meeting_intelligence/e8e0cd42/p1.jpg",
+          "created_at": 1775811391.874482
+        }
+      ]
+    },
+    "p4": {
+      "person_id": "p4",
+      "display_name": "p4",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811391/meeting_intelligence/e8e0cd42/p4.jpg",
+      "joined_at": 1775811378.1621451,
+      "transcripts": []
+    },
+    "p3": {
+      "person_id": "p3",
+      "display_name": "alenn",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811385/meeting_intelligence/e8e0cd42/p3.jpg",
+      "joined_at": 1775811378.234352,
+      "transcripts": [
+        {
+          "person_id": "p3",
+          "text": "in",
+          "timestamp": "00:00:00",
+          "raw_timestamp": 0.08359384536743164,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811380/meeting_intelligence/e8e0cd42/p3.jpg",
+          "created_at": 1775811381.2674172
+        }
+      ]
+    },
+    "p5": {
+      "person_id": "p5",
+      "display_name": "ladoo",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811378/meeting_intelligence/e8e0cd42/p5.jpg",
+      "joined_at": 1775811378.304616,
+      "transcripts": []
+    },
+    "p6": {
+      "person_id": "p6",
+      "display_name": "alenn",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811389/meeting_intelligence/e8e0cd42/p6.jpg",
+      "joined_at": 1775811386.156533,
+      "transcripts": []
+    },
+    "p7": {
+      "person_id": "p7",
+      "display_name": "ladoo",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811391/meeting_intelligence/e8e0cd42/p7.jpg",
+      "joined_at": 1775811388.5168471,
+      "transcripts": []
+    }
+  },
+  "transcripts": [
+    {
+      "person_id": "p3",
+      "text": "in",
+      "timestamp": "00:00:00",
+      "raw_timestamp": 0.08359384536743164,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811380/meeting_intelligence/e8e0cd42/p3.jpg",
+      "created_at": 1775811381.2674172
+    },
+    {
+      "person_id": "p1",
+      "text": "open the Facebook",
+      "timestamp": "00:00:03",
+      "raw_timestamp": 3.5834810733795166,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811383/meeting_intelligence/e8e0cd42/p1.jpg",
+      "created_at": 1775811384.869635
+    },
+    {
+      "person_id": "p1",
+      "text": "pin",
+      "timestamp": "00:00:07",
+      "raw_timestamp": 7.083485126495361,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811386/meeting_intelligence/e8e0cd42/p1.jpg",
+      "created_at": 1775811388.54052
+    },
+    {
+      "person_id": "p1",
+      "text": "Kannada 24",
+      "timestamp": "00:00:10",
+      "raw_timestamp": 10.583890199661255,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811390/meeting_intelligence/e8e0cd42/p1.jpg",
+      "created_at": 1775811391.874482
+    }
+  ],
+  "ended_at": 1775811398.462948
+}

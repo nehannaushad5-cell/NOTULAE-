@@ -1,0 +1,15 @@
+{
+  "meeting_id": "109c310e",
+  "title": "Meeting 109c310e",
+  "created_at": 1774699963.6332731,
+  "status": "active",
+  "speakers": {
+    "p1": {
+      "person_id": "p1",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774699975/meeting_intelligence/109c310e/p1.jpg",
+      "joined_at": 1774699999.7423477,
+      "transcripts": []
+    }
+  },
+  "transcripts": []
+}

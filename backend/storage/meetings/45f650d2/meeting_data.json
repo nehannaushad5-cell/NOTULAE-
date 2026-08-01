@@ -1,0 +1,270 @@
+{
+  "meeting_id": "45f650d2",
+  "title": "Meeting 45f650d2",
+  "created_at": 1777011876.68088,
+  "status": "ended",
+  "speakers": {
+    "p2": {
+      "person_id": "p2",
+      "display_name": "nehann",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777011924/meeting_intelligence/45f650d2/p2.jpg",
+      "joined_at": 1777011877.8680372,
+      "transcripts": [
+        {
+          "person_id": "p2",
+          "text": "a little it's about Earth's Getting Hot right",
+          "timestamp": "00:00:07",
+          "raw_timestamp": 7.098134994506836,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777011888/meeting_intelligence/45f650d2/p2.jpg",
+          "created_at": 1777011889.1055129
+        },
+        {
+          "person_id": "p2",
+          "text": "net download",
+          "timestamp": "00:00:38",
+          "raw_timestamp": 38.598134994506836,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777011920/meeting_intelligence/45f650d2/p2.jpg",
+          "created_at": 1777011921.003572
+        },
+        {
+          "person_id": "p2",
+          "text": "battery Se Kadam",
+          "timestamp": "00:00:42",
+          "raw_timestamp": 42.09817290306091,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777011923/meeting_intelligence/45f650d2/p2.jpg",
+          "created_at": 1777011924.149201
+        }
+      ]
+    },
+    "p1": {
+      "person_id": "p1",
+      "display_name": "sajil kalid",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777011925/meeting_intelligence/45f650d2/p1.jpg",
+      "joined_at": 1777011877.984273,
+      "transcripts": [
+        {
+          "person_id": "p1",
+          "text": "hai na",
+          "timestamp": "00:00:00",
+          "raw_timestamp": 0.09909510612487793,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777011880/meeting_intelligence/45f650d2/p1.jpg",
+          "created_at": 1777011882.392798
+        },
+        {
+          "person_id": "p1",
+          "text": "have you heard about Global Warming",
+          "timestamp": "00:00:03",
+          "raw_timestamp": 3.598160982131958,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777011884/meeting_intelligence/45f650d2/p1.jpg",
+          "created_at": 1777011885.4957151
+        },
+        {
+          "person_id": "p1",
+          "text": "exactly temperature of earth is increasing",
+          "timestamp": "00:00:10",
+          "raw_timestamp": 10.598482847213745,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777011892/meeting_intelligence/45f650d2/p1.jpg",
+          "created_at": 1777011893.444681
+        },
+        {
+          "person_id": "p1",
+          "text": "because of the pollution what kind of pollution",
+          "timestamp": "00:00:14",
+          "raw_timestamp": 14.09917688369751,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777011895/meeting_intelligence/45f650d2/p1.jpg",
+          "created_at": 1777011896.0051892
+        },
+        {
+          "person_id": "p1",
+          "text": "corset mainly gas",
+          "timestamp": "00:00:17",
+          "raw_timestamp": 17.59995198249817,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777011898/meeting_intelligence/45f650d2/p1.jpg",
+          "created_at": 1777011899.8191
+        },
+        {
+          "person_id": "p1",
+          "text": "gases like carbon dioxide from vehicles",
+          "timestamp": "00:00:21",
+          "raw_timestamp": 21.09807586669922,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777011903/meeting_intelligence/45f650d2/p1.jpg",
+          "created_at": 1777011904.4385831
+        },
+        {
+          "person_id": "p1",
+          "text": "batteries and burning fuels oh so things like",
+          "timestamp": "00:00:24",
+          "raw_timestamp": 24.597988843917847,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777011905/meeting_intelligence/45f650d2/p1.jpg",
+          "created_at": 1777011906.684608
+        },
+        {
+          "person_id": "p1",
+          "text": "like cars and receives all the problem yeah",
+          "timestamp": "00:00:28",
+          "raw_timestamp": 28.098254203796387,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777011910/meeting_intelligence/45f650d2/p1.jpg",
+          "created_at": 1777011910.969433
+        },
+        {
+          "person_id": "p1",
+          "text": "they release greenhouse gases that trap heat in the atmosphere",
+          "timestamp": "00:00:31",
+          "raw_timestamp": 31.5982768535614,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777011912/meeting_intelligence/45f650d2/p1.jpg",
+          "created_at": 1777011914.244108
+        }
+      ]
+    }
+  },
+  "transcripts": [
+    {
+      "person_id": "unknown",
+      "text": "of eyes rising sea levels and extreme weather like",
+      "timestamp": "00:00:45",
+      "raw_timestamp": 45.60629892349243,
+      "confidence": 0,
+      "face_url": "",
+      "created_at": 1777011877.1818938
+    },
+    {
+      "person_id": "unknown",
+      "text": "like flood and drought",
+      "timestamp": "00:00:49",
+      "raw_timestamp": 49.10618495941162,
+      "confidence": 0,
+      "face_url": "",
+      "created_at": 1777011878.117004
+    },
+    {
+      "person_id": "unknown",
+      "text": "last dangerous can we do",
+      "timestamp": "00:00:52",
+      "raw_timestamp": 52.60601282119751,
+      "confidence": 0,
+      "face_url": "",
+      "created_at": 1777011878.810922
+    },
+    {
+      "person_id": "p1",
+      "text": "hai na",
+      "timestamp": "00:00:00",
+      "raw_timestamp": 0.09909510612487793,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777011880/meeting_intelligence/45f650d2/p1.jpg",
+      "created_at": 1777011882.392798
+    },
+    {
+      "person_id": "p1",
+      "text": "have you heard about Global Warming",
+      "timestamp": "00:00:03",
+      "raw_timestamp": 3.598160982131958,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777011884/meeting_intelligence/45f650d2/p1.jpg",
+      "created_at": 1777011885.4957151
+    },
+    {
+      "person_id": "p2",
+      "text": "a little it's about Earth's Getting Hot right",
+      "timestamp": "00:00:07",
+      "raw_timestamp": 7.098134994506836,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777011888/meeting_intelligence/45f650d2/p2.jpg",
+      "created_at": 1777011889.1055129
+    },
+    {
+      "person_id": "p1",
+      "text": "exactly temperature of earth is increasing",
+      "timestamp": "00:00:10",
+      "raw_timestamp": 10.598482847213745,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777011892/meeting_intelligence/45f650d2/p1.jpg",
+      "created_at": 1777011893.444681
+    },
+    {
+      "person_id": "p1",
+      "text": "because of the pollution what kind of pollution",
+      "timestamp": "00:00:14",
+      "raw_timestamp": 14.09917688369751,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777011895/meeting_intelligence/45f650d2/p1.jpg",
+      "created_at": 1777011896.0051892
+    },
+    {
+      "person_id": "p1",
+      "text": "corset mainly gas",
+      "timestamp": "00:00:17",
+      "raw_timestamp": 17.59995198249817,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777011898/meeting_intelligence/45f650d2/p1.jpg",
+      "created_at": 1777011899.8191
+    },
+    {
+      "person_id": "p1",
+      "text": "gases like carbon dioxide from vehicles",
+      "timestamp": "00:00:21",
+      "raw_timestamp": 21.09807586669922,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777011903/meeting_intelligence/45f650d2/p1.jpg",
+      "created_at": 1777011904.4385831
+    },
+    {
+      "person_id": "p1",
+      "text": "batteries and burning fuels oh so things like",
+      "timestamp": "00:00:24",
+      "raw_timestamp": 24.597988843917847,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777011905/meeting_intelligence/45f650d2/p1.jpg",
+      "created_at": 1777011906.684608
+    },
+    {
+      "person_id": "p1",
+      "text": "like cars and receives all the problem yeah",
+      "timestamp": "00:00:28",
+      "raw_timestamp": 28.098254203796387,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777011910/meeting_intelligence/45f650d2/p1.jpg",
+      "created_at": 1777011910.969433
+    },
+    {
+      "person_id": "p1",
+      "text": "they release greenhouse gases that trap heat in the atmosphere",
+      "timestamp": "00:00:31",
+      "raw_timestamp": 31.5982768535614,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777011912/meeting_intelligence/45f650d2/p1.jpg",
+      "created_at": 1777011914.244108
+    },
+    {
+      "person_id": "p2",
+      "text": "net download",
+      "timestamp": "00:00:38",
+      "raw_timestamp": 38.598134994506836,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777011920/meeting_intelligence/45f650d2/p2.jpg",
+      "created_at": 1777011921.003572
+    },
+    {
+      "person_id": "p2",
+      "text": "battery Se Kadam",
+      "timestamp": "00:00:42",
+      "raw_timestamp": 42.09817290306091,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777011923/meeting_intelligence/45f650d2/p2.jpg",
+      "created_at": 1777011924.149201
+    }
+  ],
+  "ended_at": 1777011928.265843
+}

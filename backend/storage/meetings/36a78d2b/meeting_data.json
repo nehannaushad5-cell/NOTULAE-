@@ -1,0 +1,116 @@
+{
+  "meeting_id": "36a78d2b",
+  "title": "Meeting 36a78d2b",
+  "created_at": 1777011408.750669,
+  "status": "ended",
+  "speakers": {
+    "p2": {
+      "person_id": "p2",
+      "display_name": "sajil kalid",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777011425/meeting_intelligence/36a78d2b/p2.jpg",
+      "joined_at": 1777011409.946225,
+      "transcripts": [
+        {
+          "person_id": "p2",
+          "text": "Hina Khan",
+          "timestamp": "00:00:00",
+          "raw_timestamp": 0.10074806213378906,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777011412/meeting_intelligence/36a78d2b/p2.jpg",
+          "created_at": 1777011414.116528
+        },
+        {
+          "person_id": "p2",
+          "text": "have you heard about Global Warming yeah",
+          "timestamp": "00:00:03",
+          "raw_timestamp": 3.6009230613708496,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777011417/meeting_intelligence/36a78d2b/p2.jpg",
+          "created_at": 1777011417.800333
+        },
+        {
+          "person_id": "p2",
+          "text": "play a little bit it's about the earth getting hotter exactly",
+          "timestamp": "00:00:07",
+          "raw_timestamp": 7.100693941116333,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777011420/meeting_intelligence/36a78d2b/p2.jpg",
+          "created_at": 1777011421.3871171
+        },
+        {
+          "person_id": "p2",
+          "text": "temperature of earth is increasing because of the pollution",
+          "timestamp": "00:00:10",
+          "raw_timestamp": 10.601133108139038,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777011423/meeting_intelligence/36a78d2b/p2.jpg",
+          "created_at": 1777011424.789431
+        },
+        {
+          "person_id": "p2",
+          "text": "what kind of pollution caused mainly gases like",
+          "timestamp": "00:00:14",
+          "raw_timestamp": 14.1007239818573,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777011427/meeting_intelligence/36a78d2b/p2.jpg",
+          "created_at": 1777011428.301842
+        }
+      ]
+    },
+    "p1": {
+      "person_id": "p1",
+      "display_name": "nehann",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777011426/meeting_intelligence/36a78d2b/p1.jpg",
+      "joined_at": 1777011410.0360372,
+      "transcripts": []
+    }
+  },
+  "transcripts": [
+    {
+      "person_id": "p2",
+      "text": "Hina Khan",
+      "timestamp": "00:00:00",
+      "raw_timestamp": 0.10074806213378906,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777011412/meeting_intelligence/36a78d2b/p2.jpg",
+      "created_at": 1777011414.116528
+    },
+    {
+      "person_id": "p2",
+      "text": "have you heard about Global Warming yeah",
+      "timestamp": "00:00:03",
+      "raw_timestamp": 3.6009230613708496,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777011417/meeting_intelligence/36a78d2b/p2.jpg",
+      "created_at": 1777011417.800333
+    },
+    {
+      "person_id": "p2",
+      "text": "play a little bit it's about the earth getting hotter exactly",
+      "timestamp": "00:00:07",
+      "raw_timestamp": 7.100693941116333,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777011420/meeting_intelligence/36a78d2b/p2.jpg",
+      "created_at": 1777011421.3871171
+    },
+    {
+      "person_id": "p2",
+      "text": "temperature of earth is increasing because of the pollution",
+      "timestamp": "00:00:10",
+      "raw_timestamp": 10.601133108139038,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777011423/meeting_intelligence/36a78d2b/p2.jpg",
+      "created_at": 1777011424.789431
+    },
+    {
+      "person_id": "p2",
+      "text": "what kind of pollution caused mainly gases like",
+      "timestamp": "00:00:14",
+      "raw_timestamp": 14.1007239818573,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777011427/meeting_intelligence/36a78d2b/p2.jpg",
+      "created_at": 1777011428.301842
+    }
+  ],
+  "ended_at": 1777011428.677152
+}

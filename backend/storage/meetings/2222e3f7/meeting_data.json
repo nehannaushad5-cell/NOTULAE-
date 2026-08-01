@@ -1,0 +1,99 @@
+{
+  "meeting_id": "2222e3f7",
+  "title": "Meeting 2222e3f7",
+  "created_at": 1775810920.170362,
+  "status": "ended",
+  "speakers": {
+    "p2": {
+      "person_id": "p2",
+      "display_name": "alenn",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775810940/meeting_intelligence/2222e3f7/p2.jpg",
+      "joined_at": 1775810922.2640178,
+      "transcripts": [
+        {
+          "person_id": "p2",
+          "text": "we have ഹിസ്റ്ററി ടെസ്റ്റ് ടുമാറോ ഡു യു അണ്ടർ സ്റ്റാ",
+          "timestamp": "00:00:03",
+          "raw_timestamp": 3.5862998962402344,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775810935/meeting_intelligence/2222e3f7/p2.jpg",
+          "created_at": 1775810936.760725
+        },
+        {
+          "person_id": "p2",
+          "text": "സ്റ്റാൻഡേർഡ്",
+          "timestamp": "00:00:07",
+          "raw_timestamp": 7.086656093597412,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775810936/meeting_intelligence/2222e3f7/p2.jpg",
+          "created_at": 1775810937.799446
+        }
+      ]
+    },
+    "p1": {
+      "person_id": "p1",
+      "display_name": "nehann",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775810940/meeting_intelligence/2222e3f7/p1.jpg",
+      "joined_at": 1775810922.341901,
+      "transcripts": [
+        {
+          "person_id": "p1",
+          "text": "എഡിറ്റ് ഇൻസ്റ്റാൾ 99",
+          "timestamp": "00:00:10",
+          "raw_timestamp": 10.58602499961853,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775810937/meeting_intelligence/2222e3f7/p1.jpg",
+          "created_at": 1775810938.836776
+        },
+        {
+          "person_id": "p1",
+          "text": "സ്ത്രീ റൈറ്റ്",
+          "timestamp": "00:00:14",
+          "raw_timestamp": 14.086730003356934,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775810939/meeting_intelligence/2222e3f7/p1.jpg",
+          "created_at": 1775810940.600597
+        }
+      ]
+    }
+  },
+  "transcripts": [
+    {
+      "person_id": "p2",
+      "text": "we have ഹിസ്റ്ററി ടെസ്റ്റ് ടുമാറോ ഡു യു അണ്ടർ സ്റ്റാ",
+      "timestamp": "00:00:03",
+      "raw_timestamp": 3.5862998962402344,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775810935/meeting_intelligence/2222e3f7/p2.jpg",
+      "created_at": 1775810936.760725
+    },
+    {
+      "person_id": "p2",
+      "text": "സ്റ്റാൻഡേർഡ്",
+      "timestamp": "00:00:07",
+      "raw_timestamp": 7.086656093597412,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775810936/meeting_intelligence/2222e3f7/p2.jpg",
+      "created_at": 1775810937.799446
+    },
+    {
+      "person_id": "p1",
+      "text": "എഡിറ്റ് ഇൻസ്റ്റാൾ 99",
+      "timestamp": "00:00:10",
+      "raw_timestamp": 10.58602499961853,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775810937/meeting_intelligence/2222e3f7/p1.jpg",
+      "created_at": 1775810938.836776
+    },
+    {
+      "person_id": "p1",
+      "text": "സ്ത്രീ റൈറ്റ്",
+      "timestamp": "00:00:14",
+      "raw_timestamp": 14.086730003356934,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775810939/meeting_intelligence/2222e3f7/p1.jpg",
+      "created_at": 1775810940.600597
+    }
+  ],
+  "ended_at": 1775810942.960493
+}

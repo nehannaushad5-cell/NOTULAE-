@@ -1,0 +1,791 @@
+{
+  "meeting_id": "2525f78b",
+  "title": "Meeting 2525f78b",
+  "created_at": 1777010448.478013,
+  "status": "ended",
+  "speakers": {
+    "p1": {
+      "person_id": "p1",
+      "display_name": "Naveen",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010618/meeting_intelligence/2525f78b/p1.jpg",
+      "joined_at": 1777010450.5707672,
+      "transcripts": [
+        {
+          "person_id": "p1",
+          "text": "so what I was say",
+          "timestamp": "00:00:00",
+          "raw_timestamp": 0.09104514122009277,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010454/meeting_intelligence/2525f78b/p1.jpg",
+          "created_at": 1777010454.9036129
+        },
+        {
+          "person_id": "p1",
+          "text": "saying is that",
+          "timestamp": "00:00:03",
+          "raw_timestamp": 3.5909271240234375,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010456/meeting_intelligence/2525f78b/p1.jpg",
+          "created_at": 1777010458.384456
+        },
+        {
+          "person_id": "p1",
+          "text": "they gonna add me gu",
+          "timestamp": "00:00:07",
+          "raw_timestamp": 7.0908331871032715,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010460/meeting_intelligence/2525f78b/p1.jpg",
+          "created_at": 1777010462.073283
+        },
+        {
+          "person_id": "p1",
+          "text": "cat cat is a good creature love",
+          "timestamp": "00:00:14",
+          "raw_timestamp": 14.090749979019165,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010468/meeting_intelligence/2525f78b/p1.jpg",
+          "created_at": 1777010469.12218
+        },
+        {
+          "person_id": "p1",
+          "text": "to buy a lot mostly by girls",
+          "timestamp": "00:00:17",
+          "raw_timestamp": 17.59083318710327,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010471/meeting_intelligence/2525f78b/p1.jpg",
+          "created_at": 1777010473.4832158
+        },
+        {
+          "person_id": "p1",
+          "text": "but also boys also love that",
+          "timestamp": "00:00:21",
+          "raw_timestamp": 21.091187953948975,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010475/meeting_intelligence/2525f78b/p1.jpg",
+          "created_at": 1777010478.8175418
+        },
+        {
+          "person_id": "p1",
+          "text": "so it's a lovely",
+          "timestamp": "00:00:28",
+          "raw_timestamp": 28.090259075164795,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010482/meeting_intelligence/2525f78b/p1.jpg",
+          "created_at": 1777010483.260949
+        },
+        {
+          "person_id": "p1",
+          "text": "Twitter and cats have viscose to",
+          "timestamp": "00:00:31",
+          "raw_timestamp": 31.590872049331665,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010486/meeting_intelligence/2525f78b/p1.jpg",
+          "created_at": 1777010486.648797
+        },
+        {
+          "person_id": "p1",
+          "text": "and a long one l",
+          "timestamp": "00:00:35",
+          "raw_timestamp": 35.09102702140808,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010489/meeting_intelligence/2525f78b/p1.jpg",
+          "created_at": 1777010489.91483
+        },
+        {
+          "person_id": "p1",
+          "text": "longer than the dogs",
+          "timestamp": "00:00:38",
+          "raw_timestamp": 38.59073829650879,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010493/meeting_intelligence/2525f78b/p1.jpg",
+          "created_at": 1777010493.546688
+        },
+        {
+          "person_id": "p1",
+          "text": "open Google",
+          "timestamp": "00:00:42",
+          "raw_timestamp": 42.0913872718811,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010495/meeting_intelligence/2525f78b/p1.jpg",
+          "created_at": 1777010497.0867488
+        },
+        {
+          "person_id": "p1",
+          "text": "so the Google",
+          "timestamp": "00:00:52",
+          "raw_timestamp": 52.590922117233276,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010506/meeting_intelligence/2525f78b/p1.jpg",
+          "created_at": 1777010507.4455302
+        },
+        {
+          "person_id": "p1",
+          "text": "the Google Gemini has",
+          "timestamp": "00:00:56",
+          "raw_timestamp": 56.09100604057312,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010510/meeting_intelligence/2525f78b/p1.jpg",
+          "created_at": 1777010510.9212968
+        },
+        {
+          "person_id": "p1",
+          "text": "launching named",
+          "timestamp": "00:00:59",
+          "raw_timestamp": 59.5910279750824,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010513/meeting_intelligence/2525f78b/p1.jpg",
+          "created_at": 1777010515.061045
+        },
+        {
+          "person_id": "p1",
+          "text": "Nano banana how is banana",
+          "timestamp": "00:01:03",
+          "raw_timestamp": 63.09084916114807,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010517/meeting_intelligence/2525f78b/p1.jpg",
+          "created_at": 1777010518.0120409
+        },
+        {
+          "person_id": "p1",
+          "text": "Nana Nano in what is",
+          "timestamp": "00:01:06",
+          "raw_timestamp": 66.5901951789856,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010520/meeting_intelligence/2525f78b/p1.jpg",
+          "created_at": 1777010522.167129
+        },
+        {
+          "person_id": "p1",
+          "text": "how did they come up with their name",
+          "timestamp": "00:01:10",
+          "raw_timestamp": 70.09077715873718,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010523/meeting_intelligence/2525f78b/p1.jpg",
+          "created_at": 1777010525.130687
+        },
+        {
+          "person_id": "p1",
+          "text": "Nano banana",
+          "timestamp": "00:01:13",
+          "raw_timestamp": 73.5905442237854,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010527/meeting_intelligence/2525f78b/p1.jpg",
+          "created_at": 1777010528.81315
+        },
+        {
+          "person_id": "p1",
+          "text": "he doesn't even know what a Nano banana Eyes",
+          "timestamp": "00:01:17",
+          "raw_timestamp": 77.09055614471436,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010530/meeting_intelligence/2525f78b/p1.jpg",
+          "created_at": 1777010532.395498
+        },
+        {
+          "person_id": "p1",
+          "text": "isn't he a monkey",
+          "timestamp": "00:01:20",
+          "raw_timestamp": 80.59049224853516,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010534/meeting_intelligence/2525f78b/p1.jpg",
+          "created_at": 1777010535.3911529
+        },
+        {
+          "person_id": "p1",
+          "text": "so what I was talking",
+          "timestamp": "00:01:31",
+          "raw_timestamp": 91.0907928943634,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010544/meeting_intelligence/2525f78b/p1.jpg",
+          "created_at": 1777010546.029257
+        },
+        {
+          "person_id": "p1",
+          "text": "is that the EV vehicle has",
+          "timestamp": "00:01:34",
+          "raw_timestamp": 94.5907130241394,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010548/meeting_intelligence/2525f78b/p1.jpg",
+          "created_at": 1777010549.751264
+        },
+        {
+          "person_id": "p1",
+          "text": "become a great revolution in our eyes",
+          "timestamp": "00:01:38",
+          "raw_timestamp": 98.09070706367493,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010551/meeting_intelligence/2525f78b/p1.jpg",
+          "created_at": 1777010552.938118
+        },
+        {
+          "person_id": "p1",
+          "text": "but I promise that the insurance amount for the EV Ve",
+          "timestamp": "00:01:41",
+          "raw_timestamp": 101.59045600891113,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010556/meeting_intelligence/2525f78b/p1.jpg",
+          "created_at": 1777010556.6671429
+        },
+        {
+          "person_id": "p1",
+          "text": "vehicles to high so I think",
+          "timestamp": "00:01:45",
+          "raw_timestamp": 105.09064602851868,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010559/meeting_intelligence/2525f78b/p1.jpg",
+          "created_at": 1777010560.566049
+        },
+        {
+          "person_id": "p1",
+          "text": "think that government needs to be",
+          "timestamp": "00:01:48",
+          "raw_timestamp": 108.59038734436035,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010560/meeting_intelligence/2525f78b/p1.jpg",
+          "created_at": 1777010563.429591
+        },
+        {
+          "person_id": "p1",
+          "text": "needs to focus on that matter and provide",
+          "timestamp": "00:01:52",
+          "raw_timestamp": 112.09046030044556,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010566/meeting_intelligence/2525f78b/p1.jpg",
+          "created_at": 1777010567.3572428
+        },
+        {
+          "person_id": "p1",
+          "text": "something they",
+          "timestamp": "00:01:55",
+          "raw_timestamp": 115.59071612358093,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010569/meeting_intelligence/2525f78b/p1.jpg",
+          "created_at": 1777010570.325311
+        },
+        {
+          "person_id": "p1",
+          "text": "I have already there",
+          "timestamp": "00:01:59",
+          "raw_timestamp": 119.09139108657837,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010572/meeting_intelligence/2525f78b/p1.jpg",
+          "created_at": 1777010573.9294798
+        },
+        {
+          "person_id": "p1",
+          "text": "they are already achieved something like",
+          "timestamp": "00:02:02",
+          "raw_timestamp": 122.58986806869507,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010576/meeting_intelligence/2525f78b/p1.jpg",
+          "created_at": 1777010577.537323
+        },
+        {
+          "person_id": "p1",
+          "text": "something like what was that",
+          "timestamp": "00:02:06",
+          "raw_timestamp": 126.09048128128052,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010579/meeting_intelligence/2525f78b/p1.jpg",
+          "created_at": 1777010581.520014
+        },
+        {
+          "person_id": "p1",
+          "text": "depreciation amount for the green",
+          "timestamp": "00:02:09",
+          "raw_timestamp": 129.5909821987152,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010582/meeting_intelligence/2525f78b/p1.jpg",
+          "created_at": 1777010584.367296
+        },
+        {
+          "person_id": "p1",
+          "text": "CO2 not EMIT",
+          "timestamp": "00:02:13",
+          "raw_timestamp": 133.09050917625427,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010586/meeting_intelligence/2525f78b/p1.jpg",
+          "created_at": 1777010588.01146
+        },
+        {
+          "person_id": "p1",
+          "text": "something like that but I think I personally think",
+          "timestamp": "00:02:16",
+          "raw_timestamp": 136.59051513671875,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010590/meeting_intelligence/2525f78b/p1.jpg",
+          "created_at": 1777010591.5872698
+        },
+        {
+          "person_id": "p1",
+          "text": "I think that they have to bring something",
+          "timestamp": "00:02:20",
+          "raw_timestamp": 140.09055423736572,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010594/meeting_intelligence/2525f78b/p1.jpg",
+          "created_at": 1777010595.048953
+        },
+        {
+          "person_id": "p1",
+          "text": "much more interesting or",
+          "timestamp": "00:02:23",
+          "raw_timestamp": 143.5903880596161,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010601/meeting_intelligence/2525f78b/p1.jpg",
+          "created_at": 1777010602.387808
+        },
+        {
+          "person_id": "p1",
+          "text": "much more relief for the EV honours",
+          "timestamp": "00:02:27",
+          "raw_timestamp": 147.09049606323242,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010602/meeting_intelligence/2525f78b/p1.jpg",
+          "created_at": 1777010603.431167
+        },
+        {
+          "person_id": "p1",
+          "text": "I don't think it's not it's fair to",
+          "timestamp": "00:02:30",
+          "raw_timestamp": 150.5903570652008,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010605/meeting_intelligence/2525f78b/p1.jpg",
+          "created_at": 1777010606.102487
+        },
+        {
+          "person_id": "p1",
+          "text": "recharge Sachin amount of",
+          "timestamp": "00:02:34",
+          "raw_timestamp": 154.09041213989258,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010607/meeting_intelligence/2525f78b/p1.jpg",
+          "created_at": 1777010608.902912
+        },
+        {
+          "person_id": "p1",
+          "text": "insurance along with their tax",
+          "timestamp": "00:02:37",
+          "raw_timestamp": 157.5903971195221,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010610/meeting_intelligence/2525f78b/p1.jpg",
+          "created_at": 1777010612.421806
+        },
+        {
+          "person_id": "p1",
+          "text": "so",
+          "timestamp": "00:02:41",
+          "raw_timestamp": 161.09035801887512,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010615/meeting_intelligence/2525f78b/p1.jpg",
+          "created_at": 1777010615.977352
+        },
+        {
+          "person_id": "p1",
+          "text": "I have to come up with something new",
+          "timestamp": "00:02:44",
+          "raw_timestamp": 164.59076714515686,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010618/meeting_intelligence/2525f78b/p1.jpg",
+          "created_at": 1777010619.641082
+        }
+      ]
+    },
+    "p2": {
+      "person_id": "p2",
+      "display_name": "nehann",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010521/meeting_intelligence/2525f78b/p2.jpg",
+      "joined_at": 1777010512.077018,
+      "transcripts": []
+    }
+  },
+  "transcripts": [
+    {
+      "person_id": "unknown",
+      "text": "ok ok",
+      "timestamp": "00:00:03",
+      "raw_timestamp": 3.58315110206604,
+      "confidence": 0,
+      "face_url": "",
+      "created_at": 1777010450.0219688
+    },
+    {
+      "person_id": "p1",
+      "text": "so what I was say",
+      "timestamp": "00:00:00",
+      "raw_timestamp": 0.09104514122009277,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010454/meeting_intelligence/2525f78b/p1.jpg",
+      "created_at": 1777010454.9036129
+    },
+    {
+      "person_id": "p1",
+      "text": "saying is that",
+      "timestamp": "00:00:03",
+      "raw_timestamp": 3.5909271240234375,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010456/meeting_intelligence/2525f78b/p1.jpg",
+      "created_at": 1777010458.384456
+    },
+    {
+      "person_id": "p1",
+      "text": "they gonna add me gu",
+      "timestamp": "00:00:07",
+      "raw_timestamp": 7.0908331871032715,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010460/meeting_intelligence/2525f78b/p1.jpg",
+      "created_at": 1777010462.073283
+    },
+    {
+      "person_id": "p1",
+      "text": "cat cat is a good creature love",
+      "timestamp": "00:00:14",
+      "raw_timestamp": 14.090749979019165,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010468/meeting_intelligence/2525f78b/p1.jpg",
+      "created_at": 1777010469.12218
+    },
+    {
+      "person_id": "p1",
+      "text": "to buy a lot mostly by girls",
+      "timestamp": "00:00:17",
+      "raw_timestamp": 17.59083318710327,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010471/meeting_intelligence/2525f78b/p1.jpg",
+      "created_at": 1777010473.4832158
+    },
+    {
+      "person_id": "p1",
+      "text": "but also boys also love that",
+      "timestamp": "00:00:21",
+      "raw_timestamp": 21.091187953948975,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010475/meeting_intelligence/2525f78b/p1.jpg",
+      "created_at": 1777010478.8175418
+    },
+    {
+      "person_id": "p1",
+      "text": "so it's a lovely",
+      "timestamp": "00:00:28",
+      "raw_timestamp": 28.090259075164795,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010482/meeting_intelligence/2525f78b/p1.jpg",
+      "created_at": 1777010483.260949
+    },
+    {
+      "person_id": "p1",
+      "text": "Twitter and cats have viscose to",
+      "timestamp": "00:00:31",
+      "raw_timestamp": 31.590872049331665,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010486/meeting_intelligence/2525f78b/p1.jpg",
+      "created_at": 1777010486.648797
+    },
+    {
+      "person_id": "p1",
+      "text": "and a long one l",
+      "timestamp": "00:00:35",
+      "raw_timestamp": 35.09102702140808,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010489/meeting_intelligence/2525f78b/p1.jpg",
+      "created_at": 1777010489.91483
+    },
+    {
+      "person_id": "p1",
+      "text": "longer than the dogs",
+      "timestamp": "00:00:38",
+      "raw_timestamp": 38.59073829650879,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010493/meeting_intelligence/2525f78b/p1.jpg",
+      "created_at": 1777010493.546688
+    },
+    {
+      "person_id": "p1",
+      "text": "open Google",
+      "timestamp": "00:00:42",
+      "raw_timestamp": 42.0913872718811,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010495/meeting_intelligence/2525f78b/p1.jpg",
+      "created_at": 1777010497.0867488
+    },
+    {
+      "person_id": "p1",
+      "text": "so the Google",
+      "timestamp": "00:00:52",
+      "raw_timestamp": 52.590922117233276,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010506/meeting_intelligence/2525f78b/p1.jpg",
+      "created_at": 1777010507.4455302
+    },
+    {
+      "person_id": "p1",
+      "text": "the Google Gemini has",
+      "timestamp": "00:00:56",
+      "raw_timestamp": 56.09100604057312,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010510/meeting_intelligence/2525f78b/p1.jpg",
+      "created_at": 1777010510.9212968
+    },
+    {
+      "person_id": "p1",
+      "text": "launching named",
+      "timestamp": "00:00:59",
+      "raw_timestamp": 59.5910279750824,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010513/meeting_intelligence/2525f78b/p1.jpg",
+      "created_at": 1777010515.061045
+    },
+    {
+      "person_id": "p1",
+      "text": "Nano banana how is banana",
+      "timestamp": "00:01:03",
+      "raw_timestamp": 63.09084916114807,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010517/meeting_intelligence/2525f78b/p1.jpg",
+      "created_at": 1777010518.0120409
+    },
+    {
+      "person_id": "p1",
+      "text": "Nana Nano in what is",
+      "timestamp": "00:01:06",
+      "raw_timestamp": 66.5901951789856,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010520/meeting_intelligence/2525f78b/p1.jpg",
+      "created_at": 1777010522.167129
+    },
+    {
+      "person_id": "p1",
+      "text": "how did they come up with their name",
+      "timestamp": "00:01:10",
+      "raw_timestamp": 70.09077715873718,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010523/meeting_intelligence/2525f78b/p1.jpg",
+      "created_at": 1777010525.130687
+    },
+    {
+      "person_id": "p1",
+      "text": "Nano banana",
+      "timestamp": "00:01:13",
+      "raw_timestamp": 73.5905442237854,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010527/meeting_intelligence/2525f78b/p1.jpg",
+      "created_at": 1777010528.81315
+    },
+    {
+      "person_id": "p1",
+      "text": "he doesn't even know what a Nano banana Eyes",
+      "timestamp": "00:01:17",
+      "raw_timestamp": 77.09055614471436,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010530/meeting_intelligence/2525f78b/p1.jpg",
+      "created_at": 1777010532.395498
+    },
+    {
+      "person_id": "p1",
+      "text": "isn't he a monkey",
+      "timestamp": "00:01:20",
+      "raw_timestamp": 80.59049224853516,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010534/meeting_intelligence/2525f78b/p1.jpg",
+      "created_at": 1777010535.3911529
+    },
+    {
+      "person_id": "p1",
+      "text": "so what I was talking",
+      "timestamp": "00:01:31",
+      "raw_timestamp": 91.0907928943634,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010544/meeting_intelligence/2525f78b/p1.jpg",
+      "created_at": 1777010546.029257
+    },
+    {
+      "person_id": "p1",
+      "text": "is that the EV vehicle has",
+      "timestamp": "00:01:34",
+      "raw_timestamp": 94.5907130241394,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010548/meeting_intelligence/2525f78b/p1.jpg",
+      "created_at": 1777010549.751264
+    },
+    {
+      "person_id": "p1",
+      "text": "become a great revolution in our eyes",
+      "timestamp": "00:01:38",
+      "raw_timestamp": 98.09070706367493,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010551/meeting_intelligence/2525f78b/p1.jpg",
+      "created_at": 1777010552.938118
+    },
+    {
+      "person_id": "p1",
+      "text": "but I promise that the insurance amount for the EV Ve",
+      "timestamp": "00:01:41",
+      "raw_timestamp": 101.59045600891113,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010556/meeting_intelligence/2525f78b/p1.jpg",
+      "created_at": 1777010556.6671429
+    },
+    {
+      "person_id": "p1",
+      "text": "vehicles to high so I think",
+      "timestamp": "00:01:45",
+      "raw_timestamp": 105.09064602851868,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010559/meeting_intelligence/2525f78b/p1.jpg",
+      "created_at": 1777010560.566049
+    },
+    {
+      "person_id": "p1",
+      "text": "think that government needs to be",
+      "timestamp": "00:01:48",
+      "raw_timestamp": 108.59038734436035,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010560/meeting_intelligence/2525f78b/p1.jpg",
+      "created_at": 1777010563.429591
+    },
+    {
+      "person_id": "p1",
+      "text": "needs to focus on that matter and provide",
+      "timestamp": "00:01:52",
+      "raw_timestamp": 112.09046030044556,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010566/meeting_intelligence/2525f78b/p1.jpg",
+      "created_at": 1777010567.3572428
+    },
+    {
+      "person_id": "p1",
+      "text": "something they",
+      "timestamp": "00:01:55",
+      "raw_timestamp": 115.59071612358093,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010569/meeting_intelligence/2525f78b/p1.jpg",
+      "created_at": 1777010570.325311
+    },
+    {
+      "person_id": "p1",
+      "text": "I have already there",
+      "timestamp": "00:01:59",
+      "raw_timestamp": 119.09139108657837,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010572/meeting_intelligence/2525f78b/p1.jpg",
+      "created_at": 1777010573.9294798
+    },
+    {
+      "person_id": "p1",
+      "text": "they are already achieved something like",
+      "timestamp": "00:02:02",
+      "raw_timestamp": 122.58986806869507,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010576/meeting_intelligence/2525f78b/p1.jpg",
+      "created_at": 1777010577.537323
+    },
+    {
+      "person_id": "p1",
+      "text": "something like what was that",
+      "timestamp": "00:02:06",
+      "raw_timestamp": 126.09048128128052,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010579/meeting_intelligence/2525f78b/p1.jpg",
+      "created_at": 1777010581.520014
+    },
+    {
+      "person_id": "p1",
+      "text": "depreciation amount for the green",
+      "timestamp": "00:02:09",
+      "raw_timestamp": 129.5909821987152,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010582/meeting_intelligence/2525f78b/p1.jpg",
+      "created_at": 1777010584.367296
+    },
+    {
+      "person_id": "p1",
+      "text": "CO2 not EMIT",
+      "timestamp": "00:02:13",
+      "raw_timestamp": 133.09050917625427,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010586/meeting_intelligence/2525f78b/p1.jpg",
+      "created_at": 1777010588.01146
+    },
+    {
+      "person_id": "p1",
+      "text": "something like that but I think I personally think",
+      "timestamp": "00:02:16",
+      "raw_timestamp": 136.59051513671875,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010590/meeting_intelligence/2525f78b/p1.jpg",
+      "created_at": 1777010591.5872698
+    },
+    {
+      "person_id": "p1",
+      "text": "I think that they have to bring something",
+      "timestamp": "00:02:20",
+      "raw_timestamp": 140.09055423736572,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010594/meeting_intelligence/2525f78b/p1.jpg",
+      "created_at": 1777010595.048953
+    },
+    {
+      "person_id": "p1",
+      "text": "much more interesting or",
+      "timestamp": "00:02:23",
+      "raw_timestamp": 143.5903880596161,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010601/meeting_intelligence/2525f78b/p1.jpg",
+      "created_at": 1777010602.387808
+    },
+    {
+      "person_id": "p1",
+      "text": "much more relief for the EV honours",
+      "timestamp": "00:02:27",
+      "raw_timestamp": 147.09049606323242,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010602/meeting_intelligence/2525f78b/p1.jpg",
+      "created_at": 1777010603.431167
+    },
+    {
+      "person_id": "p1",
+      "text": "I don't think it's not it's fair to",
+      "timestamp": "00:02:30",
+      "raw_timestamp": 150.5903570652008,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010605/meeting_intelligence/2525f78b/p1.jpg",
+      "created_at": 1777010606.102487
+    },
+    {
+      "person_id": "p1",
+      "text": "recharge Sachin amount of",
+      "timestamp": "00:02:34",
+      "raw_timestamp": 154.09041213989258,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010607/meeting_intelligence/2525f78b/p1.jpg",
+      "created_at": 1777010608.902912
+    },
+    {
+      "person_id": "p1",
+      "text": "insurance along with their tax",
+      "timestamp": "00:02:37",
+      "raw_timestamp": 157.5903971195221,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010610/meeting_intelligence/2525f78b/p1.jpg",
+      "created_at": 1777010612.421806
+    },
+    {
+      "person_id": "p1",
+      "text": "so",
+      "timestamp": "00:02:41",
+      "raw_timestamp": 161.09035801887512,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010615/meeting_intelligence/2525f78b/p1.jpg",
+      "created_at": 1777010615.977352
+    },
+    {
+      "person_id": "p1",
+      "text": "I have to come up with something new",
+      "timestamp": "00:02:44",
+      "raw_timestamp": 164.59076714515686,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010618/meeting_intelligence/2525f78b/p1.jpg",
+      "created_at": 1777010619.641082
+    }
+  ],
+  "ended_at": 1777010620.963043
+}

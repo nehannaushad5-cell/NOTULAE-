@@ -1,0 +1,84 @@
+{
+  "meeting_id": "52f4cce4",
+  "title": "Meeting 52f4cce4",
+  "created_at": 1775812083.251783,
+  "status": "ended",
+  "speakers": {
+    "p3": {
+      "person_id": "p3",
+      "display_name": "alenn",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775812086/meeting_intelligence/52f4cce4/p3.jpg",
+      "joined_at": 1775812085.423821,
+      "transcripts": []
+    },
+    "p2": {
+      "person_id": "p2",
+      "display_name": "p2",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775812087/meeting_intelligence/52f4cce4/p2.jpg",
+      "joined_at": 1775812085.506666,
+      "transcripts": []
+    },
+    "p1": {
+      "person_id": "p1",
+      "display_name": "nabhaaa",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775812097/meeting_intelligence/52f4cce4/p1.jpg",
+      "joined_at": 1775812085.5861812,
+      "transcripts": [
+        {
+          "person_id": "p1",
+          "text": "പ്രോഗ്രാം",
+          "timestamp": "00:00:07",
+          "raw_timestamp": 7.0893731117248535,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775812095/meeting_intelligence/52f4cce4/p1.jpg",
+          "created_at": 1775812096.7281349
+        }
+      ]
+    },
+    "p4": {
+      "person_id": "p4",
+      "display_name": "alenn",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775812092/meeting_intelligence/52f4cce4/p4.jpg",
+      "joined_at": 1775812089.730201,
+      "transcripts": []
+    },
+    "p6": {
+      "person_id": "p6",
+      "display_name": "alenn",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775812098/meeting_intelligence/52f4cce4/p6.jpg",
+      "joined_at": 1775812098.714852,
+      "transcripts": [
+        {
+          "person_id": "p6",
+          "text": "മലയാളം",
+          "timestamp": "00:00:10",
+          "raw_timestamp": 10.589210987091064,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775812099/meeting_intelligence/52f4cce4/p6.jpg",
+          "created_at": 1775812100.2033331
+        }
+      ]
+    }
+  },
+  "transcripts": [
+    {
+      "person_id": "p1",
+      "text": "പ്രോഗ്രാം",
+      "timestamp": "00:00:07",
+      "raw_timestamp": 7.0893731117248535,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775812095/meeting_intelligence/52f4cce4/p1.jpg",
+      "created_at": 1775812096.7281349
+    },
+    {
+      "person_id": "p6",
+      "text": "മലയാളം",
+      "timestamp": "00:00:10",
+      "raw_timestamp": 10.589210987091064,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775812099/meeting_intelligence/52f4cce4/p6.jpg",
+      "created_at": 1775812100.2033331
+    }
+  ],
+  "ended_at": 1775812101.3266702
+}

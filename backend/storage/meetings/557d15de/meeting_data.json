@@ -1,0 +1,53 @@
+{
+  "meeting_id": "557d15de",
+  "title": "Meeting 557d15de",
+  "created_at": 1777973273.3979242,
+  "status": "ended",
+  "speakers": {
+    "p1": {
+      "person_id": "p1",
+      "display_name": "nehann",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777973285/meeting_intelligence/557d15de/p1.jpg",
+      "joined_at": 1777973276.561151,
+      "transcripts": [
+        {
+          "person_id": "p1",
+          "text": "how are you guys",
+          "timestamp": "00:00:03",
+          "raw_timestamp": 3.6358089447021484,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777973285/meeting_intelligence/557d15de/p1.jpg",
+          "created_at": 1777973286.742615
+        }
+      ]
+    },
+    "p2": {
+      "person_id": "p2",
+      "display_name": "p2",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777973279/meeting_intelligence/557d15de/p2.jpg",
+      "joined_at": 1777973278.2871559,
+      "transcripts": []
+    }
+  },
+  "transcripts": [
+    {
+      "person_id": "unknown",
+      "text": "yes let's do it",
+      "timestamp": "00:01:17",
+      "raw_timestamp": 77.52819685935974,
+      "confidence": 0,
+      "face_url": "",
+      "created_at": 1777973275.941855
+    },
+    {
+      "person_id": "p1",
+      "text": "how are you guys",
+      "timestamp": "00:00:03",
+      "raw_timestamp": 3.6358089447021484,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777973285/meeting_intelligence/557d15de/p1.jpg",
+      "created_at": 1777973286.742615
+    }
+  ],
+  "ended_at": 1777973287.865695
+}

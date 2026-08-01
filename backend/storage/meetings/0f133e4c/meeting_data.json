@@ -1,0 +1,34 @@
+{
+  "meeting_id": "0f133e4c",
+  "title": "Meeting 0f133e4c",
+  "created_at": 1775804579.331915,
+  "status": "ended",
+  "speakers": {
+    "p2": {
+      "person_id": "p2",
+      "display_name": "nehann",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775804608/meeting_intelligence/6217cd24/p2.jpg",
+      "joined_at": 1775804630.149527,
+      "transcripts": []
+    },
+    "p1": {
+      "person_id": "p1",
+      "display_name": "alenn",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775804632/meeting_intelligence/0f133e4c/p1.jpg",
+      "joined_at": 1775804664.892087,
+      "transcripts": []
+    }
+  },
+  "transcripts": [
+    {
+      "person_id": "unknown",
+      "text": "standard English medium",
+      "timestamp": "00:00:10",
+      "raw_timestamp": 10.616931915283203,
+      "confidence": 0,
+      "face_url": "",
+      "created_at": 1775804649.093514
+    }
+  ],
+  "ended_at": 1775804673.37056
+}

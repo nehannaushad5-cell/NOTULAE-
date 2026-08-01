@@ -1,0 +1,134 @@
+{
+  "meeting_id": "1503a3ce",
+  "title": "Meeting 1503a3ce",
+  "created_at": 1774956297.0600936,
+  "status": "ended",
+  "speakers": {
+    "p1": {
+      "person_id": "p1",
+      "display_name": "Naveen",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774956326/meeting_intelligence/1503a3ce/p1.jpg",
+      "joined_at": 1774956309.0719774,
+      "transcripts": [
+        {
+          "person_id": "p1",
+          "text": "hi my name is",
+          "timestamp": "00:00:01",
+          "raw_timestamp": 1.0196094512939453,
+          "confidence": 0.1,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774956312/meeting_intelligence/1503a3ce/p1.jpg",
+          "created_at": 1774956313.6431873
+        },
+        {
+          "person_id": "p1",
+          "text": "my name is Naveen how can I help and what is the",
+          "timestamp": "00:00:05",
+          "raw_timestamp": 5.5273988246917725,
+          "confidence": 0.1,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774956318/meeting_intelligence/1503a3ce/p1.jpg",
+          "created_at": 1774956318.841366
+        },
+        {
+          "person_id": "p1",
+          "text": "agenda of this meeting and I am bigger to starting",
+          "timestamp": "00:00:09",
+          "raw_timestamp": 9.245928764343262,
+          "confidence": 0.46,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774956322/meeting_intelligence/1503a3ce/p1.jpg",
+          "created_at": 1774956322.7403522
+        },
+        {
+          "person_id": "p1",
+          "text": "starting this meeting",
+          "timestamp": "00:00:13",
+          "raw_timestamp": 13.416194915771484,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774956324/meeting_intelligence/1503a3ce/p1.jpg",
+          "created_at": 1774956326.368691
+        },
+        {
+          "person_id": "p1",
+          "text": "of course I am",
+          "timestamp": "00:00:20",
+          "raw_timestamp": 20.875903367996216,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774956326/meeting_intelligence/1503a3ce/p1.jpg",
+          "created_at": 1774956334.3107986
+        },
+        {
+          "person_id": "p1",
+          "text": "I am pretty well organised this meeting and very well",
+          "timestamp": "00:00:25",
+          "raw_timestamp": 25.123788833618164,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774956326/meeting_intelligence/1503a3ce/p1.jpg",
+          "created_at": 1774956338.5211225
+        }
+      ]
+    },
+    "p3": {
+      "person_id": "p3",
+      "display_name": "Naveen",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774956341/meeting_intelligence/1503a3ce/p3.jpg",
+      "joined_at": 1774956328.8497877,
+      "transcripts": []
+    }
+  },
+  "transcripts": [
+    {
+      "person_id": "p1",
+      "text": "hi my name is",
+      "timestamp": "00:00:01",
+      "raw_timestamp": 1.0196094512939453,
+      "confidence": 0.1,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774956312/meeting_intelligence/1503a3ce/p1.jpg",
+      "created_at": 1774956313.6431873
+    },
+    {
+      "person_id": "p1",
+      "text": "my name is Naveen how can I help and what is the",
+      "timestamp": "00:00:05",
+      "raw_timestamp": 5.5273988246917725,
+      "confidence": 0.1,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774956318/meeting_intelligence/1503a3ce/p1.jpg",
+      "created_at": 1774956318.841366
+    },
+    {
+      "person_id": "p1",
+      "text": "agenda of this meeting and I am bigger to starting",
+      "timestamp": "00:00:09",
+      "raw_timestamp": 9.245928764343262,
+      "confidence": 0.46,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774956322/meeting_intelligence/1503a3ce/p1.jpg",
+      "created_at": 1774956322.7403522
+    },
+    {
+      "person_id": "p1",
+      "text": "starting this meeting",
+      "timestamp": "00:00:13",
+      "raw_timestamp": 13.416194915771484,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774956324/meeting_intelligence/1503a3ce/p1.jpg",
+      "created_at": 1774956326.368691
+    },
+    {
+      "person_id": "p1",
+      "text": "of course I am",
+      "timestamp": "00:00:20",
+      "raw_timestamp": 20.875903367996216,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774956326/meeting_intelligence/1503a3ce/p1.jpg",
+      "created_at": 1774956334.3107986
+    },
+    {
+      "person_id": "p1",
+      "text": "I am pretty well organised this meeting and very well",
+      "timestamp": "00:00:25",
+      "raw_timestamp": 25.123788833618164,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774956326/meeting_intelligence/1503a3ce/p1.jpg",
+      "created_at": 1774956338.5211225
+    }
+  ],
+  "ended_at": 1774956345.0095391
+}

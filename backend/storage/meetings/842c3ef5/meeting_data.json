@@ -1,0 +1,478 @@
+{
+  "meeting_id": "842c3ef5",
+  "title": "Meeting 842c3ef5",
+  "created_at": 1775810953.987974,
+  "status": "ended",
+  "speakers": {
+    "p1": {
+      "person_id": "p1",
+      "display_name": "alenn",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811045/meeting_intelligence/842c3ef5/p1.jpg",
+      "joined_at": 1775810956.051755,
+      "transcripts": [
+        {
+          "person_id": "p1",
+          "text": "hey we have a history test tomorrow",
+          "timestamp": "00:00:00",
+          "raw_timestamp": 0.08059310913085938,
+          "confidence": 0.33,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775810959/meeting_intelligence/842c3ef5/p1.jpg",
+          "created_at": 1775810960.3205602
+        },
+        {
+          "person_id": "p1",
+          "text": "tomorrow do you understand World War 2",
+          "timestamp": "00:00:03",
+          "raw_timestamp": 3.5805630683898926,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775810964/meeting_intelligence/842c3ef5/p1.jpg",
+          "created_at": 1775810964.748031
+        },
+        {
+          "person_id": "p1",
+          "text": "exactly there was too many",
+          "timestamp": "00:00:56",
+          "raw_timestamp": 56.08017182350159,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811015/meeting_intelligence/842c3ef5/p1.jpg",
+          "created_at": 1775811016.558756
+        },
+        {
+          "person_id": "p1",
+          "text": "how many groups the allies and axis powers",
+          "timestamp": "00:00:59",
+          "raw_timestamp": 59.5801100730896,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811019/meeting_intelligence/842c3ef5/p1.jpg",
+          "created_at": 1775811020.174878
+        },
+        {
+          "person_id": "p1",
+          "text": "yes and the axis powers were",
+          "timestamp": "00:01:17",
+          "raw_timestamp": 77.0801408290863,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811036/meeting_intelligence/842c3ef5/p1.jpg",
+          "created_at": 1775811037.439382
+        },
+        {
+          "person_id": "p1",
+          "text": "Germany Italy and Japan",
+          "timestamp": "00:01:20",
+          "raw_timestamp": 80.57946491241455,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811040/meeting_intelligence/842c3ef5/p1.jpg",
+          "created_at": 1775811040.831406
+        }
+      ]
+    },
+    "p2": {
+      "person_id": "p2",
+      "display_name": "nehann",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811054/meeting_intelligence/842c3ef5/p2.jpg",
+      "joined_at": 1775810960.5441978,
+      "transcripts": [
+        {
+          "person_id": "p2",
+          "text": "habit is started in 1939 right",
+          "timestamp": "00:00:28",
+          "raw_timestamp": 28.08064103126526,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775810987/meeting_intelligence/842c3ef5/p2.jpg",
+          "created_at": 1775810988.590624
+        },
+        {
+          "person_id": "p2",
+          "text": "right",
+          "timestamp": "00:00:31",
+          "raw_timestamp": 31.580222845077515,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775810990/meeting_intelligence/842c3ef5/p2.jpg",
+          "created_at": 1775810991.94734
+        },
+        {
+          "person_id": "p2",
+          "text": "yeah when ad",
+          "timestamp": "00:00:35",
+          "raw_timestamp": 35.080076932907104,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775810994/meeting_intelligence/842c3ef5/p2.jpg",
+          "created_at": 1775810995.190463
+        },
+        {
+          "person_id": "p2",
+          "text": "Hitler invaded Poland",
+          "timestamp": "00:00:38",
+          "raw_timestamp": 38.5794620513916,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775810998/meeting_intelligence/842c3ef5/p2.jpg",
+          "created_at": 1775810998.9817731
+        },
+        {
+          "person_id": "p2",
+          "text": "oh yes that's when Britain and France",
+          "timestamp": "00:00:42",
+          "raw_timestamp": 42.08059787750244,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811001/meeting_intelligence/842c3ef5/p2.jpg",
+          "created_at": 1775811002.348463
+        },
+        {
+          "person_id": "p2",
+          "text": "France declared War on Germany",
+          "timestamp": "00:00:45",
+          "raw_timestamp": 45.579508781433105,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811004/meeting_intelligence/842c3ef5/p2.jpg",
+          "created_at": 1775811005.986596
+        },
+        {
+          "person_id": "p2",
+          "text": "exactly",
+          "timestamp": "00:00:49",
+          "raw_timestamp": 49.08007216453552,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811008/meeting_intelligence/842c3ef5/p2.jpg",
+          "created_at": 1775811009.265964
+        },
+        {
+          "person_id": "p2",
+          "text": "Alice included countries like United",
+          "timestamp": "00:01:06",
+          "raw_timestamp": 66.58001899719238,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811025/meeting_intelligence/842c3ef5/p2.jpg",
+          "created_at": 1775811026.8307142
+        },
+        {
+          "person_id": "p2",
+          "text": "United States Soviet Union and Britain right",
+          "timestamp": "00:01:10",
+          "raw_timestamp": 70.07989287376404,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811029/meeting_intelligence/842c3ef5/p2.jpg",
+          "created_at": 1775811030.614323
+        },
+        {
+          "person_id": "p2",
+          "text": "after the attack on Pearl Harbour in 19",
+          "timestamp": "00:01:31",
+          "raw_timestamp": 91.07968306541443,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811050/meeting_intelligence/842c3ef5/p2.jpg",
+          "created_at": 1775811051.62076
+        },
+        {
+          "person_id": "p2",
+          "text": "949 by Japan",
+          "timestamp": "00:01:34",
+          "raw_timestamp": 94.57973790168762,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811054/meeting_intelligence/842c3ef5/p2.jpg",
+          "created_at": 1775811054.948844
+        }
+      ]
+    },
+    "p3": {
+      "person_id": "p3",
+      "display_name": "alenn",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811078/meeting_intelligence/842c3ef5/p3.jpg",
+      "joined_at": 1775811051.603394,
+      "transcripts": [
+        {
+          "person_id": "p3",
+          "text": "that makes sense what about the end of the",
+          "timestamp": "00:01:41",
+          "raw_timestamp": 101.57938504219055,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811060/meeting_intelligence/842c3ef5/p3.jpg",
+          "created_at": 1775811062.087324
+        },
+        {
+          "person_id": "p3",
+          "text": "Deewar",
+          "timestamp": "00:01:45",
+          "raw_timestamp": 105.0796730518341,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811064/meeting_intelligence/842c3ef5/p3.jpg",
+          "created_at": 1775811065.410591
+        },
+        {
+          "person_id": "p3",
+          "text": "ok",
+          "timestamp": "00:01:48",
+          "raw_timestamp": 108.57908296585083,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811066/meeting_intelligence/842c3ef5/p3.jpg",
+          "created_at": 1775811068.90203
+        }
+      ]
+    },
+    "p4": {
+      "person_id": "p4",
+      "display_name": "p4",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811055/meeting_intelligence/842c3ef5/p4.jpg",
+      "joined_at": 1775811054.9553962,
+      "transcripts": []
+    },
+    "p5": {
+      "person_id": "p5",
+      "display_name": "p5",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811058/meeting_intelligence/842c3ef5/p5.jpg",
+      "joined_at": 1775811056.128286,
+      "transcripts": []
+    },
+    "p6": {
+      "person_id": "p6",
+      "display_name": "nehann",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811062/meeting_intelligence/842c3ef5/p6.jpg",
+      "joined_at": 1775811061.966762,
+      "transcripts": []
+    },
+    "p7": {
+      "person_id": "p7",
+      "display_name": "nehann",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811079/meeting_intelligence/842c3ef5/p7.jpg",
+      "joined_at": 1775811063.5359051,
+      "transcripts": [
+        {
+          "person_id": "p7",
+          "text": "play that song thanks",
+          "timestamp": "00:01:52",
+          "raw_timestamp": 112.07917308807373,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811074/meeting_intelligence/842c3ef5/p7.jpg",
+          "created_at": 1775811074.985431
+        },
+        {
+          "person_id": "p7",
+          "text": "colour Chilli",
+          "timestamp": "00:01:55",
+          "raw_timestamp": 115.57961702346802,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811074/meeting_intelligence/842c3ef5/p7.jpg",
+          "created_at": 1775811075.815074
+        },
+        {
+          "person_id": "p7",
+          "text": "play the song thanks",
+          "timestamp": "00:01:59",
+          "raw_timestamp": 119.07877993583679,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811077/meeting_intelligence/842c3ef5/p7.jpg",
+          "created_at": 1775811079.3953972
+        }
+      ]
+    }
+  },
+  "transcripts": [
+    {
+      "person_id": "p1",
+      "text": "hey we have a history test tomorrow",
+      "timestamp": "00:00:00",
+      "raw_timestamp": 0.08059310913085938,
+      "confidence": 0.33,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775810959/meeting_intelligence/842c3ef5/p1.jpg",
+      "created_at": 1775810960.3205602
+    },
+    {
+      "person_id": "p1",
+      "text": "tomorrow do you understand World War 2",
+      "timestamp": "00:00:03",
+      "raw_timestamp": 3.5805630683898926,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775810964/meeting_intelligence/842c3ef5/p1.jpg",
+      "created_at": 1775810964.748031
+    },
+    {
+      "person_id": "p2",
+      "text": "habit is started in 1939 right",
+      "timestamp": "00:00:28",
+      "raw_timestamp": 28.08064103126526,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775810987/meeting_intelligence/842c3ef5/p2.jpg",
+      "created_at": 1775810988.590624
+    },
+    {
+      "person_id": "p2",
+      "text": "right",
+      "timestamp": "00:00:31",
+      "raw_timestamp": 31.580222845077515,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775810990/meeting_intelligence/842c3ef5/p2.jpg",
+      "created_at": 1775810991.94734
+    },
+    {
+      "person_id": "p2",
+      "text": "yeah when ad",
+      "timestamp": "00:00:35",
+      "raw_timestamp": 35.080076932907104,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775810994/meeting_intelligence/842c3ef5/p2.jpg",
+      "created_at": 1775810995.190463
+    },
+    {
+      "person_id": "p2",
+      "text": "Hitler invaded Poland",
+      "timestamp": "00:00:38",
+      "raw_timestamp": 38.5794620513916,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775810998/meeting_intelligence/842c3ef5/p2.jpg",
+      "created_at": 1775810998.9817731
+    },
+    {
+      "person_id": "p2",
+      "text": "oh yes that's when Britain and France",
+      "timestamp": "00:00:42",
+      "raw_timestamp": 42.08059787750244,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811001/meeting_intelligence/842c3ef5/p2.jpg",
+      "created_at": 1775811002.348463
+    },
+    {
+      "person_id": "p2",
+      "text": "France declared War on Germany",
+      "timestamp": "00:00:45",
+      "raw_timestamp": 45.579508781433105,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811004/meeting_intelligence/842c3ef5/p2.jpg",
+      "created_at": 1775811005.986596
+    },
+    {
+      "person_id": "p2",
+      "text": "exactly",
+      "timestamp": "00:00:49",
+      "raw_timestamp": 49.08007216453552,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811008/meeting_intelligence/842c3ef5/p2.jpg",
+      "created_at": 1775811009.265964
+    },
+    {
+      "person_id": "p1",
+      "text": "exactly there was too many",
+      "timestamp": "00:00:56",
+      "raw_timestamp": 56.08017182350159,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811015/meeting_intelligence/842c3ef5/p1.jpg",
+      "created_at": 1775811016.558756
+    },
+    {
+      "person_id": "p1",
+      "text": "how many groups the allies and axis powers",
+      "timestamp": "00:00:59",
+      "raw_timestamp": 59.5801100730896,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811019/meeting_intelligence/842c3ef5/p1.jpg",
+      "created_at": 1775811020.174878
+    },
+    {
+      "person_id": "p2",
+      "text": "Alice included countries like United",
+      "timestamp": "00:01:06",
+      "raw_timestamp": 66.58001899719238,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811025/meeting_intelligence/842c3ef5/p2.jpg",
+      "created_at": 1775811026.8307142
+    },
+    {
+      "person_id": "p2",
+      "text": "United States Soviet Union and Britain right",
+      "timestamp": "00:01:10",
+      "raw_timestamp": 70.07989287376404,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811029/meeting_intelligence/842c3ef5/p2.jpg",
+      "created_at": 1775811030.614323
+    },
+    {
+      "person_id": "p1",
+      "text": "yes and the axis powers were",
+      "timestamp": "00:01:17",
+      "raw_timestamp": 77.0801408290863,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811036/meeting_intelligence/842c3ef5/p1.jpg",
+      "created_at": 1775811037.439382
+    },
+    {
+      "person_id": "p1",
+      "text": "Germany Italy and Japan",
+      "timestamp": "00:01:20",
+      "raw_timestamp": 80.57946491241455,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811040/meeting_intelligence/842c3ef5/p1.jpg",
+      "created_at": 1775811040.831406
+    },
+    {
+      "person_id": "p2",
+      "text": "after the attack on Pearl Harbour in 19",
+      "timestamp": "00:01:31",
+      "raw_timestamp": 91.07968306541443,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811050/meeting_intelligence/842c3ef5/p2.jpg",
+      "created_at": 1775811051.62076
+    },
+    {
+      "person_id": "p2",
+      "text": "949 by Japan",
+      "timestamp": "00:01:34",
+      "raw_timestamp": 94.57973790168762,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811054/meeting_intelligence/842c3ef5/p2.jpg",
+      "created_at": 1775811054.948844
+    },
+    {
+      "person_id": "p3",
+      "text": "that makes sense what about the end of the",
+      "timestamp": "00:01:41",
+      "raw_timestamp": 101.57938504219055,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811060/meeting_intelligence/842c3ef5/p3.jpg",
+      "created_at": 1775811062.087324
+    },
+    {
+      "person_id": "p3",
+      "text": "Deewar",
+      "timestamp": "00:01:45",
+      "raw_timestamp": 105.0796730518341,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811064/meeting_intelligence/842c3ef5/p3.jpg",
+      "created_at": 1775811065.410591
+    },
+    {
+      "person_id": "p3",
+      "text": "ok",
+      "timestamp": "00:01:48",
+      "raw_timestamp": 108.57908296585083,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811066/meeting_intelligence/842c3ef5/p3.jpg",
+      "created_at": 1775811068.90203
+    },
+    {
+      "person_id": "p7",
+      "text": "play that song thanks",
+      "timestamp": "00:01:52",
+      "raw_timestamp": 112.07917308807373,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811074/meeting_intelligence/842c3ef5/p7.jpg",
+      "created_at": 1775811074.985431
+    },
+    {
+      "person_id": "p7",
+      "text": "colour Chilli",
+      "timestamp": "00:01:55",
+      "raw_timestamp": 115.57961702346802,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811074/meeting_intelligence/842c3ef5/p7.jpg",
+      "created_at": 1775811075.815074
+    },
+    {
+      "person_id": "p7",
+      "text": "play the song thanks",
+      "timestamp": "00:01:59",
+      "raw_timestamp": 119.07877993583679,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811077/meeting_intelligence/842c3ef5/p7.jpg",
+      "created_at": 1775811079.3953972
+    }
+  ],
+  "ended_at": 1775811081.008592
+}

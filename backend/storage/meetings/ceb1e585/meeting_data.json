@@ -1,0 +1,55 @@
+{
+  "meeting_id": "ceb1e585",
+  "title": "Meeting ceb1e585",
+  "created_at": 1775746263.622307,
+  "status": "ended",
+  "speakers": {
+    "p1": {
+      "person_id": "p1",
+      "display_name": "alenn",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775746287/meeting_intelligence/ceb1e585/p1.jpg",
+      "joined_at": 1775746266.28669,
+      "transcripts": [
+        {
+          "person_id": "p1",
+          "text": "number periodic table English",
+          "timestamp": "00:00:03",
+          "raw_timestamp": 3.6004679203033447,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775746273/meeting_intelligence/ceb1e585/p1.jpg",
+          "created_at": 1775746274.524462
+        },
+        {
+          "person_id": "p1",
+          "text": "hello my name is Shailendra I am from India",
+          "timestamp": "00:00:07",
+          "raw_timestamp": 7.101667881011963,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775746275/meeting_intelligence/ceb1e585/p1.jpg",
+          "created_at": 1775746277.815081
+        }
+      ]
+    }
+  },
+  "transcripts": [
+    {
+      "person_id": "p1",
+      "text": "number periodic table English",
+      "timestamp": "00:00:03",
+      "raw_timestamp": 3.6004679203033447,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775746273/meeting_intelligence/ceb1e585/p1.jpg",
+      "created_at": 1775746274.524462
+    },
+    {
+      "person_id": "p1",
+      "text": "hello my name is Shailendra I am from India",
+      "timestamp": "00:00:07",
+      "raw_timestamp": 7.101667881011963,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775746275/meeting_intelligence/ceb1e585/p1.jpg",
+      "created_at": 1775746277.815081
+    }
+  ],
+  "ended_at": 1775746290.142986
+}

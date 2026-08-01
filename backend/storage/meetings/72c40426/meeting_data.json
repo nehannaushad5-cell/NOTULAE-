@@ -1,0 +1,271 @@
+{
+  "meeting_id": "72c40426",
+  "title": "Meeting 72c40426",
+  "created_at": 1774976928.862751,
+  "status": "ended",
+  "speakers": {
+    "p1": {
+      "person_id": "p1",
+      "display_name": "Naveen",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774977056/meeting_intelligence/72c40426/p1.jpg",
+      "joined_at": 1774976939.9413557,
+      "transcripts": [
+        {
+          "person_id": "p1",
+          "text": "good morning and I am Naveen",
+          "timestamp": "00:00:12",
+          "raw_timestamp": 12.89284086227417,
+          "confidence": 0.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774976955/meeting_intelligence/72c40426/p1.jpg",
+          "created_at": 1774976956.787076
+        },
+        {
+          "person_id": "p1",
+          "text": "and today is the day of our meeting",
+          "timestamp": "00:00:21",
+          "raw_timestamp": 21.200042009353638,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774976964/meeting_intelligence/72c40426/p1.jpg",
+          "created_at": 1774976965.2714703
+        },
+        {
+          "person_id": "p1",
+          "text": "knitting and what you guys hope for this meeting",
+          "timestamp": "00:00:25",
+          "raw_timestamp": 25.042378664016724,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774976967/meeting_intelligence/72c40426/p1.jpg",
+          "created_at": 1774976968.949081
+        },
+        {
+          "person_id": "p1",
+          "text": "what are the expectation of this meeting",
+          "timestamp": "00:00:29",
+          "raw_timestamp": 29.01490092277527,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774976972/meeting_intelligence/72c40426/p1.jpg",
+          "created_at": 1774976972.8367958
+        },
+        {
+          "person_id": "p1",
+          "text": "Mere hope that this meeting is going to really",
+          "timestamp": "00:00:37",
+          "raw_timestamp": 37.36576581001282,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774976980/meeting_intelligence/72c40426/p1.jpg",
+          "created_at": 1774976981.602665
+        },
+        {
+          "person_id": "p1",
+          "text": "finally and 112 and join",
+          "timestamp": "00:00:41",
+          "raw_timestamp": 41.103294134140015,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774976983/meeting_intelligence/72c40426/p1.jpg",
+          "created_at": 1774976985.0858352
+        },
+        {
+          "person_id": "p1",
+          "text": "jaundice meeting and we nicely",
+          "timestamp": "00:00:45",
+          "raw_timestamp": 45.35444736480713,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774976987/meeting_intelligence/72c40426/p1.jpg",
+          "created_at": 1774976989.2754862
+        },
+        {
+          "person_id": "p1",
+          "text": "so I am going to",
+          "timestamp": "00:01:01",
+          "raw_timestamp": 61.39890384674072,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774977003/meeting_intelligence/72c40426/p1.jpg",
+          "created_at": 1774977005.0778668
+        },
+        {
+          "person_id": "p1",
+          "text": "I want to give you a tablet to manage artificial intelligence",
+          "timestamp": "00:01:05",
+          "raw_timestamp": 65.45511841773987,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774977008/meeting_intelligence/72c40426/p1.jpg",
+          "created_at": 1774977010.0458848
+        },
+        {
+          "person_id": "p1",
+          "text": "data bases and assets",
+          "timestamp": "00:01:09",
+          "raw_timestamp": 69.72308492660522,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774977012/meeting_intelligence/72c40426/p1.jpg",
+          "created_at": 1774977013.561072
+        },
+        {
+          "person_id": "p1",
+          "text": "and you guys need to finish the tas",
+          "timestamp": "00:01:30",
+          "raw_timestamp": 90.41765213012695,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774977032/meeting_intelligence/72c40426/p1.jpg",
+          "created_at": 1774977034.4861553
+        },
+        {
+          "person_id": "p1",
+          "text": "until next Wednesday",
+          "timestamp": "00:01:34",
+          "raw_timestamp": 94.5862410068512,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774977036/meeting_intelligence/72c40426/p1.jpg",
+          "created_at": 1774977038.309327
+        },
+        {
+          "person_id": "p1",
+          "text": "so I will be picking the task completed in explanation",
+          "timestamp": "00:01:43",
+          "raw_timestamp": 103.10283017158508,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774977046/meeting_intelligence/72c40426/p1.jpg",
+          "created_at": 1774977047.9216115
+        },
+        {
+          "person_id": "p1",
+          "text": "thank you",
+          "timestamp": "00:01:51",
+          "raw_timestamp": 111.59595894813538,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774977053/meeting_intelligence/72c40426/p1.jpg",
+          "created_at": 1774977055.1213942
+        }
+      ]
+    }
+  },
+  "transcripts": [
+    {
+      "person_id": "p1",
+      "text": "good morning and I am Naveen",
+      "timestamp": "00:00:12",
+      "raw_timestamp": 12.89284086227417,
+      "confidence": 0.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774976955/meeting_intelligence/72c40426/p1.jpg",
+      "created_at": 1774976956.787076
+    },
+    {
+      "person_id": "p1",
+      "text": "and today is the day of our meeting",
+      "timestamp": "00:00:21",
+      "raw_timestamp": 21.200042009353638,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774976964/meeting_intelligence/72c40426/p1.jpg",
+      "created_at": 1774976965.2714703
+    },
+    {
+      "person_id": "p1",
+      "text": "knitting and what you guys hope for this meeting",
+      "timestamp": "00:00:25",
+      "raw_timestamp": 25.042378664016724,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774976967/meeting_intelligence/72c40426/p1.jpg",
+      "created_at": 1774976968.949081
+    },
+    {
+      "person_id": "p1",
+      "text": "what are the expectation of this meeting",
+      "timestamp": "00:00:29",
+      "raw_timestamp": 29.01490092277527,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774976972/meeting_intelligence/72c40426/p1.jpg",
+      "created_at": 1774976972.8367958
+    },
+    {
+      "person_id": "p1",
+      "text": "Mere hope that this meeting is going to really",
+      "timestamp": "00:00:37",
+      "raw_timestamp": 37.36576581001282,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774976980/meeting_intelligence/72c40426/p1.jpg",
+      "created_at": 1774976981.602665
+    },
+    {
+      "person_id": "p1",
+      "text": "finally and 112 and join",
+      "timestamp": "00:00:41",
+      "raw_timestamp": 41.103294134140015,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774976983/meeting_intelligence/72c40426/p1.jpg",
+      "created_at": 1774976985.0858352
+    },
+    {
+      "person_id": "p1",
+      "text": "jaundice meeting and we nicely",
+      "timestamp": "00:00:45",
+      "raw_timestamp": 45.35444736480713,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774976987/meeting_intelligence/72c40426/p1.jpg",
+      "created_at": 1774976989.2754862
+    },
+    {
+      "person_id": "p1",
+      "text": "so I am going to",
+      "timestamp": "00:01:01",
+      "raw_timestamp": 61.39890384674072,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774977003/meeting_intelligence/72c40426/p1.jpg",
+      "created_at": 1774977005.0778668
+    },
+    {
+      "person_id": "p1",
+      "text": "I want to give you a tablet to manage artificial intelligence",
+      "timestamp": "00:01:05",
+      "raw_timestamp": 65.45511841773987,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774977008/meeting_intelligence/72c40426/p1.jpg",
+      "created_at": 1774977010.0458848
+    },
+    {
+      "person_id": "p1",
+      "text": "data bases and assets",
+      "timestamp": "00:01:09",
+      "raw_timestamp": 69.72308492660522,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774977012/meeting_intelligence/72c40426/p1.jpg",
+      "created_at": 1774977013.561072
+    },
+    {
+      "person_id": "p1",
+      "text": "and you guys need to finish the tas",
+      "timestamp": "00:01:30",
+      "raw_timestamp": 90.41765213012695,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774977032/meeting_intelligence/72c40426/p1.jpg",
+      "created_at": 1774977034.4861553
+    },
+    {
+      "person_id": "p1",
+      "text": "until next Wednesday",
+      "timestamp": "00:01:34",
+      "raw_timestamp": 94.5862410068512,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774977036/meeting_intelligence/72c40426/p1.jpg",
+      "created_at": 1774977038.309327
+    },
+    {
+      "person_id": "p1",
+      "text": "so I will be picking the task completed in explanation",
+      "timestamp": "00:01:43",
+      "raw_timestamp": 103.10283017158508,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774977046/meeting_intelligence/72c40426/p1.jpg",
+      "created_at": 1774977047.9216115
+    },
+    {
+      "person_id": "p1",
+      "text": "thank you",
+      "timestamp": "00:01:51",
+      "raw_timestamp": 111.59595894813538,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774977053/meeting_intelligence/72c40426/p1.jpg",
+      "created_at": 1774977055.1213942
+    }
+  ],
+  "ended_at": 1774977059.5106077
+}

@@ -1,0 +1,163 @@
+{
+  "meeting_id": "40f2d2da",
+  "title": "Meeting 40f2d2da",
+  "created_at": 1774958026.0765033,
+  "status": "ended",
+  "speakers": {
+    "p1": {
+      "person_id": "p1",
+      "display_name": "Naveen",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774958110/meeting_intelligence/40f2d2da/p1.jpg",
+      "joined_at": 1774958039.9088638,
+      "transcripts": [
+        {
+          "person_id": "p1",
+          "text": "നമസ്കാരം",
+          "timestamp": "00:00:01",
+          "raw_timestamp": 1.3863909244537354,
+          "confidence": 0.1,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774958044/meeting_intelligence/40f2d2da/p1.jpg",
+          "created_at": 1774958045.6196573
+        },
+        {
+          "person_id": "p1",
+          "text": "ഞാൻ നവീന",
+          "timestamp": "00:00:10",
+          "raw_timestamp": 10.551635503768921,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774958053/meeting_intelligence/40f2d2da/p1.jpg",
+          "created_at": 1774958054.5128896
+        },
+        {
+          "person_id": "p1",
+          "text": "എന്നെക്കൊണ്ട് എന്ത് ഉപയോഗം ഉള്ളത്",
+          "timestamp": "00:00:19",
+          "raw_timestamp": 19.11271595954895,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774958062/meeting_intelligence/40f2d2da/p1.jpg",
+          "created_at": 1774958064.9331944
+        },
+        {
+          "person_id": "p1",
+          "text": "എന്താണ് ചെയ്യേണ്ടത്",
+          "timestamp": "00:00:28",
+          "raw_timestamp": 28.585621118545532,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774958070/meeting_intelligence/40f2d2da/p1.jpg",
+          "created_at": 1774958072.622854
+        },
+        {
+          "person_id": "p1",
+          "text": "ഹൗ ക്യാൻ ഐ ഹെല്പ്",
+          "timestamp": "00:00:37",
+          "raw_timestamp": 37.70478820800781,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774958078/meeting_intelligence/40f2d2da/p1.jpg",
+          "created_at": 1774958081.9295387
+        },
+        {
+          "person_id": "p1",
+          "text": "how can I do",
+          "timestamp": "00:00:46",
+          "raw_timestamp": 46.97633504867554,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774958088/meeting_intelligence/40f2d2da/p1.jpg",
+          "created_at": 1774958090.918422
+        },
+        {
+          "person_id": "p1",
+          "text": "Gyanendra Singh",
+          "timestamp": "00:00:52",
+          "raw_timestamp": 52.071542501449585,
+          "confidence": 0.32,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774958094/meeting_intelligence/40f2d2da/p1.jpg",
+          "created_at": 1774958096.238752
+        },
+        {
+          "person_id": "p1",
+          "text": "എന്നെക്കൊണ്ട് ഒന്നും കണ്ടില്ല",
+          "timestamp": "00:01:01",
+          "raw_timestamp": 61.58803939819336,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774958104/meeting_intelligence/40f2d2da/p1.jpg",
+          "created_at": 1774958105.4256992
+        }
+      ]
+    }
+  },
+  "transcripts": [
+    {
+      "person_id": "p1",
+      "text": "നമസ്കാരം",
+      "timestamp": "00:00:01",
+      "raw_timestamp": 1.3863909244537354,
+      "confidence": 0.1,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774958044/meeting_intelligence/40f2d2da/p1.jpg",
+      "created_at": 1774958045.6196573
+    },
+    {
+      "person_id": "p1",
+      "text": "ഞാൻ നവീന",
+      "timestamp": "00:00:10",
+      "raw_timestamp": 10.551635503768921,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774958053/meeting_intelligence/40f2d2da/p1.jpg",
+      "created_at": 1774958054.5128896
+    },
+    {
+      "person_id": "p1",
+      "text": "എന്നെക്കൊണ്ട് എന്ത് ഉപയോഗം ഉള്ളത്",
+      "timestamp": "00:00:19",
+      "raw_timestamp": 19.11271595954895,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774958062/meeting_intelligence/40f2d2da/p1.jpg",
+      "created_at": 1774958064.9331944
+    },
+    {
+      "person_id": "p1",
+      "text": "എന്താണ് ചെയ്യേണ്ടത്",
+      "timestamp": "00:00:28",
+      "raw_timestamp": 28.585621118545532,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774958070/meeting_intelligence/40f2d2da/p1.jpg",
+      "created_at": 1774958072.622854
+    },
+    {
+      "person_id": "p1",
+      "text": "ഹൗ ക്യാൻ ഐ ഹെല്പ്",
+      "timestamp": "00:00:37",
+      "raw_timestamp": 37.70478820800781,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774958078/meeting_intelligence/40f2d2da/p1.jpg",
+      "created_at": 1774958081.9295387
+    },
+    {
+      "person_id": "p1",
+      "text": "how can I do",
+      "timestamp": "00:00:46",
+      "raw_timestamp": 46.97633504867554,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774958088/meeting_intelligence/40f2d2da/p1.jpg",
+      "created_at": 1774958090.918422
+    },
+    {
+      "person_id": "p1",
+      "text": "Gyanendra Singh",
+      "timestamp": "00:00:52",
+      "raw_timestamp": 52.071542501449585,
+      "confidence": 0.32,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774958094/meeting_intelligence/40f2d2da/p1.jpg",
+      "created_at": 1774958096.238752
+    },
+    {
+      "person_id": "p1",
+      "text": "എന്നെക്കൊണ്ട് ഒന്നും കണ്ടില്ല",
+      "timestamp": "00:01:01",
+      "raw_timestamp": 61.58803939819336,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774958104/meeting_intelligence/40f2d2da/p1.jpg",
+      "created_at": 1774958105.4256992
+    }
+  ],
+  "ended_at": 1774958114.195862
+}

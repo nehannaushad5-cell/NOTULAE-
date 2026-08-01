@@ -1,0 +1,58 @@
+{
+  "meeting_id": "0ae01758",
+  "title": "Meeting 0ae01758",
+  "created_at": 1775811523.176117,
+  "status": "ended",
+  "speakers": {
+    "p1": {
+      "person_id": "p1",
+      "display_name": "alenn",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811533/meeting_intelligence/0ae01758/p1.jpg",
+      "joined_at": 1775811525.266468,
+      "transcripts": [
+        {
+          "person_id": "p1",
+          "text": "let's start with the Global Iodine",
+          "timestamp": "00:00:03",
+          "raw_timestamp": 3.585092782974243,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811532/meeting_intelligence/0ae01758/p1.jpg",
+          "created_at": 1775811533.168418
+        }
+      ]
+    },
+    "p3": {
+      "person_id": "p3",
+      "display_name": "p3",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811530/meeting_intelligence/0ae01758/p3.jpg",
+      "joined_at": 1775811528.2552378,
+      "transcripts": []
+    },
+    "p4": {
+      "person_id": "p4",
+      "display_name": "nehann",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811533/meeting_intelligence/0ae01758/p4.jpg",
+      "joined_at": 1775811530.819102,
+      "transcripts": []
+    },
+    "p6": {
+      "person_id": "p6",
+      "display_name": "nabhaaa",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811533/meeting_intelligence/0ae01758/p6.jpg",
+      "joined_at": 1775811532.865867,
+      "transcripts": []
+    }
+  },
+  "transcripts": [
+    {
+      "person_id": "p1",
+      "text": "let's start with the Global Iodine",
+      "timestamp": "00:00:03",
+      "raw_timestamp": 3.585092782974243,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811532/meeting_intelligence/0ae01758/p1.jpg",
+      "created_at": 1775811533.168418
+    }
+  ],
+  "ended_at": 1775811536.585689
+}

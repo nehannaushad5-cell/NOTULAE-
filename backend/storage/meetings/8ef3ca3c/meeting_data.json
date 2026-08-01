@@ -1,0 +1,59 @@
+{
+  "meeting_id": "8ef3ca3c",
+  "title": "Meeting 8ef3ca3c",
+  "created_at": 1775743515.705321,
+  "status": "ended",
+  "speakers": {
+    "p1": {
+      "person_id": "p1",
+      "display_name": "p1",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775743580/meeting_intelligence/8ef3ca3c/p1.jpg",
+      "joined_at": 1775743517.8544278,
+      "transcripts": []
+    },
+    "p2": {
+      "person_id": "p2",
+      "display_name": "p2",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775743518/meeting_intelligence/8ef3ca3c/p2.jpg",
+      "joined_at": 1775743517.984393,
+      "transcripts": []
+    },
+    "p3": {
+      "person_id": "p3",
+      "display_name": "p3",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775743519/meeting_intelligence/8ef3ca3c/p3.jpg",
+      "joined_at": 1775743518.9452648,
+      "transcripts": []
+    },
+    "p6": {
+      "person_id": "p6",
+      "display_name": "p6",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775743526/meeting_intelligence/8ef3ca3c/p6.jpg",
+      "joined_at": 1775743526.241995,
+      "transcripts": []
+    },
+    "p7": {
+      "person_id": "p7",
+      "display_name": "p7",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775743530/meeting_intelligence/8ef3ca3c/p7.jpg",
+      "joined_at": 1775743527.238892,
+      "transcripts": []
+    },
+    "p8": {
+      "person_id": "p8",
+      "display_name": "p8",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775743540/meeting_intelligence/8ef3ca3c/p8.jpg",
+      "joined_at": 1775743532.299934,
+      "transcripts": []
+    },
+    "p13": {
+      "person_id": "p13",
+      "display_name": "p13",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775743540/meeting_intelligence/8ef3ca3c/p13.jpg",
+      "joined_at": 1775743537.1351418,
+      "transcripts": []
+    }
+  },
+  "transcripts": [],
+  "ended_at": 1775743587.495224
+}

@@ -1,0 +1,742 @@
+{
+  "meeting_id": "162288dc",
+  "title": "Meeting 162288dc",
+  "created_at": 1775745210.2901802,
+  "status": "ended",
+  "speakers": {
+    "p2": {
+      "person_id": "p2",
+      "display_name": "alenn",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745255/meeting_intelligence/162288dc/p2.jpg",
+      "joined_at": 1775745212.5190341,
+      "transcripts": []
+    },
+    "p1": {
+      "person_id": "p1",
+      "display_name": "Alena",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745253/meeting_intelligence/162288dc/p1.jpg",
+      "joined_at": 1775745212.661317,
+      "transcripts": [
+        {
+          "person_id": "p1",
+          "text": "have you both noticed how hurts it's",
+          "timestamp": "00:00:03",
+          "raw_timestamp": 3.60689115524292,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745216/meeting_intelligence/162288dc/p1.jpg",
+          "created_at": 1775745220.717931
+        },
+        {
+          "person_id": "p1",
+          "text": "is that really because of global warming or just",
+          "timestamp": "00:00:17",
+          "raw_timestamp": 17.598441123962402,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745233/meeting_intelligence/162288dc/p1.jpg",
+          "created_at": 1775745234.467859
+        },
+        {
+          "person_id": "p1",
+          "text": "just normal weather changes",
+          "timestamp": "00:00:21",
+          "raw_timestamp": 21.098690032958984,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745236/meeting_intelligence/162288dc/p1.jpg",
+          "created_at": 1775745237.8183491
+        },
+        {
+          "person_id": "p1",
+          "text": "it's mostly global warming",
+          "timestamp": "00:00:24",
+          "raw_timestamp": 24.612174034118652,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745239/meeting_intelligence/162288dc/p1.jpg",
+          "created_at": 1775745241.35801
+        },
+        {
+          "person_id": "p1",
+          "text": "the earth's average temperature is rising because",
+          "timestamp": "00:00:28",
+          "raw_timestamp": 28.098124027252197,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745243/meeting_intelligence/162288dc/p1.jpg",
+          "created_at": 1775745245.2013671
+        },
+        {
+          "person_id": "p1",
+          "text": "because of greenhouse gases like carbon dioxide",
+          "timestamp": "00:00:31",
+          "raw_timestamp": 31.59867024421692,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745247/meeting_intelligence/162288dc/p1.jpg",
+          "created_at": 1775745248.581675
+        },
+        {
+          "person_id": "p1",
+          "text": "human activities like burning fossil fuels and",
+          "timestamp": "00:00:35",
+          "raw_timestamp": 35.100478172302246,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745250/meeting_intelligence/162288dc/p1.jpg",
+          "created_at": 1775745251.980395
+        },
+        {
+          "person_id": "p1",
+          "text": "deforestation are the main course",
+          "timestamp": "00:00:38",
+          "raw_timestamp": 38.59853792190552,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745252/meeting_intelligence/162288dc/p1.jpg",
+          "created_at": 1775745255.4521961
+        }
+      ]
+    },
+    "p3": {
+      "person_id": "p3",
+      "display_name": "amall",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745255/meeting_intelligence/162288dc/p3.jpg",
+      "joined_at": 1775745212.809022,
+      "transcripts": []
+    },
+    "p4": {
+      "person_id": "p4",
+      "display_name": "Alena",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745223/meeting_intelligence/162288dc/p4.jpg",
+      "joined_at": 1775745217.665954,
+      "transcripts": [
+        {
+          "person_id": "p4",
+          "text": "it's been in lately summers feel was every year",
+          "timestamp": "00:00:07",
+          "raw_timestamp": 7.098185300827026,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745221/meeting_intelligence/162288dc/p4.jpg",
+          "created_at": 1775745223.9796932
+        }
+      ]
+    },
+    "p5": {
+      "person_id": "p5",
+      "display_name": "Alena",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745277/meeting_intelligence/162288dc/p5.jpg",
+      "joined_at": 1775745254.83808,
+      "transcripts": []
+    },
+    "p7": {
+      "person_id": "p7",
+      "display_name": "alenn",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745349/meeting_intelligence/162288dc/p7.jpg",
+      "joined_at": 1775745256.7022238,
+      "transcripts": [
+        {
+          "person_id": "p7",
+          "text": "lot of things melting ice caps rising sea levels loss of",
+          "timestamp": "00:01:38",
+          "raw_timestamp": 98.09954929351807,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745309/meeting_intelligence/162288dc/p7.jpg",
+          "created_at": 1775745315.660545
+        },
+        {
+          "person_id": "p7",
+          "text": "already seeing this effects",
+          "timestamp": "00:01:52",
+          "raw_timestamp": 112.09835815429688,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745327/meeting_intelligence/162288dc/p7.jpg",
+          "created_at": 1775745328.929091
+        },
+        {
+          "person_id": "p7",
+          "text": "yes scientist",
+          "timestamp": "00:01:55",
+          "raw_timestamp": 115.59877395629883,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745330/meeting_intelligence/162288dc/p7.jpg",
+          "created_at": 1775745332.6492732
+        },
+        {
+          "person_id": "p7",
+          "text": "so what can we do about it it feels like such",
+          "timestamp": "00:02:09",
+          "raw_timestamp": 129.59844613075256,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745343/meeting_intelligence/162288dc/p7.jpg",
+          "created_at": 1775745346.694238
+        },
+        {
+          "person_id": "p7",
+          "text": "such a huge problem",
+          "timestamp": "00:02:13",
+          "raw_timestamp": 133.10078811645508,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745346/meeting_intelligence/162288dc/p7.jpg",
+          "created_at": 1775745349.704648
+        }
+      ]
+    },
+    "p6": {
+      "person_id": "p6",
+      "display_name": "alenn",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745307/meeting_intelligence/162288dc/p6.jpg",
+      "joined_at": 1775745256.8067808,
+      "transcripts": [
+        {
+          "person_id": "p6",
+          "text": "exactly and it's not just about heat it's causing",
+          "timestamp": "00:00:45",
+          "raw_timestamp": 45.59889006614685,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745262/meeting_intelligence/162288dc/p6.jpg",
+          "created_at": 1775745262.6792388
+        },
+        {
+          "person_id": "p6",
+          "text": "unpredictable weather floods droughts and even stronger",
+          "timestamp": "00:00:49",
+          "raw_timestamp": 49.09851002693176,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745263/meeting_intelligence/162288dc/p6.jpg",
+          "created_at": 1775745266.139797
+        },
+        {
+          "person_id": "p6",
+          "text": "storms",
+          "timestamp": "00:00:52",
+          "raw_timestamp": 52.598594188690186,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745265/meeting_intelligence/162288dc/p6.jpg",
+          "created_at": 1775745269.4034429
+        },
+        {
+          "person_id": "p6",
+          "text": "that sounds serious but how does",
+          "timestamp": "00:00:59",
+          "raw_timestamp": 59.5980589389801,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745275/meeting_intelligence/162288dc/p6.jpg",
+          "created_at": 1775745276.9181252
+        },
+        {
+          "person_id": "p6",
+          "text": "does something like using fuel affect the entire planet",
+          "timestamp": "00:01:03",
+          "raw_timestamp": 63.09856820106506,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745277/meeting_intelligence/162288dc/p6.jpg",
+          "created_at": 1775745279.869149
+        },
+        {
+          "person_id": "p6",
+          "text": "make sense so what happens if this keep going",
+          "timestamp": "00:01:31",
+          "raw_timestamp": 91.09823632240295,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745304/meeting_intelligence/162288dc/p6.jpg",
+          "created_at": 1775745307.962323
+        },
+        {
+          "person_id": "p6",
+          "text": "going a lot",
+          "timestamp": "00:01:34",
+          "raw_timestamp": 94.59835529327393,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745307/meeting_intelligence/162288dc/p6.jpg",
+          "created_at": 1775745311.30509
+        }
+      ]
+    },
+    "p8": {
+      "person_id": "p8",
+      "display_name": "amall",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745276/meeting_intelligence/162288dc/p8.jpg",
+      "joined_at": 1775745267.842134,
+      "transcripts": []
+    },
+    "p9": {
+      "person_id": "p9",
+      "display_name": "amall",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745330/meeting_intelligence/162288dc/p9.jpg",
+      "joined_at": 1775745275.032379,
+      "transcripts": [
+        {
+          "person_id": "p9",
+          "text": "wildlife and even food shortages",
+          "timestamp": "00:01:41",
+          "raw_timestamp": 101.59837412834167,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745316/meeting_intelligence/162288dc/p9.jpg",
+          "created_at": 1775745318.429322
+        },
+        {
+          "person_id": "p9",
+          "text": "some places might become too hot to live in",
+          "timestamp": "00:01:45",
+          "raw_timestamp": 105.098473072052,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745322/meeting_intelligence/162288dc/p9.jpg",
+          "created_at": 1775745323.1908832
+        },
+        {
+          "person_id": "p9",
+          "text": "that's scary are we ready",
+          "timestamp": "00:01:48",
+          "raw_timestamp": 108.59841728210449,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745322/meeting_intelligence/162288dc/p9.jpg",
+          "created_at": 1775745325.328373
+        }
+      ]
+    },
+    "p10": {
+      "person_id": "p10",
+      "display_name": "p10",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745281/meeting_intelligence/162288dc/p10.jpg",
+      "joined_at": 1775745280.058437,
+      "transcripts": []
+    },
+    "p11": {
+      "person_id": "p11",
+      "display_name": "Alena",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745294/meeting_intelligence/162288dc/p11.jpg",
+      "joined_at": 1775745284.762731,
+      "transcripts": [
+        {
+          "person_id": "p11",
+          "text": "when we burn cold oil",
+          "timestamp": "00:01:10",
+          "raw_timestamp": 70.09857416152954,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745286/meeting_intelligence/162288dc/p11.jpg",
+          "created_at": 1775745286.8590431
+        },
+        {
+          "person_id": "p11",
+          "text": "aur gas it releases gases that trap heat in the",
+          "timestamp": "00:01:13",
+          "raw_timestamp": 73.59827709197998,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745288/meeting_intelligence/162288dc/p11.jpg",
+          "created_at": 1775745290.585054
+        },
+        {
+          "person_id": "p11",
+          "text": "the atmosphere think of it like wrapping the earth in the blan",
+          "timestamp": "00:01:17",
+          "raw_timestamp": 77.09872317314148,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745290/meeting_intelligence/162288dc/p11.jpg",
+          "created_at": 1775745294.061461
+        },
+        {
+          "person_id": "p11",
+          "text": "blanket that keeps getting thicker",
+          "timestamp": "00:01:20",
+          "raw_timestamp": 80.5987503528595,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745294/meeting_intelligence/162288dc/p11.jpg",
+          "created_at": 1775745297.531002
+        }
+      ]
+    },
+    "p12": {
+      "person_id": "p12",
+      "display_name": "Alena",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745306/meeting_intelligence/162288dc/p12.jpg",
+      "joined_at": 1775745298.498349,
+      "transcripts": [
+        {
+          "person_id": "p12",
+          "text": "oh that",
+          "timestamp": "00:01:27",
+          "raw_timestamp": 87.5983259677887,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745300/meeting_intelligence/162288dc/p12.jpg",
+          "created_at": 1775745304.2918952
+        }
+      ]
+    },
+    "p13": {
+      "person_id": "p13",
+      "display_name": "Alena",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745321/meeting_intelligence/162288dc/p13.jpg",
+      "joined_at": 1775745310.437876,
+      "transcripts": []
+    },
+    "p14": {
+      "person_id": "p14",
+      "display_name": "alenn",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745361/meeting_intelligence/162288dc/p14.jpg",
+      "joined_at": 1775745314.586051,
+      "transcripts": []
+    },
+    "p15": {
+      "person_id": "p15",
+      "display_name": "Alena",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745338/meeting_intelligence/162288dc/p15.jpg",
+      "joined_at": 1775745326.053175,
+      "transcripts": [
+        {
+          "person_id": "p15",
+          "text": "have recorded rising temperatures shrinking glaciers and",
+          "timestamp": "00:01:59",
+          "raw_timestamp": 119.09871101379395,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745330/meeting_intelligence/162288dc/p15.jpg",
+          "created_at": 1775745335.9967208
+        },
+        {
+          "person_id": "p15",
+          "text": "and more extreme weather events across the world",
+          "timestamp": "00:02:02",
+          "raw_timestamp": 122.59828209877014,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745338/meeting_intelligence/162288dc/p15.jpg",
+          "created_at": 1775745339.54946
+        }
+      ]
+    },
+    "p16": {
+      "person_id": "p16",
+      "display_name": "amall",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745360/meeting_intelligence/162288dc/p16.jpg",
+      "joined_at": 1775745336.3073752,
+      "transcripts": [
+        {
+          "person_id": "p16",
+          "text": "it is huge but small action",
+          "timestamp": "00:02:16",
+          "raw_timestamp": 136.5987410545349,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745349/meeting_intelligence/162288dc/p16.jpg",
+          "created_at": 1775745354.097069
+        },
+        {
+          "person_id": "p16",
+          "text": "we can save electricity use public transport",
+          "timestamp": "00:02:20",
+          "raw_timestamp": 140.72537326812744,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745354/meeting_intelligence/162288dc/p16.jpg",
+          "created_at": 1775745357.426581
+        }
+      ]
+    },
+    "p17": {
+      "person_id": "p17",
+      "display_name": "Alena",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745360/meeting_intelligence/162288dc/p17.jpg",
+      "joined_at": 1775745343.620723,
+      "transcripts": []
+    }
+  },
+  "transcripts": [
+    {
+      "person_id": "p3",
+      "text": "wish",
+      "timestamp": "00:00:21",
+      "raw_timestamp": 21.288369274139406,
+      "confidence": 0.1,
+      "face_url": "/api/meeting/162288dc/faces/p3.jpg",
+      "created_at": 1775745212.443914
+    },
+    {
+      "person_id": "p1",
+      "text": "have you both noticed how hurts it's",
+      "timestamp": "00:00:03",
+      "raw_timestamp": 3.60689115524292,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745216/meeting_intelligence/162288dc/p1.jpg",
+      "created_at": 1775745220.717931
+    },
+    {
+      "person_id": "p4",
+      "text": "it's been in lately summers feel was every year",
+      "timestamp": "00:00:07",
+      "raw_timestamp": 7.098185300827026,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745221/meeting_intelligence/162288dc/p4.jpg",
+      "created_at": 1775745223.9796932
+    },
+    {
+      "person_id": "p1",
+      "text": "is that really because of global warming or just",
+      "timestamp": "00:00:17",
+      "raw_timestamp": 17.598441123962402,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745233/meeting_intelligence/162288dc/p1.jpg",
+      "created_at": 1775745234.467859
+    },
+    {
+      "person_id": "p1",
+      "text": "just normal weather changes",
+      "timestamp": "00:00:21",
+      "raw_timestamp": 21.098690032958984,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745236/meeting_intelligence/162288dc/p1.jpg",
+      "created_at": 1775745237.8183491
+    },
+    {
+      "person_id": "p1",
+      "text": "it's mostly global warming",
+      "timestamp": "00:00:24",
+      "raw_timestamp": 24.612174034118652,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745239/meeting_intelligence/162288dc/p1.jpg",
+      "created_at": 1775745241.35801
+    },
+    {
+      "person_id": "p1",
+      "text": "the earth's average temperature is rising because",
+      "timestamp": "00:00:28",
+      "raw_timestamp": 28.098124027252197,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745243/meeting_intelligence/162288dc/p1.jpg",
+      "created_at": 1775745245.2013671
+    },
+    {
+      "person_id": "p1",
+      "text": "because of greenhouse gases like carbon dioxide",
+      "timestamp": "00:00:31",
+      "raw_timestamp": 31.59867024421692,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745247/meeting_intelligence/162288dc/p1.jpg",
+      "created_at": 1775745248.581675
+    },
+    {
+      "person_id": "p1",
+      "text": "human activities like burning fossil fuels and",
+      "timestamp": "00:00:35",
+      "raw_timestamp": 35.100478172302246,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745250/meeting_intelligence/162288dc/p1.jpg",
+      "created_at": 1775745251.980395
+    },
+    {
+      "person_id": "p1",
+      "text": "deforestation are the main course",
+      "timestamp": "00:00:38",
+      "raw_timestamp": 38.59853792190552,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745252/meeting_intelligence/162288dc/p1.jpg",
+      "created_at": 1775745255.4521961
+    },
+    {
+      "person_id": "p6",
+      "text": "exactly and it's not just about heat it's causing",
+      "timestamp": "00:00:45",
+      "raw_timestamp": 45.59889006614685,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745262/meeting_intelligence/162288dc/p6.jpg",
+      "created_at": 1775745262.6792388
+    },
+    {
+      "person_id": "p6",
+      "text": "unpredictable weather floods droughts and even stronger",
+      "timestamp": "00:00:49",
+      "raw_timestamp": 49.09851002693176,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745263/meeting_intelligence/162288dc/p6.jpg",
+      "created_at": 1775745266.139797
+    },
+    {
+      "person_id": "p6",
+      "text": "storms",
+      "timestamp": "00:00:52",
+      "raw_timestamp": 52.598594188690186,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745265/meeting_intelligence/162288dc/p6.jpg",
+      "created_at": 1775745269.4034429
+    },
+    {
+      "person_id": "p6",
+      "text": "that sounds serious but how does",
+      "timestamp": "00:00:59",
+      "raw_timestamp": 59.5980589389801,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745275/meeting_intelligence/162288dc/p6.jpg",
+      "created_at": 1775745276.9181252
+    },
+    {
+      "person_id": "p6",
+      "text": "does something like using fuel affect the entire planet",
+      "timestamp": "00:01:03",
+      "raw_timestamp": 63.09856820106506,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745277/meeting_intelligence/162288dc/p6.jpg",
+      "created_at": 1775745279.869149
+    },
+    {
+      "person_id": "p11",
+      "text": "when we burn cold oil",
+      "timestamp": "00:01:10",
+      "raw_timestamp": 70.09857416152954,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745286/meeting_intelligence/162288dc/p11.jpg",
+      "created_at": 1775745286.8590431
+    },
+    {
+      "person_id": "p11",
+      "text": "aur gas it releases gases that trap heat in the",
+      "timestamp": "00:01:13",
+      "raw_timestamp": 73.59827709197998,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745288/meeting_intelligence/162288dc/p11.jpg",
+      "created_at": 1775745290.585054
+    },
+    {
+      "person_id": "p11",
+      "text": "the atmosphere think of it like wrapping the earth in the blan",
+      "timestamp": "00:01:17",
+      "raw_timestamp": 77.09872317314148,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745290/meeting_intelligence/162288dc/p11.jpg",
+      "created_at": 1775745294.061461
+    },
+    {
+      "person_id": "p11",
+      "text": "blanket that keeps getting thicker",
+      "timestamp": "00:01:20",
+      "raw_timestamp": 80.5987503528595,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745294/meeting_intelligence/162288dc/p11.jpg",
+      "created_at": 1775745297.531002
+    },
+    {
+      "person_id": "p12",
+      "text": "oh that",
+      "timestamp": "00:01:27",
+      "raw_timestamp": 87.5983259677887,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745300/meeting_intelligence/162288dc/p12.jpg",
+      "created_at": 1775745304.2918952
+    },
+    {
+      "person_id": "p6",
+      "text": "make sense so what happens if this keep going",
+      "timestamp": "00:01:31",
+      "raw_timestamp": 91.09823632240295,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745304/meeting_intelligence/162288dc/p6.jpg",
+      "created_at": 1775745307.962323
+    },
+    {
+      "person_id": "p6",
+      "text": "going a lot",
+      "timestamp": "00:01:34",
+      "raw_timestamp": 94.59835529327393,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745307/meeting_intelligence/162288dc/p6.jpg",
+      "created_at": 1775745311.30509
+    },
+    {
+      "person_id": "p7",
+      "text": "lot of things melting ice caps rising sea levels loss of",
+      "timestamp": "00:01:38",
+      "raw_timestamp": 98.09954929351807,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745309/meeting_intelligence/162288dc/p7.jpg",
+      "created_at": 1775745315.660545
+    },
+    {
+      "person_id": "p9",
+      "text": "wildlife and even food shortages",
+      "timestamp": "00:01:41",
+      "raw_timestamp": 101.59837412834167,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745316/meeting_intelligence/162288dc/p9.jpg",
+      "created_at": 1775745318.429322
+    },
+    {
+      "person_id": "p9",
+      "text": "some places might become too hot to live in",
+      "timestamp": "00:01:45",
+      "raw_timestamp": 105.098473072052,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745322/meeting_intelligence/162288dc/p9.jpg",
+      "created_at": 1775745323.1908832
+    },
+    {
+      "person_id": "p9",
+      "text": "that's scary are we ready",
+      "timestamp": "00:01:48",
+      "raw_timestamp": 108.59841728210449,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745322/meeting_intelligence/162288dc/p9.jpg",
+      "created_at": 1775745325.328373
+    },
+    {
+      "person_id": "p7",
+      "text": "already seeing this effects",
+      "timestamp": "00:01:52",
+      "raw_timestamp": 112.09835815429688,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745327/meeting_intelligence/162288dc/p7.jpg",
+      "created_at": 1775745328.929091
+    },
+    {
+      "person_id": "p7",
+      "text": "yes scientist",
+      "timestamp": "00:01:55",
+      "raw_timestamp": 115.59877395629883,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745330/meeting_intelligence/162288dc/p7.jpg",
+      "created_at": 1775745332.6492732
+    },
+    {
+      "person_id": "p15",
+      "text": "have recorded rising temperatures shrinking glaciers and",
+      "timestamp": "00:01:59",
+      "raw_timestamp": 119.09871101379395,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745330/meeting_intelligence/162288dc/p15.jpg",
+      "created_at": 1775745335.9967208
+    },
+    {
+      "person_id": "p15",
+      "text": "and more extreme weather events across the world",
+      "timestamp": "00:02:02",
+      "raw_timestamp": 122.59828209877014,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745338/meeting_intelligence/162288dc/p15.jpg",
+      "created_at": 1775745339.54946
+    },
+    {
+      "person_id": "p7",
+      "text": "so what can we do about it it feels like such",
+      "timestamp": "00:02:09",
+      "raw_timestamp": 129.59844613075256,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745343/meeting_intelligence/162288dc/p7.jpg",
+      "created_at": 1775745346.694238
+    },
+    {
+      "person_id": "p7",
+      "text": "such a huge problem",
+      "timestamp": "00:02:13",
+      "raw_timestamp": 133.10078811645508,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745346/meeting_intelligence/162288dc/p7.jpg",
+      "created_at": 1775745349.704648
+    },
+    {
+      "person_id": "p16",
+      "text": "it is huge but small action",
+      "timestamp": "00:02:16",
+      "raw_timestamp": 136.5987410545349,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745349/meeting_intelligence/162288dc/p16.jpg",
+      "created_at": 1775745354.097069
+    },
+    {
+      "person_id": "p16",
+      "text": "we can save electricity use public transport",
+      "timestamp": "00:02:20",
+      "raw_timestamp": 140.72537326812744,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745354/meeting_intelligence/162288dc/p16.jpg",
+      "created_at": 1775745357.426581
+    }
+  ],
+  "ended_at": 1775745364.1186292
+}

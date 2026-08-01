@@ -1,0 +1,53 @@
+{
+  "meeting_id": "0a618386",
+  "title": "Meeting 0a618386",
+  "created_at": 1774703211.6833646,
+  "status": "ended",
+  "speakers": {
+    "p1": {
+      "person_id": "p1",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774703258/meeting_intelligence/0a618386/p1.jpg",
+      "joined_at": 1774703260.0662196,
+      "transcripts": []
+    }
+  },
+  "transcripts": [
+    {
+      "person_id": "p1",
+      "text": "hello how are you",
+      "timestamp": "00:00:07",
+      "raw_timestamp": 7.1312339305877686,
+      "confidence": 0.2,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774703232/meeting_intelligence/0a618386/p1.jpg",
+      "created_at": 1774703234.306368
+    },
+    {
+      "person_id": "p1",
+      "text": "my name is",
+      "timestamp": "00:00:10",
+      "raw_timestamp": 10.635399341583252,
+      "confidence": 0.34,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774703232/meeting_intelligence/0a618386/p1.jpg",
+      "created_at": 1774703237.8760123
+    },
+    {
+      "person_id": "p1",
+      "text": "for testing",
+      "timestamp": "00:00:16",
+      "raw_timestamp": 16.044132232666016,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774703237/meeting_intelligence/0a618386/p1.jpg",
+      "created_at": 1774703243.5798323
+    },
+    {
+      "person_id": "p1",
+      "text": "purpose of alliance project",
+      "timestamp": "00:00:19",
+      "raw_timestamp": 19.542909383773804,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774703243/meeting_intelligence/0a618386/p1.jpg",
+      "created_at": 1774703246.8219955
+    }
+  ],
+  "ended_at": 1774703261.767858
+}

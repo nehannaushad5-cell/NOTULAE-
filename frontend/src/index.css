@@ -1,0 +1,160 @@
+/* ─── NOTULAE Design System ──────────────────────────────────── */
+
+:root {
+  /* Colors - Light Workspace Theme */
+  --bg-primary: #f3f5f9;      /* Main background */
+  --bg-secondary: #ffffff;    /* Sidebar/Cards */
+  --bg-card: #ffffff;
+  --bg-card-hover: #fafbfc;
+  --bg-glass: rgba(255, 255, 255, 0.85);
+  --bg-glass-strong: rgba(255, 255, 255, 0.95);
+
+  --text-primary: #1e293b;    /* Slate 800 */
+  --text-secondary: #64748b;  /* Slate 500 */
+  --text-muted: #94a3b8;      /* Slate 400 */
+
+  --accent-primary: #2d66f6;  /* Electric Blue */
+  --accent-primary-hover: #1b4fd8;
+  --accent-secondary: #00cec9;
+  --accent-red: #ef4444;      /* Red 500 */
+  --accent-green: #22c55e;    /* Green 500 */
+  --accent-yellow: #f59e0b;   /* Amber 500 */
+  --accent-orange: #f97316;
+
+  --border-color: rgba(0, 0, 0, 0.08);
+  --border-focus: rgba(45, 102, 246, 0.3);
+
+  --gradient-primary: linear-gradient(135deg, #2d66f6 0%, #0ea5e9 100%);
+  --gradient-soft: linear-gradient(180deg, #ffffff 0%, #f3f5f9 100%);
+
+  /* Typography */
+  --font-main: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+
+  /* Sizing */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+
+  /* Shadows - Soft and Airy */
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.04);
+  --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 10px 40px rgba(0, 0, 0, 0.1);
+  --shadow-speaking: 0 0 0 4px rgba(34, 197, 94, 0.2), 0 0 20px rgba(34, 197, 94, 0.1);
+
+  /* Transitions */
+  --transition-fast: 0.15s ease;
+  --transition-normal: 0.3s ease;
+  --transition-slow: 0.5s ease;
+}
+
+/* ─── Reset & Globals ─────────────────────────────────────────── */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-main);
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  line-height: 1.6;
+  min-height: 100vh;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* ─── Background Ambient ─────────────────────────────────────── */
+
+body::before {
+  content: '';
+  position: fixed;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle at 20% 20%, rgba(108, 92, 231, 0.06) 0%, transparent 40%),
+              radial-gradient(circle at 80% 80%, rgba(0, 206, 201, 0.04) 0%, transparent 40%),
+              radial-gradient(circle at 50% 50%, rgba(108, 92, 231, 0.02) 0%, transparent 60%);
+  z-index: -1;
+  animation: ambientShift 20s ease-in-out infinite alternate;
+}
+
+@keyframes ambientShift {
+  0% { transform: translate(0, 0) scale(1); }
+  50% { transform: translate(-2%, -1%) scale(1.02); }
+  100% { transform: translate(1%, 2%) scale(1); }
+}
+
+/* ─── Scrollbar ───────────────────────────────────────────────── */
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+/* ─── Utility Animations ──────────────────────────────────────── */
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideInRight {
+  from { opacity: 0; transform: translateX(20px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+@keyframes speakingPulse {
+  0% { box-shadow: 0 0 0 0 rgba(81, 207, 102, 0.5); }
+  70% { box-shadow: 0 0 0 12px rgba(81, 207, 102, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(81, 207, 102, 0); }
+}
+
+@keyframes typewriter {
+  from { width: 0; }
+  to { width: 100%; }
+}
+
+@keyframes dotPulse {
+  0%, 80%, 100% { opacity: 0; transform: scale(0.6); }
+  40% { opacity: 1; transform: scale(1); }
+}
+
+.fade-in {
+  animation: fadeIn 0.4s ease forwards;
+}
+
+.slide-in-right {
+  animation: slideInRight 0.4s ease forwards;
+}

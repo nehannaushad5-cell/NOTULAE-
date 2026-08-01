@@ -1,0 +1,53 @@
+{
+  "meeting_id": "57c081fd",
+  "title": "Meeting 57c081fd",
+  "created_at": 1777010423.164043,
+  "status": "ended",
+  "speakers": {
+    "p2": {
+      "person_id": "p2",
+      "display_name": "nehann",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010430/meeting_intelligence/57c081fd/p2.jpg",
+      "joined_at": 1777010425.317111,
+      "transcripts": []
+    },
+    "p1": {
+      "person_id": "p1",
+      "display_name": "Naveen",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010430/meeting_intelligence/57c081fd/p1.jpg",
+      "joined_at": 1777010425.426676,
+      "transcripts": [
+        {
+          "person_id": "p1",
+          "text": "so moving on to the next topic we can",
+          "timestamp": "00:00:00",
+          "raw_timestamp": 0.08347415924072266,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010428/meeting_intelligence/57c081fd/p1.jpg",
+          "created_at": 1777010429.636136
+        }
+      ]
+    }
+  },
+  "transcripts": [
+    {
+      "person_id": "unknown",
+      "text": "അമേരിക്കൻ പ്രസിഡൻറ്",
+      "timestamp": "00:00:24",
+      "raw_timestamp": 24.800056171417236,
+      "confidence": 0,
+      "face_url": "",
+      "created_at": 1777010424.724937
+    },
+    {
+      "person_id": "p1",
+      "text": "so moving on to the next topic we can",
+      "timestamp": "00:00:00",
+      "raw_timestamp": 0.08347415924072266,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010428/meeting_intelligence/57c081fd/p1.jpg",
+      "created_at": 1777010429.636136
+    }
+  ],
+  "ended_at": 1777010433.192378
+}

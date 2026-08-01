@@ -1,0 +1,67 @@
+{
+  "meeting_id": "0dce6a91",
+  "title": "Meeting 0dce6a91",
+  "created_at": 1775810898.398701,
+  "status": "ended",
+  "speakers": {
+    "p1": {
+      "person_id": "p1",
+      "display_name": "alenn",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775810902/meeting_intelligence/0dce6a91/p1.jpg",
+      "joined_at": 1775810901.720314,
+      "transcripts": []
+    },
+    "p2": {
+      "person_id": "p2",
+      "display_name": "p2",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775810902/meeting_intelligence/0dce6a91/p2.jpg",
+      "joined_at": 1775810901.82947,
+      "transcripts": []
+    },
+    "p4": {
+      "person_id": "p4",
+      "display_name": "nehann",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775810905/meeting_intelligence/0dce6a91/p4.jpg",
+      "joined_at": 1775810903.134929,
+      "transcripts": [
+        {
+          "person_id": "p4",
+          "text": "കൊടുങ്ങല്ലൂര്",
+          "timestamp": "00:00:00",
+          "raw_timestamp": 0.1314098834991455,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775810904/meeting_intelligence/0dce6a91/p4.jpg",
+          "created_at": 1775810905.9816651
+        }
+      ]
+    },
+    "p3": {
+      "person_id": "p3",
+      "display_name": "alenn",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775810905/meeting_intelligence/0dce6a91/p3.jpg",
+      "joined_at": 1775810903.227968,
+      "transcripts": []
+    }
+  },
+  "transcripts": [
+    {
+      "person_id": "unknown",
+      "text": "കൊടുങ്ങല്ലൂർ",
+      "timestamp": "00:00:14",
+      "raw_timestamp": 14.323706150054932,
+      "confidence": 0,
+      "face_url": "",
+      "created_at": 1775810901.038122
+    },
+    {
+      "person_id": "p4",
+      "text": "കൊടുങ്ങല്ലൂര്",
+      "timestamp": "00:00:00",
+      "raw_timestamp": 0.1314098834991455,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775810904/meeting_intelligence/0dce6a91/p4.jpg",
+      "created_at": 1775810905.9816651
+    }
+  ],
+  "ended_at": 1775810913.325303
+}

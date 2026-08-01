@@ -1,0 +1,76 @@
+{
+  "meeting_id": "c62a9630",
+  "title": "Meeting c62a9630",
+  "created_at": 1775745150.238219,
+  "status": "ended",
+  "speakers": {
+    "p3": {
+      "person_id": "p3",
+      "display_name": "Alena",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745168/meeting_intelligence/c62a9630/p3.jpg",
+      "joined_at": 1775745152.502528,
+      "transcripts": []
+    },
+    "p2": {
+      "person_id": "p2",
+      "display_name": "amall",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745169/meeting_intelligence/c62a9630/p2.jpg",
+      "joined_at": 1775745152.6354308,
+      "transcripts": []
+    },
+    "p1": {
+      "person_id": "p1",
+      "display_name": "alenn",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745169/meeting_intelligence/c62a9630/p1.jpg",
+      "joined_at": 1775745152.780545,
+      "transcripts": []
+    },
+    "p4": {
+      "person_id": "p4",
+      "display_name": "Alena",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745160/meeting_intelligence/c62a9630/p4.jpg",
+      "joined_at": 1775745156.0292149,
+      "transcripts": [
+        {
+          "person_id": "p4",
+          "text": "have you both noticed how hard it's been",
+          "timestamp": "00:00:03",
+          "raw_timestamp": 3.6284210681915283,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745159/meeting_intelligence/c62a9630/p4.jpg",
+          "created_at": 1775745161.0162098
+        },
+        {
+          "person_id": "p4",
+          "text": "every year",
+          "timestamp": "00:00:07",
+          "raw_timestamp": 7.1279380321502686,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745160/meeting_intelligence/c62a9630/p4.jpg",
+          "created_at": 1775745164.255741
+        }
+      ]
+    }
+  },
+  "transcripts": [
+    {
+      "person_id": "p4",
+      "text": "have you both noticed how hard it's been",
+      "timestamp": "00:00:03",
+      "raw_timestamp": 3.6284210681915283,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745159/meeting_intelligence/c62a9630/p4.jpg",
+      "created_at": 1775745161.0162098
+    },
+    {
+      "person_id": "p4",
+      "text": "every year",
+      "timestamp": "00:00:07",
+      "raw_timestamp": 7.1279380321502686,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775745160/meeting_intelligence/c62a9630/p4.jpg",
+      "created_at": 1775745164.255741
+    }
+  ],
+  "ended_at": 1775745173.2783759
+}

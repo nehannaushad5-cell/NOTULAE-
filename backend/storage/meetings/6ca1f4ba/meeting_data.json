@@ -1,0 +1,142 @@
+{
+  "meeting_id": "6ca1f4ba",
+  "title": "Meeting 6ca1f4ba",
+  "created_at": 1778131273.2912178,
+  "status": "ended",
+  "speakers": {
+    "p3": {
+      "person_id": "p3",
+      "display_name": "nehann",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778131326/meeting_intelligence/6ca1f4ba/p3.jpg",
+      "joined_at": 1778131295.583709,
+      "transcripts": [
+        {
+          "person_id": "p3",
+          "text": "Hyderabad",
+          "timestamp": "00:00:14",
+          "raw_timestamp": 14.242305994033813,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778131312/meeting_intelligence/6ca1f4ba/p3.jpg",
+          "created_at": 1778131313.711599
+        },
+        {
+          "person_id": "p3",
+          "text": "BTS in another time",
+          "timestamp": "00:00:21",
+          "raw_timestamp": 21.2425639629364,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778131320/meeting_intelligence/6ca1f4ba/p3.jpg",
+          "created_at": 1778131320.973336
+        }
+      ]
+    },
+    "p2": {
+      "person_id": "p2",
+      "display_name": "alenn",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778131307/meeting_intelligence/6ca1f4ba/p2.jpg",
+      "joined_at": 1778131295.713728,
+      "transcripts": [
+        {
+          "person_id": "p2",
+          "text": "weekly single",
+          "timestamp": "00:00:07",
+          "raw_timestamp": 7.2441489696502686,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778131306/meeting_intelligence/6ca1f4ba/p2.jpg",
+          "created_at": 1778131306.644289
+        }
+      ]
+    },
+    "p1": {
+      "person_id": "p1",
+      "display_name": "nabhaaa",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778131298/meeting_intelligence/6ca1f4ba/p1.jpg",
+      "joined_at": 1778131295.871084,
+      "transcripts": [
+        {
+          "person_id": "p1",
+          "text": "recipe single",
+          "timestamp": "00:00:00",
+          "raw_timestamp": 0.24305105209350586,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778131298/meeting_intelligence/6ca1f4ba/p1.jpg",
+          "created_at": 1778131300.481857
+        }
+      ]
+    },
+    "p4": {
+      "person_id": "p4",
+      "display_name": "nabhaaa",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778131306/meeting_intelligence/6ca1f4ba/p4.jpg",
+      "joined_at": 1778131298.7269812,
+      "transcripts": []
+    },
+    "p5": {
+      "person_id": "p5",
+      "display_name": "alenn",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778131322/meeting_intelligence/6ca1f4ba/p5.jpg",
+      "joined_at": 1778131307.908201,
+      "transcripts": []
+    },
+    "p6": {
+      "person_id": "p6",
+      "display_name": "nabhaaa",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778131318/meeting_intelligence/6ca1f4ba/p6.jpg",
+      "joined_at": 1778131317.087915,
+      "transcripts": []
+    },
+    "p8": {
+      "person_id": "p8",
+      "display_name": "nabhaaa",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778131327/meeting_intelligence/6ca1f4ba/p8.jpg",
+      "joined_at": 1778131324.132409,
+      "transcripts": []
+    },
+    "p7": {
+      "person_id": "p7",
+      "display_name": "alenn",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778131327/meeting_intelligence/6ca1f4ba/p7.jpg",
+      "joined_at": 1778131324.20868,
+      "transcripts": []
+    }
+  },
+  "transcripts": [
+    {
+      "person_id": "p1",
+      "text": "recipe single",
+      "timestamp": "00:00:00",
+      "raw_timestamp": 0.24305105209350586,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778131298/meeting_intelligence/6ca1f4ba/p1.jpg",
+      "created_at": 1778131300.481857
+    },
+    {
+      "person_id": "p2",
+      "text": "weekly single",
+      "timestamp": "00:00:07",
+      "raw_timestamp": 7.2441489696502686,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778131306/meeting_intelligence/6ca1f4ba/p2.jpg",
+      "created_at": 1778131306.644289
+    },
+    {
+      "person_id": "p3",
+      "text": "Hyderabad",
+      "timestamp": "00:00:14",
+      "raw_timestamp": 14.242305994033813,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778131312/meeting_intelligence/6ca1f4ba/p3.jpg",
+      "created_at": 1778131313.711599
+    },
+    {
+      "person_id": "p3",
+      "text": "BTS in another time",
+      "timestamp": "00:00:21",
+      "raw_timestamp": 21.2425639629364,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778131320/meeting_intelligence/6ca1f4ba/p3.jpg",
+      "created_at": 1778131320.973336
+    }
+  ],
+  "ended_at": 1778131330.078655
+}

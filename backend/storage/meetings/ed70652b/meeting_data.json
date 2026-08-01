@@ -1,0 +1,24 @@
+{
+  "meeting_id": "ed70652b",
+  "title": "Meeting ed70652b",
+  "created_at": 1775804685.329761,
+  "status": "ended",
+  "speakers": {
+    "p3": {
+      "person_id": "p3",
+      "display_name": "p3",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775804733/meeting_intelligence/ed70652b/p3.jpg",
+      "joined_at": 1775804732.569726,
+      "transcripts": []
+    },
+    "p2": {
+      "person_id": "p2",
+      "display_name": "p2",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775804733/meeting_intelligence/ed70652b/p2.jpg",
+      "joined_at": 1775804802.4381099,
+      "transcripts": []
+    }
+  },
+  "transcripts": [],
+  "ended_at": 1775804867.959477
+}

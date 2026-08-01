@@ -1,0 +1,250 @@
+{
+  "meeting_id": "87c5ced1",
+  "title": "Meeting 87c5ced1",
+  "created_at": 1777011768.014488,
+  "status": "ended",
+  "speakers": {
+    "p2": {
+      "person_id": "p2",
+      "display_name": "nehann",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777011824/meeting_intelligence/87c5ced1/p2.jpg",
+      "joined_at": 1777011769.205333,
+      "transcripts": [
+        {
+          "person_id": "p2",
+          "text": "yeah a little about the earth getting hotter right",
+          "timestamp": "00:00:07",
+          "raw_timestamp": 7.106460809707642,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777011778/meeting_intelligence/87c5ced1/p2.jpg",
+          "created_at": 1777011780.378474
+        },
+        {
+          "person_id": "p2",
+          "text": "these are the problem",
+          "timestamp": "00:00:28",
+          "raw_timestamp": 28.10611605644226,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777011800/meeting_intelligence/87c5ced1/p2.jpg",
+          "created_at": 1777011801.764436
+        }
+      ]
+    },
+    "p1": {
+      "person_id": "p1",
+      "display_name": "sajil kalid",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777011823/meeting_intelligence/87c5ced1/p1.jpg",
+      "joined_at": 1777011769.31292,
+      "transcripts": [
+        {
+          "person_id": "p1",
+          "text": "hey Nahan have you heard about Global Warming",
+          "timestamp": "00:00:03",
+          "raw_timestamp": 3.606480121612549,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777011776/meeting_intelligence/87c5ced1/p1.jpg",
+          "created_at": 1777011776.9839702
+        },
+        {
+          "person_id": "p1",
+          "text": "Right exactly temperature of Earth",
+          "timestamp": "00:00:10",
+          "raw_timestamp": 10.606399774551392,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777011782/meeting_intelligence/87c5ced1/p1.jpg",
+          "created_at": 1777011783.908672
+        },
+        {
+          "person_id": "p1",
+          "text": "is increasing because of the pollution what kind of",
+          "timestamp": "00:00:14",
+          "raw_timestamp": 14.106472730636597,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777011785/meeting_intelligence/87c5ced1/p1.jpg",
+          "created_at": 1777011787.33466
+        },
+        {
+          "person_id": "p1",
+          "text": "kind of pollution causes mainly gas",
+          "timestamp": "00:00:17",
+          "raw_timestamp": 17.60653305053711,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777011790/meeting_intelligence/87c5ced1/p1.jpg",
+          "created_at": 1777011790.952801
+        },
+        {
+          "person_id": "p1",
+          "text": "gases like carbon dioxide from vehicles factories and burning",
+          "timestamp": "00:00:21",
+          "raw_timestamp": 21.107783794403076,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777011793/meeting_intelligence/87c5ced1/p1.jpg",
+          "created_at": 1777011794.9346921
+        },
+        {
+          "person_id": "p1",
+          "text": "burning fuels oh so things like cars and industries are",
+          "timestamp": "00:00:24",
+          "raw_timestamp": 24.606400966644287,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777011797/meeting_intelligence/87c5ced1/p1.jpg",
+          "created_at": 1777011798.1646101
+        },
+        {
+          "person_id": "p1",
+          "text": "yeah they release greenhouse gases",
+          "timestamp": "00:00:31",
+          "raw_timestamp": 31.60605001449585,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777011804/meeting_intelligence/87c5ced1/p1.jpg",
+          "created_at": 1777011805.369687
+        },
+        {
+          "person_id": "p1",
+          "text": "that can trap help heat in the atmosphere",
+          "timestamp": "00:00:35",
+          "raw_timestamp": 35.106467962265015,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777011808/meeting_intelligence/87c5ced1/p1.jpg",
+          "created_at": 1777011808.5082428
+        },
+        {
+          "person_id": "p1",
+          "text": "that's some serious what happens",
+          "timestamp": "00:00:38",
+          "raw_timestamp": 38.606266021728516,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777011811/meeting_intelligence/87c5ced1/p1.jpg",
+          "created_at": 1777011811.868754
+        },
+        {
+          "person_id": "p1",
+          "text": "it keep increasing it can cause melting of",
+          "timestamp": "00:00:42",
+          "raw_timestamp": 42.10637879371643,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777011817/meeting_intelligence/87c5ced1/p1.jpg",
+          "created_at": 1777011818.76969
+        }
+      ]
+    },
+    "p3": {
+      "person_id": "p3",
+      "display_name": "sajil kalid",
+      "face_url": "/api/meeting/87c5ced1/faces/p3.jpg",
+      "joined_at": 1777011824.906952,
+      "transcripts": []
+    }
+  },
+  "transcripts": [
+    {
+      "person_id": "p1",
+      "text": "hey Nahan have you heard about Global Warming",
+      "timestamp": "00:00:03",
+      "raw_timestamp": 3.606480121612549,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777011776/meeting_intelligence/87c5ced1/p1.jpg",
+      "created_at": 1777011776.9839702
+    },
+    {
+      "person_id": "p2",
+      "text": "yeah a little about the earth getting hotter right",
+      "timestamp": "00:00:07",
+      "raw_timestamp": 7.106460809707642,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777011778/meeting_intelligence/87c5ced1/p2.jpg",
+      "created_at": 1777011780.378474
+    },
+    {
+      "person_id": "p1",
+      "text": "Right exactly temperature of Earth",
+      "timestamp": "00:00:10",
+      "raw_timestamp": 10.606399774551392,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777011782/meeting_intelligence/87c5ced1/p1.jpg",
+      "created_at": 1777011783.908672
+    },
+    {
+      "person_id": "p1",
+      "text": "is increasing because of the pollution what kind of",
+      "timestamp": "00:00:14",
+      "raw_timestamp": 14.106472730636597,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777011785/meeting_intelligence/87c5ced1/p1.jpg",
+      "created_at": 1777011787.33466
+    },
+    {
+      "person_id": "p1",
+      "text": "kind of pollution causes mainly gas",
+      "timestamp": "00:00:17",
+      "raw_timestamp": 17.60653305053711,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777011790/meeting_intelligence/87c5ced1/p1.jpg",
+      "created_at": 1777011790.952801
+    },
+    {
+      "person_id": "p1",
+      "text": "gases like carbon dioxide from vehicles factories and burning",
+      "timestamp": "00:00:21",
+      "raw_timestamp": 21.107783794403076,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777011793/meeting_intelligence/87c5ced1/p1.jpg",
+      "created_at": 1777011794.9346921
+    },
+    {
+      "person_id": "p1",
+      "text": "burning fuels oh so things like cars and industries are",
+      "timestamp": "00:00:24",
+      "raw_timestamp": 24.606400966644287,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777011797/meeting_intelligence/87c5ced1/p1.jpg",
+      "created_at": 1777011798.1646101
+    },
+    {
+      "person_id": "p2",
+      "text": "these are the problem",
+      "timestamp": "00:00:28",
+      "raw_timestamp": 28.10611605644226,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777011800/meeting_intelligence/87c5ced1/p2.jpg",
+      "created_at": 1777011801.764436
+    },
+    {
+      "person_id": "p1",
+      "text": "yeah they release greenhouse gases",
+      "timestamp": "00:00:31",
+      "raw_timestamp": 31.60605001449585,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777011804/meeting_intelligence/87c5ced1/p1.jpg",
+      "created_at": 1777011805.369687
+    },
+    {
+      "person_id": "p1",
+      "text": "that can trap help heat in the atmosphere",
+      "timestamp": "00:00:35",
+      "raw_timestamp": 35.106467962265015,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777011808/meeting_intelligence/87c5ced1/p1.jpg",
+      "created_at": 1777011808.5082428
+    },
+    {
+      "person_id": "p1",
+      "text": "that's some serious what happens",
+      "timestamp": "00:00:38",
+      "raw_timestamp": 38.606266021728516,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777011811/meeting_intelligence/87c5ced1/p1.jpg",
+      "created_at": 1777011811.868754
+    },
+    {
+      "person_id": "p1",
+      "text": "it keep increasing it can cause melting of",
+      "timestamp": "00:00:42",
+      "raw_timestamp": 42.10637879371643,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777011817/meeting_intelligence/87c5ced1/p1.jpg",
+      "created_at": 1777011818.76969
+    }
+  ],
+  "ended_at": 1777011831.033427
+}

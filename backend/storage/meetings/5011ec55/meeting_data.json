@@ -1,0 +1,181 @@
+{
+  "meeting_id": "5011ec55",
+  "title": "Meeting 5011ec55",
+  "created_at": 1774975145.5471256,
+  "status": "ended",
+  "speakers": {
+    "p1": {
+      "person_id": "p1",
+      "display_name": "Naveen",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774975430/meeting_intelligence/5011ec55/p1.jpg",
+      "joined_at": 1774975153.8813689,
+      "transcripts": [
+        {
+          "person_id": "p1",
+          "text": "hi how are you",
+          "timestamp": "00:00:13",
+          "raw_timestamp": 13.99152421951294,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774975171/meeting_intelligence/5011ec55/p1.jpg",
+          "created_at": 1774975171.8572085
+        },
+        {
+          "person_id": "p1",
+          "text": "hi",
+          "timestamp": "00:02:10",
+          "raw_timestamp": 130.4518847465515,
+          "confidence": 0.09,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774975287/meeting_intelligence/5011ec55/p1.jpg",
+          "created_at": 1774975288.1092806
+        },
+        {
+          "person_id": "p1",
+          "text": "how can help you",
+          "timestamp": "00:02:14",
+          "raw_timestamp": 134.75411248207092,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774975291/meeting_intelligence/5011ec55/p1.jpg",
+          "created_at": 1774975292.5157604
+        },
+        {
+          "person_id": "p1",
+          "text": "how can I help you",
+          "timestamp": "00:02:36",
+          "raw_timestamp": 156.72224521636963,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774975317/meeting_intelligence/5011ec55/p1.jpg",
+          "created_at": 1774975317.9619296
+        },
+        {
+          "person_id": "p1",
+          "text": "my name is now",
+          "timestamp": "00:03:00",
+          "raw_timestamp": 180.58387899398804,
+          "confidence": 0.74,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774975337/meeting_intelligence/5011ec55/p1.jpg",
+          "created_at": 1774975338.3902507
+        },
+        {
+          "person_id": "p1",
+          "text": "എൻറെ പേര് നവീൻ",
+          "timestamp": "00:04:06",
+          "raw_timestamp": 246.7569065093994,
+          "confidence": 0.11,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774975403/meeting_intelligence/5011ec55/p1.jpg",
+          "created_at": 1774975404.5889492
+        },
+        {
+          "person_id": "p1",
+          "text": "ഞാൻ",
+          "timestamp": "00:04:15",
+          "raw_timestamp": 255.12564373016357,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774975412/meeting_intelligence/5011ec55/p1.jpg",
+          "created_at": 1774975412.7168634
+        },
+        {
+          "person_id": "p1",
+          "text": "എന്താണ് ചെയ്യേണ്ടത്",
+          "timestamp": "00:04:19",
+          "raw_timestamp": 259.0256109237671,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774975415/meeting_intelligence/5011ec55/p1.jpg",
+          "created_at": 1774975417.0566742
+        },
+        {
+          "person_id": "p1",
+          "text": "ഞാൻ എന്താണ് ചെയ്യേണ്ടത്",
+          "timestamp": "00:04:22",
+          "raw_timestamp": 262.75499272346497,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774975419/meeting_intelligence/5011ec55/p1.jpg",
+          "created_at": 1774975420.4561586
+        }
+      ]
+    }
+  },
+  "transcripts": [
+    {
+      "person_id": "p1",
+      "text": "hi how are you",
+      "timestamp": "00:00:13",
+      "raw_timestamp": 13.99152421951294,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774975171/meeting_intelligence/5011ec55/p1.jpg",
+      "created_at": 1774975171.8572085
+    },
+    {
+      "person_id": "p1",
+      "text": "hi",
+      "timestamp": "00:02:10",
+      "raw_timestamp": 130.4518847465515,
+      "confidence": 0.09,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774975287/meeting_intelligence/5011ec55/p1.jpg",
+      "created_at": 1774975288.1092806
+    },
+    {
+      "person_id": "p1",
+      "text": "how can help you",
+      "timestamp": "00:02:14",
+      "raw_timestamp": 134.75411248207092,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774975291/meeting_intelligence/5011ec55/p1.jpg",
+      "created_at": 1774975292.5157604
+    },
+    {
+      "person_id": "p1",
+      "text": "how can I help you",
+      "timestamp": "00:02:36",
+      "raw_timestamp": 156.72224521636963,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774975317/meeting_intelligence/5011ec55/p1.jpg",
+      "created_at": 1774975317.9619296
+    },
+    {
+      "person_id": "p1",
+      "text": "my name is now",
+      "timestamp": "00:03:00",
+      "raw_timestamp": 180.58387899398804,
+      "confidence": 0.74,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774975337/meeting_intelligence/5011ec55/p1.jpg",
+      "created_at": 1774975338.3902507
+    },
+    {
+      "person_id": "p1",
+      "text": "എൻറെ പേര് നവീൻ",
+      "timestamp": "00:04:06",
+      "raw_timestamp": 246.7569065093994,
+      "confidence": 0.11,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774975403/meeting_intelligence/5011ec55/p1.jpg",
+      "created_at": 1774975404.5889492
+    },
+    {
+      "person_id": "p1",
+      "text": "ഞാൻ",
+      "timestamp": "00:04:15",
+      "raw_timestamp": 255.12564373016357,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774975412/meeting_intelligence/5011ec55/p1.jpg",
+      "created_at": 1774975412.7168634
+    },
+    {
+      "person_id": "p1",
+      "text": "എന്താണ് ചെയ്യേണ്ടത്",
+      "timestamp": "00:04:19",
+      "raw_timestamp": 259.0256109237671,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774975415/meeting_intelligence/5011ec55/p1.jpg",
+      "created_at": 1774975417.0566742
+    },
+    {
+      "person_id": "p1",
+      "text": "ഞാൻ എന്താണ് ചെയ്യേണ്ടത്",
+      "timestamp": "00:04:22",
+      "raw_timestamp": 262.75499272346497,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774975419/meeting_intelligence/5011ec55/p1.jpg",
+      "created_at": 1774975420.4561586
+    }
+  ],
+  "ended_at": 1774975433.3016756
+}

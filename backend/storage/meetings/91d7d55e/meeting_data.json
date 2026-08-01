@@ -1,0 +1,41 @@
+{
+  "meeting_id": "91d7d55e",
+  "title": "Meeting 91d7d55e",
+  "created_at": 1774952617.300122,
+  "status": "ended",
+  "speakers": {
+    "p1": {
+      "person_id": "p1",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774952677/meeting_intelligence/91d7d55e/p1.jpg",
+      "joined_at": 1774952715.3589654,
+      "transcripts": []
+    },
+    "p3": {
+      "person_id": "p3",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774952714/meeting_intelligence/91d7d55e/p3.jpg",
+      "joined_at": 1774952715.4516172,
+      "transcripts": []
+    }
+  },
+  "transcripts": [
+    {
+      "person_id": "p1",
+      "text": "hi my name is Naveen",
+      "timestamp": "00:00:40",
+      "raw_timestamp": 40.80582022666931,
+      "confidence": 0.13,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774952666/meeting_intelligence/91d7d55e/p1.jpg",
+      "created_at": 1774952669.5478978
+    },
+    {
+      "person_id": "p1",
+      "text": "hi I am na",
+      "timestamp": "00:01:09",
+      "raw_timestamp": 69.63897514343262,
+      "confidence": 0.2,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774952677/meeting_intelligence/91d7d55e/p1.jpg",
+      "created_at": 1774952698.0867608
+    }
+  ],
+  "ended_at": 1774952717.614291
+}

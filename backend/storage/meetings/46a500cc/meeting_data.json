@@ -1,0 +1,34 @@
+{
+  "meeting_id": "46a500cc",
+  "title": "Meeting 46a500cc",
+  "created_at": 1778138036.523356,
+  "status": "ended",
+  "speakers": {
+    "p1": {
+      "person_id": "p1",
+      "display_name": "ladoo",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778138069/meeting_intelligence/46a500cc/p1.jpg",
+      "joined_at": 1778138068.0851252,
+      "transcripts": []
+    },
+    "p3": {
+      "person_id": "p3",
+      "display_name": "nehann",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778138071/meeting_intelligence/46a500cc/p3.jpg",
+      "joined_at": 1778138070.411575,
+      "transcripts": []
+    }
+  },
+  "transcripts": [
+    {
+      "person_id": "unknown",
+      "text": "എംഎൽഎ എം",
+      "timestamp": "00:01:17",
+      "raw_timestamp": 77.40660223960876,
+      "confidence": 0,
+      "face_url": "",
+      "created_at": 1778138067.4166222
+    }
+  ],
+  "ended_at": 1778138073.191139
+}

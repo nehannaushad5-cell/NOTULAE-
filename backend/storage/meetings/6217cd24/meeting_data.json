@@ -1,0 +1,16 @@
+{
+  "meeting_id": "6217cd24",
+  "title": "Meeting 6217cd24",
+  "created_at": 1775804548.071479,
+  "status": "active",
+  "speakers": {
+    "p2": {
+      "person_id": "p2",
+      "display_name": "p2",
+      "face_url": "/api/meeting/6217cd24/faces/p2.jpg",
+      "joined_at": 1775804607.2801511,
+      "transcripts": []
+    }
+  },
+  "transcripts": []
+}

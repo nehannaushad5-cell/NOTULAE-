@@ -1,0 +1,151 @@
+{
+  "meeting_id": "bbd1661e",
+  "title": "Meeting bbd1661e",
+  "created_at": 1774700602.455289,
+  "status": "active",
+  "speakers": {
+    "p1": {
+      "person_id": "p1",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774700698/meeting_intelligence/bbd1661e/p1.jpg",
+      "joined_at": 1774700702.7150602,
+      "transcripts": []
+    }
+  },
+  "transcripts": [
+    {
+      "person_id": "p1",
+      "text": "hay how r u",
+      "timestamp": "00:00:03",
+      "raw_timestamp": 3.7644619941711426,
+      "confidence": 0.2,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774700617/meeting_intelligence/bbd1661e/p1.jpg",
+      "created_at": 1774700618.208736
+    },
+    {
+      "person_id": "p1",
+      "text": "can I do for you",
+      "timestamp": "00:00:07",
+      "raw_timestamp": 7.263852119445801,
+      "confidence": 0.83,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774700617/meeting_intelligence/bbd1661e/p1.jpg",
+      "created_at": 1774700621.6536772
+    },
+    {
+      "person_id": "p1",
+      "text": "my name is Naveen and I am doing engineering",
+      "timestamp": "00:00:17",
+      "raw_timestamp": 17.770060539245605,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774700629/meeting_intelligence/bbd1661e/p1.jpg",
+      "created_at": 1774700633.118629
+    },
+    {
+      "person_id": "p1",
+      "text": "engineering in MES college of engineering Kuttippuram",
+      "timestamp": "00:00:21",
+      "raw_timestamp": 21.264522314071655,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774700629/meeting_intelligence/bbd1661e/p1.jpg",
+      "created_at": 1774700635.7594817
+    },
+    {
+      "person_id": "p1",
+      "text": "my name is Naveen and",
+      "timestamp": "00:00:28",
+      "raw_timestamp": 28.264139413833618,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774700635/meeting_intelligence/bbd1661e/p1.jpg",
+      "created_at": 1774700642.8134131
+    },
+    {
+      "person_id": "p1",
+      "text": "engineering student in MES college of engineering Kuttippuram",
+      "timestamp": "00:00:31",
+      "raw_timestamp": 31.76450514793396,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774700642/meeting_intelligence/bbd1661e/p1.jpg",
+      "created_at": 1774700646.663139
+    },
+    {
+      "person_id": "p1",
+      "text": "how to talk to you and whenever I am pleased I will be falling you",
+      "timestamp": "00:00:42",
+      "raw_timestamp": 42.26845383644104,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774700654/meeting_intelligence/bbd1661e/p1.jpg",
+      "created_at": 1774700657.175859
+    },
+    {
+      "person_id": "p1",
+      "text": "thank you for father meeting",
+      "timestamp": "00:00:45",
+      "raw_timestamp": 45.76469659805298,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774700654/meeting_intelligence/bbd1661e/p1.jpg",
+      "created_at": 1774700660.3980236
+    },
+    {
+      "person_id": "p1",
+      "text": "what is the possible CTC",
+      "timestamp": "00:00:52",
+      "raw_timestamp": 52.76491832733154,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774700660/meeting_intelligence/bbd1661e/p1.jpg",
+      "created_at": 1774700667.27312
+    },
+    {
+      "person_id": "p1",
+      "text": "Kisi Aur annual income you are expected",
+      "timestamp": "00:00:56",
+      "raw_timestamp": 56.26517415046692,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774700667/meeting_intelligence/bbd1661e/p1.jpg",
+      "created_at": 1774700670.8529766
+    },
+    {
+      "person_id": "p1",
+      "text": "Salman Khan",
+      "timestamp": "00:01:03",
+      "raw_timestamp": 63.26439142227173,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774700673/meeting_intelligence/bbd1661e/p1.jpg",
+      "created_at": 1774700677.5922682
+    },
+    {
+      "person_id": "p1",
+      "text": "I am really hoping you to leave",
+      "timestamp": "00:01:10",
+      "raw_timestamp": 70.26634407043457,
+      "confidence": 0.8,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774700679/meeting_intelligence/bbd1661e/p1.jpg",
+      "created_at": 1774700684.6131635
+    },
+    {
+      "person_id": "p1",
+      "text": "message to the Future development",
+      "timestamp": "00:01:13",
+      "raw_timestamp": 73.76580023765564,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774700686/meeting_intelligence/bbd1661e/p1.jpg",
+      "created_at": 1774700688.3242998
+    },
+    {
+      "person_id": "p1",
+      "text": "hopefully we can meet",
+      "timestamp": "00:01:20",
+      "raw_timestamp": 80.76407670974731,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774700692/meeting_intelligence/bbd1661e/p1.jpg",
+      "created_at": 1774700695.5330029
+    },
+    {
+      "person_id": "p1",
+      "text": "for next meeting",
+      "timestamp": "00:01:24",
+      "raw_timestamp": 84.26333475112915,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774700692/meeting_intelligence/bbd1661e/p1.jpg",
+      "created_at": 1774700698.769053
+    }
+  ]
+}

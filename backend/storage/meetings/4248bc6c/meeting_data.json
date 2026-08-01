@@ -1,0 +1,159 @@
+{
+  "meeting_id": "4248bc6c",
+  "title": "Meeting 4248bc6c",
+  "created_at": 1777010381.032823,
+  "status": "ended",
+  "speakers": {
+    "p1": {
+      "person_id": "p1",
+      "display_name": "Naveen",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010408/meeting_intelligence/4248bc6c/p1.jpg",
+      "joined_at": 1777010383.573201,
+      "transcripts": [
+        {
+          "person_id": "p1",
+          "text": "ഹലോ ഗയ്സ് today ഡിസ്കസ് ഇൻ എബൗട്ട്",
+          "timestamp": "00:00:00",
+          "raw_timestamp": 0.11002707481384277,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010387/meeting_intelligence/4248bc6c/p1.jpg",
+          "created_at": 1777010388.477086
+        },
+        {
+          "person_id": "p1",
+          "text": "ടോപ്പിക്ക് ബിറ്റ് വീൻ എ റോസ് ഫ്ലവർ ആൻഡ്",
+          "timestamp": "00:00:03",
+          "raw_timestamp": 3.6125333309173584,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010394/meeting_intelligence/4248bc6c/p1.jpg",
+          "created_at": 1777010394.807165
+        },
+        {
+          "person_id": "p1",
+          "text": "ആൻഡ് ലില്ലി ഫ്ലവർ",
+          "timestamp": "00:00:07",
+          "raw_timestamp": 7.109392166137695,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010395/meeting_intelligence/4248bc6c/p1.jpg",
+          "created_at": 1777010395.7999208
+        },
+        {
+          "person_id": "p1",
+          "text": "പാലച്ചിറ ബ്ലൂ ലില്ലി സാർ വൈറ്റ് ആൻഡ് പിങ്ക്",
+          "timestamp": "00:00:10",
+          "raw_timestamp": 10.609607219696045,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010398/meeting_intelligence/4248bc6c/p1.jpg",
+          "created_at": 1777010399.046035
+        },
+        {
+          "person_id": "p1",
+          "text": "ഇപ്പോൾ മലയാളത്തിലാണ്",
+          "timestamp": "00:00:14",
+          "raw_timestamp": 14.110166072845459,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010400/meeting_intelligence/4248bc6c/p1.jpg",
+          "created_at": 1777010401.818169
+        },
+        {
+          "person_id": "p1",
+          "text": "മലയാളം ഇംഗ്ലീഷ്",
+          "timestamp": "00:00:17",
+          "raw_timestamp": 17.60979914665222,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010404/meeting_intelligence/4248bc6c/p1.jpg",
+          "created_at": 1777010405.6644878
+        },
+        {
+          "person_id": "p1",
+          "text": "ഏഷ്യൻ ദിസ് ഇംഗ്ലീഷ്",
+          "timestamp": "00:00:21",
+          "raw_timestamp": 21.10949397087097,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010408/meeting_intelligence/4248bc6c/p1.jpg",
+          "created_at": 1777010409.0822458
+        }
+      ]
+    },
+    "p2": {
+      "person_id": "p2",
+      "display_name": "nehann",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010404/meeting_intelligence/4248bc6c/p2.jpg",
+      "joined_at": 1777010404.736832,
+      "transcripts": []
+    },
+    "p3": {
+      "person_id": "p3",
+      "display_name": "p3",
+      "face_url": "/api/meeting/4248bc6c/faces/p3.jpg",
+      "joined_at": 1777010410.701612,
+      "transcripts": []
+    }
+  },
+  "transcripts": [
+    {
+      "person_id": "p1",
+      "text": "ഹലോ ഗയ്സ് today ഡിസ്കസ് ഇൻ എബൗട്ട്",
+      "timestamp": "00:00:00",
+      "raw_timestamp": 0.11002707481384277,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010387/meeting_intelligence/4248bc6c/p1.jpg",
+      "created_at": 1777010388.477086
+    },
+    {
+      "person_id": "p1",
+      "text": "ടോപ്പിക്ക് ബിറ്റ് വീൻ എ റോസ് ഫ്ലവർ ആൻഡ്",
+      "timestamp": "00:00:03",
+      "raw_timestamp": 3.6125333309173584,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010394/meeting_intelligence/4248bc6c/p1.jpg",
+      "created_at": 1777010394.807165
+    },
+    {
+      "person_id": "p1",
+      "text": "ആൻഡ് ലില്ലി ഫ്ലവർ",
+      "timestamp": "00:00:07",
+      "raw_timestamp": 7.109392166137695,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010395/meeting_intelligence/4248bc6c/p1.jpg",
+      "created_at": 1777010395.7999208
+    },
+    {
+      "person_id": "p1",
+      "text": "പാലച്ചിറ ബ്ലൂ ലില്ലി സാർ വൈറ്റ് ആൻഡ് പിങ്ക്",
+      "timestamp": "00:00:10",
+      "raw_timestamp": 10.609607219696045,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010398/meeting_intelligence/4248bc6c/p1.jpg",
+      "created_at": 1777010399.046035
+    },
+    {
+      "person_id": "p1",
+      "text": "ഇപ്പോൾ മലയാളത്തിലാണ്",
+      "timestamp": "00:00:14",
+      "raw_timestamp": 14.110166072845459,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010400/meeting_intelligence/4248bc6c/p1.jpg",
+      "created_at": 1777010401.818169
+    },
+    {
+      "person_id": "p1",
+      "text": "മലയാളം ഇംഗ്ലീഷ്",
+      "timestamp": "00:00:17",
+      "raw_timestamp": 17.60979914665222,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010404/meeting_intelligence/4248bc6c/p1.jpg",
+      "created_at": 1777010405.6644878
+    },
+    {
+      "person_id": "p1",
+      "text": "ഏഷ്യൻ ദിസ് ഇംഗ്ലീഷ്",
+      "timestamp": "00:00:21",
+      "raw_timestamp": 21.10949397087097,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777010408/meeting_intelligence/4248bc6c/p1.jpg",
+      "created_at": 1777010409.0822458
+    }
+  ],
+  "ended_at": 1777010412.977016
+}

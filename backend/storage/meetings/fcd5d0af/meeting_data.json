@@ -1,0 +1,107 @@
+{
+  "meeting_id": "fcd5d0af",
+  "title": "Meeting fcd5d0af",
+  "created_at": 1775811291.4864519,
+  "status": "ended",
+  "speakers": {
+    "p2": {
+      "person_id": "p2",
+      "display_name": "alenn",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811301/meeting_intelligence/fcd5d0af/p2.jpg",
+      "joined_at": 1775811293.86791,
+      "transcripts": []
+    },
+    "p1": {
+      "person_id": "p1",
+      "display_name": "nabhaaa",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811299/meeting_intelligence/fcd5d0af/p1.jpg",
+      "joined_at": 1775811294.064599,
+      "transcripts": []
+    },
+    "p3": {
+      "person_id": "p3",
+      "display_name": "p3",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811299/meeting_intelligence/fcd5d0af/p3.jpg",
+      "joined_at": 1775811299.440275,
+      "transcripts": []
+    },
+    "p4": {
+      "person_id": "p4",
+      "display_name": "nabhaaa",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811299/meeting_intelligence/fcd5d0af/p4.jpg",
+      "joined_at": 1775811299.528783,
+      "transcripts": []
+    },
+    "p5": {
+      "person_id": "p5",
+      "display_name": "alenn",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811308/meeting_intelligence/fcd5d0af/p5.jpg",
+      "joined_at": 1775811303.313601,
+      "transcripts": []
+    },
+    "p10": {
+      "person_id": "p10",
+      "display_name": "p10",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811315/meeting_intelligence/fcd5d0af/p10.jpg",
+      "joined_at": 1775811314.6205068,
+      "transcripts": []
+    },
+    "p13": {
+      "person_id": "p13",
+      "display_name": "p13",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811319/meeting_intelligence/fcd5d0af/p13.jpg",
+      "joined_at": 1775811318.570612,
+      "transcripts": [
+        {
+          "person_id": "p13",
+          "text": "mission",
+          "timestamp": "00:00:28",
+          "raw_timestamp": 28.087220191955566,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811319/meeting_intelligence/fcd5d0af/p13.jpg",
+          "created_at": 1775811325.9718752
+        }
+      ]
+    },
+    "p14": {
+      "person_id": "p14",
+      "display_name": "p14",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811321/meeting_intelligence/fcd5d0af/p14.jpg",
+      "joined_at": 1775811320.799662,
+      "transcripts": []
+    },
+    "p17": {
+      "person_id": "p17",
+      "display_name": "p17",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811324/meeting_intelligence/fcd5d0af/p17.jpg",
+      "joined_at": 1775811324.169046,
+      "transcripts": []
+    },
+    "p19": {
+      "person_id": "p19",
+      "display_name": "p19",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811324/meeting_intelligence/fcd5d0af/p19.jpg",
+      "joined_at": 1775811325.4150112,
+      "transcripts": []
+    },
+    "p18": {
+      "person_id": "p18",
+      "display_name": "p18",
+      "face_url": "/api/meeting/fcd5d0af/faces/p18.jpg",
+      "joined_at": 1775811325.4848058,
+      "transcripts": []
+    }
+  },
+  "transcripts": [
+    {
+      "person_id": "p13",
+      "text": "mission",
+      "timestamp": "00:00:28",
+      "raw_timestamp": 28.087220191955566,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811319/meeting_intelligence/fcd5d0af/p13.jpg",
+      "created_at": 1775811325.9718752
+    }
+  ],
+  "ended_at": 1775811326.8430238
+}

@@ -1,0 +1,91 @@
+{
+  "meeting_id": "994d5d94",
+  "title": "Meeting 994d5d94",
+  "created_at": 1774953592.7832632,
+  "status": "ended",
+  "speakers": {
+    "p1": {
+      "person_id": "p1",
+      "display_name": "Naveen",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774953666/meeting_intelligence/994d5d94/p1.jpg",
+      "joined_at": 1774953602.7103028,
+      "transcripts": [
+        {
+          "person_id": "p1",
+          "text": "hi my",
+          "timestamp": "00:00:04",
+          "raw_timestamp": 4.339046478271484,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774953604/meeting_intelligence/994d5d94/p1.jpg",
+          "created_at": 1774953607.3772705
+        },
+        {
+          "person_id": "p1",
+          "text": "my name is Naveen",
+          "timestamp": "00:00:08",
+          "raw_timestamp": 8.067508220672607,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774953609/meeting_intelligence/994d5d94/p1.jpg",
+          "created_at": 1774953611.3602834
+        },
+        {
+          "person_id": "p1",
+          "text": "what can I do for you",
+          "timestamp": "00:00:15",
+          "raw_timestamp": 15.510585308074951,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774953617/meeting_intelligence/994d5d94/p1.jpg",
+          "created_at": 1774953618.8792312
+        },
+        {
+          "person_id": "p1",
+          "text": "hi I am very come to",
+          "timestamp": "00:00:33",
+          "raw_timestamp": 33.967328786849976,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774953636/meeting_intelligence/994d5d94/p1.jpg",
+          "created_at": 1774953637.307894
+        }
+      ]
+    }
+  },
+  "transcripts": [
+    {
+      "person_id": "p1",
+      "text": "hi my",
+      "timestamp": "00:00:04",
+      "raw_timestamp": 4.339046478271484,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774953604/meeting_intelligence/994d5d94/p1.jpg",
+      "created_at": 1774953607.3772705
+    },
+    {
+      "person_id": "p1",
+      "text": "my name is Naveen",
+      "timestamp": "00:00:08",
+      "raw_timestamp": 8.067508220672607,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774953609/meeting_intelligence/994d5d94/p1.jpg",
+      "created_at": 1774953611.3602834
+    },
+    {
+      "person_id": "p1",
+      "text": "what can I do for you",
+      "timestamp": "00:00:15",
+      "raw_timestamp": 15.510585308074951,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774953617/meeting_intelligence/994d5d94/p1.jpg",
+      "created_at": 1774953618.8792312
+    },
+    {
+      "person_id": "p1",
+      "text": "hi I am very come to",
+      "timestamp": "00:00:33",
+      "raw_timestamp": 33.967328786849976,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774953636/meeting_intelligence/994d5d94/p1.jpg",
+      "created_at": 1774953637.307894
+    }
+  ],
+  "ended_at": 1774953669.4412477
+}

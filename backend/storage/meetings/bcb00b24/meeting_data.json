@@ -1,0 +1,16 @@
+{
+  "meeting_id": "bcb00b24",
+  "title": "Meeting bcb00b24",
+  "created_at": 1774702873.6583107,
+  "status": "ended",
+  "speakers": {
+    "p1": {
+      "person_id": "p1",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1774702909/meeting_intelligence/bcb00b24/p1.jpg",
+      "joined_at": 1774702909.8075125,
+      "transcripts": []
+    }
+  },
+  "transcripts": [],
+  "ended_at": 1774702911.3213072
+}

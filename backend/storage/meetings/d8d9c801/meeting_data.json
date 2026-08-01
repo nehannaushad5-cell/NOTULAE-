@@ -1,0 +1,683 @@
+{
+  "meeting_id": "d8d9c801",
+  "title": "Meeting d8d9c801",
+  "created_at": 1775811550.80956,
+  "status": "ended",
+  "speakers": {
+    "p2": {
+      "person_id": "p2",
+      "display_name": "nehann",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811587/meeting_intelligence/d8d9c801/p2.jpg",
+      "joined_at": 1775811552.90156,
+      "transcripts": [
+        {
+          "person_id": "p2",
+          "text": "write",
+          "timestamp": "00:00:28",
+          "raw_timestamp": 28.099555730819702,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811584/meeting_intelligence/d8d9c801/p2.jpg",
+          "created_at": 1775811586.201569
+        }
+      ]
+    },
+    "p1": {
+      "person_id": "p1",
+      "display_name": "alenn",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811579/meeting_intelligence/d8d9c801/p1.jpg",
+      "joined_at": 1775811552.9752178,
+      "transcripts": [
+        {
+          "person_id": "p1",
+          "text": "let's start with what global warming",
+          "timestamp": "00:00:00",
+          "raw_timestamp": 0.099517822265625,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811556/meeting_intelligence/d8d9c801/p1.jpg",
+          "created_at": 1775811557.095544
+        },
+        {
+          "person_id": "p1",
+          "text": "actually means",
+          "timestamp": "00:00:03",
+          "raw_timestamp": 3.600477933883667,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811560/meeting_intelligence/d8d9c801/p1.jpg",
+          "created_at": 1775811560.648875
+        },
+        {
+          "person_id": "p1",
+          "text": "it refers to the gradual increase in earth",
+          "timestamp": "00:00:07",
+          "raw_timestamp": 7.099059820175171,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811562/meeting_intelligence/d8d9c801/p1.jpg",
+          "created_at": 1775811564.229053
+        },
+        {
+          "person_id": "p1",
+          "text": "search average temperature due to the buildup of greenhouse",
+          "timestamp": "00:00:10",
+          "raw_timestamp": 10.599024772644043,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811563/meeting_intelligence/d8d9c801/p1.jpg",
+          "created_at": 1775811567.911725
+        },
+        {
+          "person_id": "p1",
+          "text": "house gases like carbon dioxide and methane in the atmos",
+          "timestamp": "00:00:14",
+          "raw_timestamp": 14.099339008331299,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811570/meeting_intelligence/d8d9c801/p1.jpg",
+          "created_at": 1775811571.5598269
+        },
+        {
+          "person_id": "p1",
+          "text": "atmosphere",
+          "timestamp": "00:00:17",
+          "raw_timestamp": 17.59955883026123,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811573/meeting_intelligence/d8d9c801/p1.jpg",
+          "created_at": 1775811574.636748
+        }
+      ]
+    },
+    "p3": {
+      "person_id": "p3",
+      "display_name": "nabhaaa",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811561/meeting_intelligence/d8d9c801/p3.jpg",
+      "joined_at": 1775811557.191505,
+      "transcripts": []
+    },
+    "p5": {
+      "person_id": "p5",
+      "display_name": "p5",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811582/meeting_intelligence/d8d9c801/p5.jpg",
+      "joined_at": 1775811581.0741062,
+      "transcripts": []
+    },
+    "p6": {
+      "person_id": "p6",
+      "display_name": "nabhaaa",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811588/meeting_intelligence/d8d9c801/p6.jpg",
+      "joined_at": 1775811583.9318771,
+      "transcripts": [
+        {
+          "person_id": "p6",
+          "text": "and these gases trap heat from the Sun",
+          "timestamp": "00:00:31",
+          "raw_timestamp": 31.613001823425293,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811588/meeting_intelligence/d8d9c801/p6.jpg",
+          "created_at": 1775811588.879251
+        }
+      ]
+    },
+    "p7": {
+      "person_id": "p7",
+      "display_name": "nabhaaa",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811609/meeting_intelligence/d8d9c801/p7.jpg",
+      "joined_at": 1775811587.831587,
+      "transcripts": [
+        {
+          "person_id": "p7",
+          "text": "this process is called the greenhouse effect",
+          "timestamp": "00:00:38",
+          "raw_timestamp": 38.59899687767029,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811594/meeting_intelligence/d8d9c801/p7.jpg",
+          "created_at": 1775811596.088625
+        },
+        {
+          "person_id": "p7",
+          "text": "without the earth would be to call to Leon",
+          "timestamp": "00:00:45",
+          "raw_timestamp": 45.59914994239807,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811601/meeting_intelligence/d8d9c801/p7.jpg",
+          "created_at": 1775811602.7549372
+        },
+        {
+          "person_id": "p7",
+          "text": "but human activities have intensified it",
+          "timestamp": "00:00:49",
+          "raw_timestamp": 49.09980392456055,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811605/meeting_intelligence/d8d9c801/p7.jpg",
+          "created_at": 1775811606.400277
+        }
+      ]
+    },
+    "p10": {
+      "person_id": "p10",
+      "display_name": "alenn",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811592/meeting_intelligence/d8d9c801/p10.jpg",
+      "joined_at": 1775811591.9454222,
+      "transcripts": []
+    },
+    "p12": {
+      "person_id": "p12",
+      "display_name": "p12",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811599/meeting_intelligence/d8d9c801/p12.jpg",
+      "joined_at": 1775811598.7672892,
+      "transcripts": []
+    },
+    "p14": {
+      "person_id": "p14",
+      "display_name": "p14",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811606/meeting_intelligence/d8d9c801/p14.jpg",
+      "joined_at": 1775811606.567909,
+      "transcripts": []
+    },
+    "p17": {
+      "person_id": "p17",
+      "display_name": "nehann",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811649/meeting_intelligence/d8d9c801/p17.jpg",
+      "joined_at": 1775811609.4126039,
+      "transcripts": [
+        {
+          "person_id": "p17",
+          "text": "call oil and gas def",
+          "timestamp": "00:01:13",
+          "raw_timestamp": 73.59869384765625,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811631/meeting_intelligence/d8d9c801/p17.jpg",
+          "created_at": 1775811632.519902
+        },
+        {
+          "person_id": "p17",
+          "text": "deforestation also plays a huge role because",
+          "timestamp": "00:01:17",
+          "raw_timestamp": 77.09897589683533,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811640/meeting_intelligence/d8d9c801/p17.jpg",
+          "created_at": 1775811642.863183
+        },
+        {
+          "person_id": "p17",
+          "text": "because trees absorb carbon dioxide and",
+          "timestamp": "00:01:20",
+          "raw_timestamp": 80.59899067878723,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811640/meeting_intelligence/d8d9c801/p17.jpg",
+          "created_at": 1775811643.720698
+        },
+        {
+          "person_id": "p17",
+          "text": "cutting them increase population",
+          "timestamp": "00:01:24",
+          "raw_timestamp": 84.09854388237,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811640/meeting_intelligence/d8d9c801/p17.jpg",
+          "created_at": 1775811644.677842
+        }
+      ]
+    },
+    "p18": {
+      "person_id": "p18",
+      "display_name": "p18",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811693/meeting_intelligence/d8d9c801/p18.jpg",
+      "joined_at": 1775811612.5460181,
+      "transcripts": [
+        {
+          "person_id": "p18",
+          "text": "exactly the main cause in human",
+          "timestamp": "00:01:06",
+          "raw_timestamp": 66.59894609451294,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811621/meeting_intelligence/d8d9c801/p18.jpg",
+          "created_at": 1775811623.730569
+        },
+        {
+          "person_id": "p18",
+          "text": "human activity especially during fossil fuels like",
+          "timestamp": "00:01:10",
+          "raw_timestamp": 70.09924292564392,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811626/meeting_intelligence/d8d9c801/p18.jpg",
+          "created_at": 1775811627.416802
+        },
+        {
+          "person_id": "p18",
+          "text": "Java is very",
+          "timestamp": "00:01:48",
+          "raw_timestamp": 108.59876608848572,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811664/meeting_intelligence/d8d9c801/p18.jpg",
+          "created_at": 1775811665.835066
+        }
+      ]
+    },
+    "p19": {
+      "person_id": "p19",
+      "display_name": "p19",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811617/meeting_intelligence/d8d9c801/p19.jpg",
+      "joined_at": 1775811614.1343539,
+      "transcripts": []
+    },
+    "p20": {
+      "person_id": "p20",
+      "display_name": "p20",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811615/meeting_intelligence/d8d9c801/p20.jpg",
+      "joined_at": 1775811615.7289228,
+      "transcripts": []
+    },
+    "p22": {
+      "person_id": "p22",
+      "display_name": "nehann",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811618/meeting_intelligence/d8d9c801/p22.jpg",
+      "joined_at": 1775811618.849041,
+      "transcripts": []
+    },
+    "p23": {
+      "person_id": "p23",
+      "display_name": "nehann",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811621/meeting_intelligence/d8d9c801/p23.jpg",
+      "joined_at": 1775811620.641212,
+      "transcripts": []
+    },
+    "p27": {
+      "person_id": "p27",
+      "display_name": "nehann",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811659/meeting_intelligence/d8d9c801/p27.jpg",
+      "joined_at": 1775811642.764711,
+      "transcripts": []
+    },
+    "p28": {
+      "person_id": "p28",
+      "display_name": "p28",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811650/meeting_intelligence/d8d9c801/p28.jpg",
+      "joined_at": 1775811651.875762,
+      "transcripts": []
+    },
+    "p29": {
+      "person_id": "p29",
+      "display_name": "ladoo",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811655/meeting_intelligence/d8d9c801/p29.jpg",
+      "joined_at": 1775811655.474337,
+      "transcripts": []
+    },
+    "p30": {
+      "person_id": "p30",
+      "display_name": "nehann",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811657/meeting_intelligence/d8d9c801/p30.jpg",
+      "joined_at": 1775811655.54879,
+      "transcripts": []
+    },
+    "p31": {
+      "person_id": "p31",
+      "display_name": "ladoo",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811657/meeting_intelligence/d8d9c801/p31.jpg",
+      "joined_at": 1775811657.727238,
+      "transcripts": []
+    },
+    "p32": {
+      "person_id": "p32",
+      "display_name": "ladoo",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811692/meeting_intelligence/d8d9c801/p32.jpg",
+      "joined_at": 1775811660.01384,
+      "transcripts": [
+        {
+          "person_id": "p32",
+          "text": "symbol and Powerful",
+          "timestamp": "00:01:52",
+          "raw_timestamp": 112.0982117652893,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811667/meeting_intelligence/d8d9c801/p32.jpg",
+          "created_at": 1775811669.303333
+        },
+        {
+          "person_id": "p32",
+          "text": "symbol symbol",
+          "timestamp": "00:01:59",
+          "raw_timestamp": 119.09830689430237,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811674/meeting_intelligence/d8d9c801/p32.jpg",
+          "created_at": 1775811676.3476648
+        },
+        {
+          "person_id": "p32",
+          "text": "we should also mention industrial industrial",
+          "timestamp": "00:02:06",
+          "raw_timestamp": 126.09845876693726,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811681/meeting_intelligence/d8d9c801/p32.jpg",
+          "created_at": 1775811683.2349539
+        },
+        {
+          "person_id": "p32",
+          "text": "realisation factories release a lot of harmful",
+          "timestamp": "00:02:09",
+          "raw_timestamp": 129.59876489639282,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811685/meeting_intelligence/d8d9c801/p32.jpg",
+          "created_at": 1775811687.113899
+        },
+        {
+          "person_id": "p32",
+          "text": "gases vehicles also contribute significantly to air pollution",
+          "timestamp": "00:02:13",
+          "raw_timestamp": 133.09807896614075,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811688/meeting_intelligence/d8d9c801/p32.jpg",
+          "created_at": 1775811690.6206899
+        },
+        {
+          "person_id": "p32",
+          "text": "global warming",
+          "timestamp": "00:02:16",
+          "raw_timestamp": 136.59866380691528,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811692/meeting_intelligence/d8d9c801/p32.jpg",
+          "created_at": 1775811693.995959
+        }
+      ]
+    },
+    "p34": {
+      "person_id": "p34",
+      "display_name": "p34",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811666/meeting_intelligence/d8d9c801/p34.jpg",
+      "joined_at": 1775811667.929582,
+      "transcripts": []
+    },
+    "p35": {
+      "person_id": "p35",
+      "display_name": "p35",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811684/meeting_intelligence/d8d9c801/p35.jpg",
+      "joined_at": 1775811684.871785,
+      "transcripts": []
+    },
+    "p37": {
+      "person_id": "p37",
+      "display_name": "nabhaaa",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811710/meeting_intelligence/d8d9c801/p37.jpg",
+      "joined_at": 1775811696.477685,
+      "transcripts": []
+    },
+    "p36": {
+      "person_id": "p36",
+      "display_name": "alenn",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811710/meeting_intelligence/d8d9c801/p36.jpg",
+      "joined_at": 1775811696.55584,
+      "transcripts": [
+        {
+          "person_id": "p36",
+          "text": "what about the effects one of the major impact is",
+          "timestamp": "00:02:27",
+          "raw_timestamp": 147.20522379875183,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811703/meeting_intelligence/d8d9c801/p36.jpg",
+          "created_at": 1775811704.3977962
+        },
+        {
+          "person_id": "p36",
+          "text": "rising Global temperatures which leads to melting glaciers and",
+          "timestamp": "00:02:30",
+          "raw_timestamp": 150.7045350074768,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811705/meeting_intelligence/d8d9c801/p36.jpg",
+          "created_at": 1775811708.1202319
+        }
+      ]
+    },
+    "p40": {
+      "person_id": "p40",
+      "display_name": "ladoo",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811713/meeting_intelligence/d8d9c801/p40.jpg",
+      "joined_at": 1775811714.415023,
+      "transcripts": []
+    },
+    "p39": {
+      "person_id": "p39",
+      "display_name": "alenn",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811713/meeting_intelligence/d8d9c801/p39.jpg",
+      "joined_at": 1775811714.489206,
+      "transcripts": []
+    },
+    "p38": {
+      "person_id": "p38",
+      "display_name": "nabhaaa",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811713/meeting_intelligence/d8d9c801/p38.jpg",
+      "joined_at": 1775811714.5572438,
+      "transcripts": []
+    }
+  },
+  "transcripts": [
+    {
+      "person_id": "p1",
+      "text": "let's start with what global warming",
+      "timestamp": "00:00:00",
+      "raw_timestamp": 0.099517822265625,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811556/meeting_intelligence/d8d9c801/p1.jpg",
+      "created_at": 1775811557.095544
+    },
+    {
+      "person_id": "p1",
+      "text": "actually means",
+      "timestamp": "00:00:03",
+      "raw_timestamp": 3.600477933883667,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811560/meeting_intelligence/d8d9c801/p1.jpg",
+      "created_at": 1775811560.648875
+    },
+    {
+      "person_id": "p1",
+      "text": "it refers to the gradual increase in earth",
+      "timestamp": "00:00:07",
+      "raw_timestamp": 7.099059820175171,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811562/meeting_intelligence/d8d9c801/p1.jpg",
+      "created_at": 1775811564.229053
+    },
+    {
+      "person_id": "p1",
+      "text": "search average temperature due to the buildup of greenhouse",
+      "timestamp": "00:00:10",
+      "raw_timestamp": 10.599024772644043,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811563/meeting_intelligence/d8d9c801/p1.jpg",
+      "created_at": 1775811567.911725
+    },
+    {
+      "person_id": "p1",
+      "text": "house gases like carbon dioxide and methane in the atmos",
+      "timestamp": "00:00:14",
+      "raw_timestamp": 14.099339008331299,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811570/meeting_intelligence/d8d9c801/p1.jpg",
+      "created_at": 1775811571.5598269
+    },
+    {
+      "person_id": "p1",
+      "text": "atmosphere",
+      "timestamp": "00:00:17",
+      "raw_timestamp": 17.59955883026123,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811573/meeting_intelligence/d8d9c801/p1.jpg",
+      "created_at": 1775811574.636748
+    },
+    {
+      "person_id": "p2",
+      "text": "write",
+      "timestamp": "00:00:28",
+      "raw_timestamp": 28.099555730819702,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811584/meeting_intelligence/d8d9c801/p2.jpg",
+      "created_at": 1775811586.201569
+    },
+    {
+      "person_id": "p6",
+      "text": "and these gases trap heat from the Sun",
+      "timestamp": "00:00:31",
+      "raw_timestamp": 31.613001823425293,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811588/meeting_intelligence/d8d9c801/p6.jpg",
+      "created_at": 1775811588.879251
+    },
+    {
+      "person_id": "p7",
+      "text": "this process is called the greenhouse effect",
+      "timestamp": "00:00:38",
+      "raw_timestamp": 38.59899687767029,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811594/meeting_intelligence/d8d9c801/p7.jpg",
+      "created_at": 1775811596.088625
+    },
+    {
+      "person_id": "p7",
+      "text": "without the earth would be to call to Leon",
+      "timestamp": "00:00:45",
+      "raw_timestamp": 45.59914994239807,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811601/meeting_intelligence/d8d9c801/p7.jpg",
+      "created_at": 1775811602.7549372
+    },
+    {
+      "person_id": "p7",
+      "text": "but human activities have intensified it",
+      "timestamp": "00:00:49",
+      "raw_timestamp": 49.09980392456055,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811605/meeting_intelligence/d8d9c801/p7.jpg",
+      "created_at": 1775811606.400277
+    },
+    {
+      "person_id": "p18",
+      "text": "exactly the main cause in human",
+      "timestamp": "00:01:06",
+      "raw_timestamp": 66.59894609451294,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811621/meeting_intelligence/d8d9c801/p18.jpg",
+      "created_at": 1775811623.730569
+    },
+    {
+      "person_id": "p18",
+      "text": "human activity especially during fossil fuels like",
+      "timestamp": "00:01:10",
+      "raw_timestamp": 70.09924292564392,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811626/meeting_intelligence/d8d9c801/p18.jpg",
+      "created_at": 1775811627.416802
+    },
+    {
+      "person_id": "p17",
+      "text": "call oil and gas def",
+      "timestamp": "00:01:13",
+      "raw_timestamp": 73.59869384765625,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811631/meeting_intelligence/d8d9c801/p17.jpg",
+      "created_at": 1775811632.519902
+    },
+    {
+      "person_id": "p17",
+      "text": "deforestation also plays a huge role because",
+      "timestamp": "00:01:17",
+      "raw_timestamp": 77.09897589683533,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811640/meeting_intelligence/d8d9c801/p17.jpg",
+      "created_at": 1775811642.863183
+    },
+    {
+      "person_id": "p17",
+      "text": "because trees absorb carbon dioxide and",
+      "timestamp": "00:01:20",
+      "raw_timestamp": 80.59899067878723,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811640/meeting_intelligence/d8d9c801/p17.jpg",
+      "created_at": 1775811643.720698
+    },
+    {
+      "person_id": "p17",
+      "text": "cutting them increase population",
+      "timestamp": "00:01:24",
+      "raw_timestamp": 84.09854388237,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811640/meeting_intelligence/d8d9c801/p17.jpg",
+      "created_at": 1775811644.677842
+    },
+    {
+      "person_id": "p18",
+      "text": "Java is very",
+      "timestamp": "00:01:48",
+      "raw_timestamp": 108.59876608848572,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811664/meeting_intelligence/d8d9c801/p18.jpg",
+      "created_at": 1775811665.835066
+    },
+    {
+      "person_id": "p32",
+      "text": "symbol and Powerful",
+      "timestamp": "00:01:52",
+      "raw_timestamp": 112.0982117652893,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811667/meeting_intelligence/d8d9c801/p32.jpg",
+      "created_at": 1775811669.303333
+    },
+    {
+      "person_id": "p32",
+      "text": "symbol symbol",
+      "timestamp": "00:01:59",
+      "raw_timestamp": 119.09830689430237,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811674/meeting_intelligence/d8d9c801/p32.jpg",
+      "created_at": 1775811676.3476648
+    },
+    {
+      "person_id": "p32",
+      "text": "we should also mention industrial industrial",
+      "timestamp": "00:02:06",
+      "raw_timestamp": 126.09845876693726,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811681/meeting_intelligence/d8d9c801/p32.jpg",
+      "created_at": 1775811683.2349539
+    },
+    {
+      "person_id": "p32",
+      "text": "realisation factories release a lot of harmful",
+      "timestamp": "00:02:09",
+      "raw_timestamp": 129.59876489639282,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811685/meeting_intelligence/d8d9c801/p32.jpg",
+      "created_at": 1775811687.113899
+    },
+    {
+      "person_id": "p32",
+      "text": "gases vehicles also contribute significantly to air pollution",
+      "timestamp": "00:02:13",
+      "raw_timestamp": 133.09807896614075,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811688/meeting_intelligence/d8d9c801/p32.jpg",
+      "created_at": 1775811690.6206899
+    },
+    {
+      "person_id": "p32",
+      "text": "global warming",
+      "timestamp": "00:02:16",
+      "raw_timestamp": 136.59866380691528,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811692/meeting_intelligence/d8d9c801/p32.jpg",
+      "created_at": 1775811693.995959
+    },
+    {
+      "person_id": "p36",
+      "text": "what about the effects one of the major impact is",
+      "timestamp": "00:02:27",
+      "raw_timestamp": 147.20522379875183,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811703/meeting_intelligence/d8d9c801/p36.jpg",
+      "created_at": 1775811704.3977962
+    },
+    {
+      "person_id": "p36",
+      "text": "rising Global temperatures which leads to melting glaciers and",
+      "timestamp": "00:02:30",
+      "raw_timestamp": 150.7045350074768,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775811705/meeting_intelligence/d8d9c801/p36.jpg",
+      "created_at": 1775811708.1202319
+    }
+  ],
+  "ended_at": 1775811715.939169
+}

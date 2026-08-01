@@ -1,0 +1,542 @@
+{
+  "meeting_id": "4aa7f219",
+  "title": "Meeting 4aa7f219",
+  "created_at": 1778143097.821481,
+  "status": "ended",
+  "speakers": {
+    "p2": {
+      "person_id": "p2",
+      "display_name": "alenn",
+      "face_url": "/api/meeting/4aa7f219/faces/p2.jpg",
+      "joined_at": 1778143146.767663,
+      "transcripts": []
+    },
+    "p1": {
+      "person_id": "p1",
+      "display_name": "p1",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778143140/meeting_intelligence/5d4f3ca3/p1.jpg",
+      "joined_at": 1778143146.859317,
+      "transcripts": []
+    },
+    "p3": {
+      "person_id": "p3",
+      "display_name": "p3",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778143141/meeting_intelligence/5d4f3ca3/p3.jpg",
+      "joined_at": 1778143146.9508128,
+      "transcripts": []
+    },
+    "p5": {
+      "person_id": "p5",
+      "display_name": "p5",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778143142/meeting_intelligence/5d4f3ca3/p5.jpg",
+      "joined_at": 1778143147.030102,
+      "transcripts": []
+    },
+    "p6": {
+      "person_id": "p6",
+      "display_name": "p6",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778143142/meeting_intelligence/5d4f3ca3/p6.jpg",
+      "joined_at": 1778143147.107121,
+      "transcripts": []
+    },
+    "p9": {
+      "person_id": "p9",
+      "display_name": "nehann",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778143146/meeting_intelligence/5d4f3ca3/p9.jpg",
+      "joined_at": 1778143147.1988502,
+      "transcripts": []
+    },
+    "p8": {
+      "person_id": "p8",
+      "display_name": "p8",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778143144/meeting_intelligence/5d4f3ca3/p8.jpg",
+      "joined_at": 1778143147.3095732,
+      "transcripts": []
+    },
+    "p7": {
+      "person_id": "p7",
+      "display_name": "p7",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778143144/meeting_intelligence/5d4f3ca3/p7.jpg",
+      "joined_at": 1778143147.3999581,
+      "transcripts": []
+    },
+    "p11": {
+      "person_id": "p11",
+      "display_name": "p11",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778143146/meeting_intelligence/5d4f3ca3/p11.jpg",
+      "joined_at": 1778143147.4797142,
+      "transcripts": []
+    },
+    "p10": {
+      "person_id": "p10",
+      "display_name": "nabhaaa",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778143158/meeting_intelligence/4aa7f219/p10.jpg",
+      "joined_at": 1778143147.56077,
+      "transcripts": []
+    },
+    "p13": {
+      "person_id": "p13",
+      "display_name": "alenn",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778143151/meeting_intelligence/4aa7f219/p13.jpg",
+      "joined_at": 1778143147.638824,
+      "transcripts": []
+    },
+    "p12": {
+      "person_id": "p12",
+      "display_name": "nehann",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778143158/meeting_intelligence/4aa7f219/p12.jpg",
+      "joined_at": 1778143147.714922,
+      "transcripts": []
+    },
+    "p15": {
+      "person_id": "p15",
+      "display_name": "p15",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778143154/meeting_intelligence/4aa7f219/p15.jpg",
+      "joined_at": 1778143154.696362,
+      "transcripts": []
+    },
+    "p16": {
+      "person_id": "p16",
+      "display_name": "alenn",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778143238/meeting_intelligence/4aa7f219/p16.jpg",
+      "joined_at": 1778143158.7255418,
+      "transcripts": [
+        {
+          "person_id": "p16",
+          "text": "hey everyone",
+          "timestamp": "00:00:28",
+          "raw_timestamp": 28.15923500061035,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778143169/meeting_intelligence/4aa7f219/p16.jpg",
+          "created_at": 1778143171.210072
+        }
+      ]
+    },
+    "p18": {
+      "person_id": "p18",
+      "display_name": "nabhaaa",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778143174/meeting_intelligence/4aa7f219/p18.jpg",
+      "joined_at": 1778143160.985992,
+      "transcripts": []
+    },
+    "p17": {
+      "person_id": "p17",
+      "display_name": "nehann",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778143172/meeting_intelligence/4aa7f219/p17.jpg",
+      "joined_at": 1778143161.076521,
+      "transcripts": []
+    },
+    "p14": {
+      "person_id": "p14",
+      "display_name": "ladoo",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778143169/meeting_intelligence/4aa7f219/p14.jpg",
+      "joined_at": 1778143170.172401,
+      "transcripts": []
+    },
+    "p19": {
+      "person_id": "p19",
+      "display_name": "p19",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778143177/meeting_intelligence/4aa7f219/p19.jpg",
+      "joined_at": 1778143172.6452212,
+      "transcripts": [
+        {
+          "person_id": "p19",
+          "text": "have you noticed how hot the weather has become these days",
+          "timestamp": "00:00:31",
+          "raw_timestamp": 31.661643028259277,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778143172/meeting_intelligence/4aa7f219/p19.jpg",
+          "created_at": 1778143174.845931
+        }
+      ]
+    },
+    "p20": {
+      "person_id": "p20",
+      "display_name": "nehann",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778143211/meeting_intelligence/4aa7f219/p20.jpg",
+      "joined_at": 1778143175.274454,
+      "transcripts": []
+    },
+    "p21": {
+      "person_id": "p21",
+      "display_name": "nehann",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778143198/meeting_intelligence/4aa7f219/p21.jpg",
+      "joined_at": 1778143177.862017,
+      "transcripts": [
+        {
+          "person_id": "p21",
+          "text": "yes it's getting worse every year I think",
+          "timestamp": "00:00:38",
+          "raw_timestamp": 38.660078048706055,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778143179/meeting_intelligence/4aa7f219/p21.jpg",
+          "created_at": 1778143181.758445
+        },
+        {
+          "person_id": "p21",
+          "text": "Global Global warming is one of the main reasons",
+          "timestamp": "00:00:42",
+          "raw_timestamp": 42.15926718711853,
+          "confidence": 0.1,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778143184/meeting_intelligence/4aa7f219/p21.jpg",
+          "created_at": 1778143185.221607
+        },
+        {
+          "person_id": "p21",
+          "text": "true global warming happens",
+          "timestamp": "00:00:49",
+          "raw_timestamp": 49.16121006011963,
+          "confidence": 0.49,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778143189/meeting_intelligence/4aa7f219/p21.jpg",
+          "created_at": 1778143192.340894
+        },
+        {
+          "person_id": "p21",
+          "text": "because of population cutting down trees and too much",
+          "timestamp": "00:00:52",
+          "raw_timestamp": 52.65946412086487,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778143195/meeting_intelligence/4aa7f219/p21.jpg",
+          "created_at": 1778143195.8222458
+        },
+        {
+          "person_id": "p21",
+          "text": "how much use of fuels like petrol and cold",
+          "timestamp": "00:00:56",
+          "raw_timestamp": 56.15907025337219,
+          "confidence": 0.1,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778143198/meeting_intelligence/4aa7f219/p21.jpg",
+          "created_at": 1778143199.445776
+        }
+      ]
+    },
+    "p23": {
+      "person_id": "p23",
+      "display_name": "p23",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778143182/meeting_intelligence/4aa7f219/p23.jpg",
+      "joined_at": 1778143183.195963,
+      "transcripts": []
+    },
+    "p26": {
+      "person_id": "p26",
+      "display_name": "nehann",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778143242/meeting_intelligence/4aa7f219/p26.jpg",
+      "joined_at": 1778143188.6655622,
+      "transcripts": []
+    },
+    "p25": {
+      "person_id": "p25",
+      "display_name": "p25",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778143188/meeting_intelligence/4aa7f219/p25.jpg",
+      "joined_at": 1778143188.7555661,
+      "transcripts": []
+    },
+    "p28": {
+      "person_id": "p28",
+      "display_name": "ladoo",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778143226/meeting_intelligence/4aa7f219/p28.jpg",
+      "joined_at": 1778143199.772185,
+      "transcripts": [
+        {
+          "person_id": "p28",
+          "text": "factories and vehic",
+          "timestamp": "00:00:59",
+          "raw_timestamp": 59.66053009033203,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778143201/meeting_intelligence/4aa7f219/p28.jpg",
+          "created_at": 1778143204.3337119
+        },
+        {
+          "person_id": "p28",
+          "text": "vehicles release harmful gas in atmosphere with",
+          "timestamp": "00:01:03",
+          "raw_timestamp": 63.15894913673401,
+          "confidence": 0.88,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778143204/meeting_intelligence/4aa7f219/p28.jpg",
+          "created_at": 1778143206.556341
+        },
+        {
+          "person_id": "p28",
+          "text": "increases the earth's temperature",
+          "timestamp": "00:01:06",
+          "raw_timestamp": 66.65910911560059,
+          "confidence": 0.1,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778143204/meeting_intelligence/4aa7f219/p28.jpg",
+          "created_at": 1778143209.745715
+        },
+        {
+          "person_id": "p28",
+          "text": "I also read that",
+          "timestamp": "00:01:10",
+          "raw_timestamp": 70.16061615943909,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778143210/meeting_intelligence/4aa7f219/p28.jpg",
+          "created_at": 1778143213.198244
+        },
+        {
+          "person_id": "p28",
+          "text": "melting ice in polar regions is caused by global warming",
+          "timestamp": "00:01:13",
+          "raw_timestamp": 73.66034007072449,
+          "confidence": 0.97,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778143214/meeting_intelligence/4aa7f219/p28.jpg",
+          "created_at": 1778143216.6931782
+        },
+        {
+          "person_id": "p28",
+          "text": "yes and it can increase sea levels and affect animals like polar",
+          "timestamp": "00:01:24",
+          "raw_timestamp": 84.15897226333618,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778143226/meeting_intelligence/4aa7f219/p28.jpg",
+          "created_at": 1778143227.35408
+        }
+      ]
+    },
+    "p29": {
+      "person_id": "p29",
+      "display_name": "nehann",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778143207/meeting_intelligence/4aa7f219/p29.jpg",
+      "joined_at": 1778143205.742655,
+      "transcripts": []
+    },
+    "p30": {
+      "person_id": "p30",
+      "display_name": "p30",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778143207/meeting_intelligence/4aa7f219/p30.jpg",
+      "joined_at": 1778143209.19011,
+      "transcripts": []
+    },
+    "p31": {
+      "person_id": "p31",
+      "display_name": "p31",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778143217/meeting_intelligence/4aa7f219/p31.jpg",
+      "joined_at": 1778143215.636884,
+      "transcripts": []
+    },
+    "p32": {
+      "person_id": "p32",
+      "display_name": "nehann",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778143219/meeting_intelligence/4aa7f219/p32.jpg",
+      "joined_at": 1778143218.826895,
+      "transcripts": []
+    },
+    "p34": {
+      "person_id": "p34",
+      "display_name": "nabhaaa",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778143224/meeting_intelligence/4aa7f219/p34.jpg",
+      "joined_at": 1778143225.351639,
+      "transcripts": []
+    },
+    "p33": {
+      "person_id": "p33",
+      "display_name": "nehann",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778143224/meeting_intelligence/4aa7f219/p33.jpg",
+      "joined_at": 1778143225.4263859,
+      "transcripts": []
+    },
+    "p35": {
+      "person_id": "p35",
+      "display_name": "p35",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778143231/meeting_intelligence/4aa7f219/p35.jpg",
+      "joined_at": 1778143232.661417,
+      "transcripts": []
+    },
+    "p37": {
+      "person_id": "p37",
+      "display_name": "nabhaaa",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778143237/meeting_intelligence/4aa7f219/p37.jpg",
+      "joined_at": 1778143236.206656,
+      "transcripts": [
+        {
+          "person_id": "p37",
+          "text": "start taking small steps to reduce it like planning trees and saving",
+          "timestamp": "00:01:34",
+          "raw_timestamp": 94.65885019302368,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778143234/meeting_intelligence/4aa7f219/p37.jpg",
+          "created_at": 1778143238.003016
+        },
+        {
+          "person_id": "p37",
+          "text": "electricity",
+          "timestamp": "00:01:38",
+          "raw_timestamp": 98.1586549282074,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778143237/meeting_intelligence/4aa7f219/p37.jpg",
+          "created_at": 1778143241.077347
+        }
+      ]
+    },
+    "p36": {
+      "person_id": "p36",
+      "display_name": "p36",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778143234/meeting_intelligence/4aa7f219/p36.jpg",
+      "joined_at": 1778143236.292214,
+      "transcripts": []
+    },
+    "p38": {
+      "person_id": "p38",
+      "display_name": "p38",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778143242/meeting_intelligence/4aa7f219/p38.jpg",
+      "joined_at": 1778143243.924858,
+      "transcripts": []
+    }
+  },
+  "transcripts": [
+    {
+      "person_id": "unknown",
+      "text": "zero",
+      "timestamp": "00:00:10",
+      "raw_timestamp": 10.659401178359985,
+      "confidence": 0,
+      "face_url": "",
+      "created_at": 1778143153.6705751
+    },
+    {
+      "person_id": "p16",
+      "text": "hey everyone",
+      "timestamp": "00:00:28",
+      "raw_timestamp": 28.15923500061035,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778143169/meeting_intelligence/4aa7f219/p16.jpg",
+      "created_at": 1778143171.210072
+    },
+    {
+      "person_id": "p19",
+      "text": "have you noticed how hot the weather has become these days",
+      "timestamp": "00:00:31",
+      "raw_timestamp": 31.661643028259277,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778143172/meeting_intelligence/4aa7f219/p19.jpg",
+      "created_at": 1778143174.845931
+    },
+    {
+      "person_id": "p21",
+      "text": "yes it's getting worse every year I think",
+      "timestamp": "00:00:38",
+      "raw_timestamp": 38.660078048706055,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778143179/meeting_intelligence/4aa7f219/p21.jpg",
+      "created_at": 1778143181.758445
+    },
+    {
+      "person_id": "p21",
+      "text": "Global Global warming is one of the main reasons",
+      "timestamp": "00:00:42",
+      "raw_timestamp": 42.15926718711853,
+      "confidence": 0.1,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778143184/meeting_intelligence/4aa7f219/p21.jpg",
+      "created_at": 1778143185.221607
+    },
+    {
+      "person_id": "p21",
+      "text": "true global warming happens",
+      "timestamp": "00:00:49",
+      "raw_timestamp": 49.16121006011963,
+      "confidence": 0.49,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778143189/meeting_intelligence/4aa7f219/p21.jpg",
+      "created_at": 1778143192.340894
+    },
+    {
+      "person_id": "p21",
+      "text": "because of population cutting down trees and too much",
+      "timestamp": "00:00:52",
+      "raw_timestamp": 52.65946412086487,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778143195/meeting_intelligence/4aa7f219/p21.jpg",
+      "created_at": 1778143195.8222458
+    },
+    {
+      "person_id": "p21",
+      "text": "how much use of fuels like petrol and cold",
+      "timestamp": "00:00:56",
+      "raw_timestamp": 56.15907025337219,
+      "confidence": 0.1,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778143198/meeting_intelligence/4aa7f219/p21.jpg",
+      "created_at": 1778143199.445776
+    },
+    {
+      "person_id": "p28",
+      "text": "factories and vehic",
+      "timestamp": "00:00:59",
+      "raw_timestamp": 59.66053009033203,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778143201/meeting_intelligence/4aa7f219/p28.jpg",
+      "created_at": 1778143204.3337119
+    },
+    {
+      "person_id": "p28",
+      "text": "vehicles release harmful gas in atmosphere with",
+      "timestamp": "00:01:03",
+      "raw_timestamp": 63.15894913673401,
+      "confidence": 0.88,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778143204/meeting_intelligence/4aa7f219/p28.jpg",
+      "created_at": 1778143206.556341
+    },
+    {
+      "person_id": "p28",
+      "text": "increases the earth's temperature",
+      "timestamp": "00:01:06",
+      "raw_timestamp": 66.65910911560059,
+      "confidence": 0.1,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778143204/meeting_intelligence/4aa7f219/p28.jpg",
+      "created_at": 1778143209.745715
+    },
+    {
+      "person_id": "p28",
+      "text": "I also read that",
+      "timestamp": "00:01:10",
+      "raw_timestamp": 70.16061615943909,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778143210/meeting_intelligence/4aa7f219/p28.jpg",
+      "created_at": 1778143213.198244
+    },
+    {
+      "person_id": "p28",
+      "text": "melting ice in polar regions is caused by global warming",
+      "timestamp": "00:01:13",
+      "raw_timestamp": 73.66034007072449,
+      "confidence": 0.97,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778143214/meeting_intelligence/4aa7f219/p28.jpg",
+      "created_at": 1778143216.6931782
+    },
+    {
+      "person_id": "p28",
+      "text": "yes and it can increase sea levels and affect animals like polar",
+      "timestamp": "00:01:24",
+      "raw_timestamp": 84.15897226333618,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778143226/meeting_intelligence/4aa7f219/p28.jpg",
+      "created_at": 1778143227.35408
+    },
+    {
+      "person_id": "p37",
+      "text": "we should",
+      "timestamp": "00:01:31",
+      "raw_timestamp": 91.15936422348022,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778143233/meeting_intelligence/4aa7f219/p37.jpg",
+      "created_at": 1778143234.376302
+    },
+    {
+      "person_id": "p37",
+      "text": "start taking small steps to reduce it like planning trees and saving",
+      "timestamp": "00:01:34",
+      "raw_timestamp": 94.65885019302368,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778143234/meeting_intelligence/4aa7f219/p37.jpg",
+      "created_at": 1778143238.003016
+    },
+    {
+      "person_id": "p37",
+      "text": "electricity",
+      "timestamp": "00:01:38",
+      "raw_timestamp": 98.1586549282074,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1778143237/meeting_intelligence/4aa7f219/p37.jpg",
+      "created_at": 1778143241.077347
+    }
+  ],
+  "ended_at": 1778143244.800031
+}

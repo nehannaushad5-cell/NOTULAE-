@@ -1,0 +1,165 @@
+{
+  "meeting_id": "7ca9beef",
+  "title": "Meeting 7ca9beef",
+  "created_at": 1777009724.183873,
+  "status": "ended",
+  "speakers": {
+    "p1": {
+      "person_id": "p1",
+      "display_name": "nehann",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777009750/meeting_intelligence/7ca9beef/p1.jpg",
+      "joined_at": 1777009727.848054,
+      "transcripts": [
+        {
+          "person_id": "p1",
+          "text": "lesson 10",
+          "timestamp": "00:00:03",
+          "raw_timestamp": 3.6863982677459717,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777009734/meeting_intelligence/7ca9beef/p1.jpg",
+          "created_at": 1777009735.763653
+        },
+        {
+          "person_id": "p1",
+          "text": "hello my name is Nahan",
+          "timestamp": "00:00:10",
+          "raw_timestamp": 10.686318159103394,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777009742/meeting_intelligence/7ca9beef/p1.jpg",
+          "created_at": 1777009743.282159
+        },
+        {
+          "person_id": "p1",
+          "text": "Mhada",
+          "timestamp": "00:00:14",
+          "raw_timestamp": 14.185929298400879,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777009745/meeting_intelligence/7ca9beef/p1.jpg",
+          "created_at": 1777009746.177548
+        },
+        {
+          "person_id": "p1",
+          "text": "perfect",
+          "timestamp": "00:00:17",
+          "raw_timestamp": 17.686409950256348,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777009748/meeting_intelligence/7ca9beef/p1.jpg",
+          "created_at": 1777009749.779371
+        },
+        {
+          "person_id": "p1",
+          "text": "January Ki Ladai and",
+          "timestamp": "00:00:24",
+          "raw_timestamp": 24.686015129089355,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777009750/meeting_intelligence/7ca9beef/p1.jpg",
+          "created_at": 1777009756.915827
+        }
+      ]
+    },
+    "p2": {
+      "person_id": "p2",
+      "display_name": "p2",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777009751/meeting_intelligence/7ca9beef/p2.jpg",
+      "joined_at": 1777009750.318527,
+      "transcripts": []
+    },
+    "p3": {
+      "person_id": "p3",
+      "display_name": "p3",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777009751/meeting_intelligence/7ca9beef/p3.jpg",
+      "joined_at": 1777009751.257369,
+      "transcripts": []
+    },
+    "p4": {
+      "person_id": "p4",
+      "display_name": "p4",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777009751/meeting_intelligence/7ca9beef/p4.jpg",
+      "joined_at": 1777009752.2383611,
+      "transcripts": []
+    },
+    "p7": {
+      "person_id": "p7",
+      "display_name": "p7",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777009758/meeting_intelligence/7ca9beef/p7.jpg",
+      "joined_at": 1777009756.25805,
+      "transcripts": []
+    },
+    "p6": {
+      "person_id": "p6",
+      "display_name": "nehann",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777009761/meeting_intelligence/7ca9beef/p6.jpg",
+      "joined_at": 1777009760.7354162,
+      "transcripts": []
+    },
+    "p5": {
+      "person_id": "p5",
+      "display_name": "nehann",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777009775/meeting_intelligence/7ca9beef/p5.jpg",
+      "joined_at": 1777009763.503715,
+      "transcripts": []
+    },
+    "p8": {
+      "person_id": "p8",
+      "display_name": "nehann",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777009772/meeting_intelligence/7ca9beef/p8.jpg",
+      "joined_at": 1777009771.90464,
+      "transcripts": []
+    },
+    "p9": {
+      "person_id": "p9",
+      "display_name": "nehann",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777009805/meeting_intelligence/7ca9beef/p9.jpg",
+      "joined_at": 1777009779.59642,
+      "transcripts": []
+    }
+  },
+  "transcripts": [
+    {
+      "person_id": "p1",
+      "text": "lesson 10",
+      "timestamp": "00:00:03",
+      "raw_timestamp": 3.6863982677459717,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777009734/meeting_intelligence/7ca9beef/p1.jpg",
+      "created_at": 1777009735.763653
+    },
+    {
+      "person_id": "p1",
+      "text": "hello my name is Nahan",
+      "timestamp": "00:00:10",
+      "raw_timestamp": 10.686318159103394,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777009742/meeting_intelligence/7ca9beef/p1.jpg",
+      "created_at": 1777009743.282159
+    },
+    {
+      "person_id": "p1",
+      "text": "Mhada",
+      "timestamp": "00:00:14",
+      "raw_timestamp": 14.185929298400879,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777009745/meeting_intelligence/7ca9beef/p1.jpg",
+      "created_at": 1777009746.177548
+    },
+    {
+      "person_id": "p1",
+      "text": "perfect",
+      "timestamp": "00:00:17",
+      "raw_timestamp": 17.686409950256348,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777009748/meeting_intelligence/7ca9beef/p1.jpg",
+      "created_at": 1777009749.779371
+    },
+    {
+      "person_id": "p1",
+      "text": "January Ki Ladai and",
+      "timestamp": "00:00:24",
+      "raw_timestamp": 24.686015129089355,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1777009750/meeting_intelligence/7ca9beef/p1.jpg",
+      "created_at": 1777009756.915827
+    }
+  ],
+  "ended_at": 1777009806.369098
+}

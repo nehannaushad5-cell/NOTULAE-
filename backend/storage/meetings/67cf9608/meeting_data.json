@@ -1,0 +1,195 @@
+{
+  "meeting_id": "67cf9608",
+  "title": "Meeting 67cf9608",
+  "created_at": 1775744521.777784,
+  "status": "ended",
+  "speakers": {
+    "p2": {
+      "person_id": "p2",
+      "display_name": "alenn",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775744580/meeting_intelligence/67cf9608/p2.jpg",
+      "joined_at": 1775744524.85263,
+      "transcripts": [
+        {
+          "person_id": "p2",
+          "text": "my name is silent and I am from India also",
+          "timestamp": "00:00:24",
+          "raw_timestamp": 24.63062810897827,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775744553/meeting_intelligence/67cf9608/p2.jpg",
+          "created_at": 1775744554.382428
+        },
+        {
+          "person_id": "p2",
+          "text": "project",
+          "timestamp": "00:00:35",
+          "raw_timestamp": 35.13100790977478,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775744562/meeting_intelligence/67cf9608/p2.jpg",
+          "created_at": 1775744564.276844
+        }
+      ]
+    },
+    "p1": {
+      "person_id": "p1",
+      "display_name": "amall",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775744576/meeting_intelligence/67cf9608/p1.jpg",
+      "joined_at": 1775744524.9682019,
+      "transcripts": [
+        {
+          "person_id": "p1",
+          "text": "my name is Amal I am from",
+          "timestamp": "00:00:03",
+          "raw_timestamp": 3.630960702896118,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775744530/meeting_intelligence/67cf9608/p1.jpg",
+          "created_at": 1775744532.832774
+        },
+        {
+          "person_id": "p1",
+          "text": "from India",
+          "timestamp": "00:00:07",
+          "raw_timestamp": 7.130913019180298,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775744534/meeting_intelligence/67cf9608/p1.jpg",
+          "created_at": 1775744536.258504
+        },
+        {
+          "person_id": "p1",
+          "text": "Bharat Bharati my",
+          "timestamp": "00:00:21",
+          "raw_timestamp": 21.130676984786987,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775744549/meeting_intelligence/67cf9608/p1.jpg",
+          "created_at": 1775744550.893915
+        },
+        {
+          "person_id": "p1",
+          "text": "limitation",
+          "timestamp": "00:00:38",
+          "raw_timestamp": 38.63073205947876,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775744567/meeting_intelligence/67cf9608/p1.jpg",
+          "created_at": 1775744567.736473
+        },
+        {
+          "person_id": "p1",
+          "text": "bro",
+          "timestamp": "00:00:49",
+          "raw_timestamp": 49.130784034729004,
+          "confidence": 1.0,
+          "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775744576/meeting_intelligence/67cf9608/p1.jpg",
+          "created_at": 1775744578.961345
+        }
+      ]
+    },
+    "p3": {
+      "person_id": "p3",
+      "display_name": "p3",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775744576/meeting_intelligence/67cf9608/p3.jpg",
+      "joined_at": 1775744576.7109828,
+      "transcripts": []
+    },
+    "p4": {
+      "person_id": "p4",
+      "display_name": "p4",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775744580/meeting_intelligence/67cf9608/p4.jpg",
+      "joined_at": 1775744578.964606,
+      "transcripts": []
+    },
+    "p6": {
+      "person_id": "p6",
+      "display_name": "alenn",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775744588/meeting_intelligence/67cf9608/p6.jpg",
+      "joined_at": 1775744583.669077,
+      "transcripts": []
+    },
+    "p7": {
+      "person_id": "p7",
+      "display_name": "alenn",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775744597/meeting_intelligence/67cf9608/p7.jpg",
+      "joined_at": 1775744589.93363,
+      "transcripts": []
+    },
+    "p8": {
+      "person_id": "p8",
+      "display_name": "alenn",
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775744592/meeting_intelligence/67cf9608/p8.jpg",
+      "joined_at": 1775744592.4081101,
+      "transcripts": []
+    },
+    "p9": {
+      "person_id": "p9",
+      "display_name": "alenn",
+      "face_url": "/api/meeting/67cf9608/faces/p9.jpg",
+      "joined_at": 1775744599.425384,
+      "transcripts": []
+    }
+  },
+  "transcripts": [
+    {
+      "person_id": "p1",
+      "text": "my name is Amal I am from",
+      "timestamp": "00:00:03",
+      "raw_timestamp": 3.630960702896118,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775744530/meeting_intelligence/67cf9608/p1.jpg",
+      "created_at": 1775744532.832774
+    },
+    {
+      "person_id": "p1",
+      "text": "from India",
+      "timestamp": "00:00:07",
+      "raw_timestamp": 7.130913019180298,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775744534/meeting_intelligence/67cf9608/p1.jpg",
+      "created_at": 1775744536.258504
+    },
+    {
+      "person_id": "p1",
+      "text": "Bharat Bharati my",
+      "timestamp": "00:00:21",
+      "raw_timestamp": 21.130676984786987,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775744549/meeting_intelligence/67cf9608/p1.jpg",
+      "created_at": 1775744550.893915
+    },
+    {
+      "person_id": "p2",
+      "text": "my name is silent and I am from India also",
+      "timestamp": "00:00:24",
+      "raw_timestamp": 24.63062810897827,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775744553/meeting_intelligence/67cf9608/p2.jpg",
+      "created_at": 1775744554.382428
+    },
+    {
+      "person_id": "p2",
+      "text": "project",
+      "timestamp": "00:00:35",
+      "raw_timestamp": 35.13100790977478,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775744562/meeting_intelligence/67cf9608/p2.jpg",
+      "created_at": 1775744564.276844
+    },
+    {
+      "person_id": "p1",
+      "text": "limitation",
+      "timestamp": "00:00:38",
+      "raw_timestamp": 38.63073205947876,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775744567/meeting_intelligence/67cf9608/p1.jpg",
+      "created_at": 1775744567.736473
+    },
+    {
+      "person_id": "p1",
+      "text": "bro",
+      "timestamp": "00:00:49",
+      "raw_timestamp": 49.130784034729004,
+      "confidence": 1.0,
+      "face_url": "https://res.cloudinary.com/dwqajqcnq/image/upload/v1775744576/meeting_intelligence/67cf9608/p1.jpg",
+      "created_at": 1775744578.961345
+    }
+  ],
+  "ended_at": 1775744600.262342
+}
